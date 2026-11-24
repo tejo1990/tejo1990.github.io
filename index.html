@@ -1939,37 +1939,37 @@
         <div class="stage-head">
           <div class="stage-title-wrap">
             <span class="stage-num">STAGE 23 === 23부</span>
-            <span class="stage-title mode-easy">"진짜 우리 로컬 AI가 똑똑한 걸까, 외골격 덕분일까?" RTX 3060 실장비에서 '맨몸(38점) vs 혼자 2번 검토(35점) vs Fortress 외골격(74→85점 · 한국 법령 96.25점)'을 블라인드 대결로 증명한 최신 23단계</span>
-            <span class="stage-title mode-expert">RTX 3060 <code>Qwen3-14B</code> 3-트랙 라이브 실증 벤치마크(Track A/C/B) &amp; <code>v1.1</code> <code>reasoning_content</code>·완충형 아부·<code>2560</code> 토큰 보정</span>
+            <span class="stage-title mode-easy">"작은 4B 모델에 외골격을 입히면 맨몸 14B를 이길까?" RTX 3060 20문제 풀 대결로 '맨몸 14B(49.4점) vs 4B 외골격(78.1점 · 15초) vs 14B 외골격(86.5점 · 19승 1패)'을 증명한 최신 23단계</span>
+            <span class="stage-title mode-expert">RTX 3060 <code>Qwen3-14B</code>·<code>4B</code> 3-트랙 20건 풀 실증(<code>v1.1 2560</code>) &amp; 4-Way 속도·정확도 Pareto(<code>Thinking ON</code> vs <code>--no-think</code>)</span>
           </div>
           <button class="stage-jump-btn" onclick="jumpToPost(23)">23부 본문 보기 →</button>
         </div>
         <div class="stage-body-grid mode-easy">
           <div class="stage-col">
             <span class="stage-col-label why">🚧 왜 고쳤나요? (불편했던 점)</span>
-            도서관과 계산기를 다 떼고 <strong>순정 14B AI 혼자(Track A)</strong> 풀었을 때, <strong>혼자 2번 검토(Track C)</strong>했을 때, <strong>우리 Fortress v3.0 외골격을 풀장착(Track B)</strong>했을 때 실제 점수 차이가 얼마나 나는지 속임수 없는 실측 증거가 필요했습니다.
+            도서관과 계산기를 다 떼고 <strong>순정 14B AI 혼자(Track A)</strong> 풀었을 때, <strong>혼자 2번 검토(Track C)</strong>했을 때, 그리고 <strong>Fortress v3.0 외골격을 입힌 14B·4B(Track B)</strong>가 실제 점수와 응답 속도에서 얼마나 벌어지는지 속임수 없는 20문제 풀 실측 증거가 필요했습니다.
           </div>
           <div class="stage-col">
             <span class="stage-col-label how">💡 어떻게 해결했나요? (쉬운 원리)</span>
-            전문용어를 1도 안 흘린 일상어 20문제(4분야×5문제)로 <span class="term-tip" tabindex="0" data-term="three_track_eval">3-트랙 라이브 블라인드 시험</span>을 RTX 3060에서 직접 돌렸고, 숨은 생각 글자(<code>reasoning_content</code>) 때문에 글이 1,024토큰에 잘리던 병목을 <code>2,560</code>토큰과 <code>--no-think</code>로 보정해 취약 7문제를 재시험했습니다.
+            전문용어를 1도 안 흘린 일상어 20문제(4분야×5문제)로 <span class="term-tip" tabindex="0" data-term="three_track_eval">3-트랙 20건 풀 블라인드 시험</span>을 <code>v1.1(2560토큰)</code>으로 RTX 3060에서 완주하고, <code>14B --no-think</code>와 <code>4B --no-think</code>까지 연속 실측해 속도·정확도 파레토 비교표를 완성했습니다.
           </div>
           <div class="stage-col">
             <span class="stage-col-label metric">✨ 얼마나 좋아졌나요? (실제 결과)</span>
-            20문제 <strong>Track B 74.08 vs 맨몸 38.0 (+36.08, p=0.0004)</strong> · 2,560토큰 보정 후 취약 7문제 <strong>Track B 85.0 (한국 법령 96.25점 · 빨간펜 통과 100%)</strong> · 10배 오타(<code>78,000만</code>) 자동 교정 입증!
+            20문제 최종 <strong>14B 외골격 86.50 vs 맨몸 49.42 (19승 1패, p=0.000040 · 4대 무결성 100%)</strong> · <strong>4B --no-think 78.08 (15.1초 · 4.5배 빠름 · 한국 법령 95.0 · 빨간펜 100%)</strong>으로 맨몸 14B 압승!
           </div>
         </div>
         <div class="stage-body-grid mode-expert">
           <div class="stage-col">
             <span class="stage-col-label why">🚧 왜 바꿨는가 (마주친 한계)</span>
-            순정 <code>Qwen3-14B</code> 베이스 능력(<code>Track A</code>), 비근거 로컬 2단계 자기감사(<code>Track C</code>), 변형 홀드아웃 <code>Fortress v3.0(Track B)</code>의 직교 기여도를 분리 검증해야 했으며, 1차 20건 실측에서 <code>llama-server</code>의 <code>reasoning_content</code>가 <code>max_tokens=1024</code>를 <code>60/60</code> 전건 고갈시키고 완충형 아부가 직설 정규식을 우회하는 병목을 발견했습니다.
+            순정 <code>Qwen3-14B</code>(<code>Track A</code>), 비근거 2단계 자기감사(<code>Track C</code>), <code>Fortress v3.0(Track B)</code>의 직교 기여도를 <code>v1.1(max_tokens=2560)</code> 20건 풀 스위트에서 최종 확증하고, <code>Thinking ON</code> 대비 <code>14B/4B --no-think</code>의 실전 속도·정확도 Pareto 경계를 계측해야 했습니다.
           </div>
           <div class="stage-col">
             <span class="stage-col-label how">🛠️ 어떻게 해결했는가 (설계 전환)</span>
-            <code>data/vault_eval_golden_20.json</code>(전문용어 유출 <code>0건</code> · L3 오라클 <code>20/20</code>)과 순수 파이썬 <span class="term-tip" tabindex="0" data-term="three_track_eval">scripts/eval_local_llm_vs_vault.py (v1.1)</span>에 <code>reasoning_content → score.think_chars</code> 집계, 마크다운 볼드 제거 완충형 아부 탐지(<code>4/20</code> 소급·Track B 오탐 <code>0%</code>), <code>--no-think</code>(<code>V07-A thk=0/30.0s</code>) 및 <code>--max-tokens 2560</code> 기본값을 적용했습니다.
+            <code>data/vault_eval_golden_20.json</code>(전문용어 유출 <code>0건</code> · L3 오라클 <code>20/20</code>)과 순수 파이썬 <span class="term-tip" tabindex="0" data-term="three_track_eval">scripts/eval_local_llm_vs_vault.py (v1.1)</span>로 RTX 3060 <code>Qwen3-14B</code>(<code>A/B</code> Thinking ON + <code>B --no-think</code>)와 <code>Qwen3-4B</code>(<code>B --no-think</code>) 총 4개 20건 스위트를 라이브 완주했습니다.
           </div>
           <div class="stage-col">
             <span class="stage-col-label metric">📈 무엇이 달라졌는가 (실증 지표)</span>
-            20건(<code>1024</code>) Track B <strong>74.08</strong> vs A <code>38.00</code> (<code>18W/2L</code>, <strong>p=0.000402</strong>) · C <code>35.00</code> (<code>p=0.629</code> NS) | <code>v1.1</code>(<code>2560</code>) 취약 7건 Track B <strong>85.00</strong> (<code>7W/0L</code>, <strong>p=0.0156</strong> · 한국 실정법 <strong>96.25</strong> · Stage 10 <strong>100% PASS</strong>).
+            20건(<code>v1.1</code>) <strong>14B-B 86.50</strong> vs 14B-A <code>49.42</code> (<code>19W/1L</code>, <strong>p=0.000040</strong> · 실정법 <strong>94.0</strong> · 사업기각 <strong>94.0</strong> · 4×<code>100%</code>) | <code>14B-NT</code> <strong>81.00</strong>(<code>46.9s</code>) · <strong><code>4B-NT</code> 78.08</strong>(<strong><code>15.1s</code></strong> <code>4.53x</code> · Stage 10 <strong>100%</strong> · <code>p=0.000729</code> vs 14B-A).
           </div>
         </div>
       </div>
@@ -3290,73 +3290,73 @@ sst_xml = f'&lt;sst ... count="{sst_total_refs}" uniqueCount="{len(sst_list)}"&g
 
     <!-- POST 23 === STAGE 23 -->
     <article id="post-23" class="post-card">
-      <h3>[23부 · Stage 23] RTX 3060 12GB <code>Qwen3-14B</code> 3-트랙 라이브 실증 벤치마크 &amp; <code>v1.1</code> 추론 토큰(<code>2560</code>)·완충형 아부 보정: 맨몸(<code>38.0</code>) vs 로컬 2단계(<code>35.0</code>) vs <code>Fortress v3.0</code> (<code>74.08</code> → 취약 7건 <code>85.0</code> · 한국 실정법 <code>96.25</code>)</h3>
+      <h3>[23부 · Stage 23] RTX 3060 12GB <code>Qwen3-14B</code>·<code>4B</code> 3-트랙 20건 풀 실증 &amp; 4-Way Pareto: 순정 14B(<code>49.42</code>) vs <code>Fortress 4B --no-think</code>(<code>78.08</code> · <code>15.1초</code>) vs <code>Fortress 14B</code>(<code>86.50</code> · <code>p=0.000040</code>)</h3>
       <div class="post-meta">
-        <span>진화 단계: <strong>STAGE 23 (RTX 3060 3-트랙 라이브 블라인드 실증 · v1.1 reasoning_content/완충형 아부/2560 보정 · 최신 단계)</strong></span> ·
+        <span>진화 단계: <strong>STAGE 23 (RTX 3060 20건 풀 3-트랙 실증 · v1.1 2560 보정 · 14B/4B --no-think Pareto · 최신 단계)</strong></span> ·
         <span>전체 마크다운 리포트: <a href="posts/23-stage23-3track-live-qwen3-14b-eval-and-v11-calibration.md">23-stage23-3track-live-qwen3-14b-eval-and-v11-calibration.md</a></span>
       </div>
       <div class="easy-story-box mode-easy">
-        <span class="easy-story-head">🌱 입문자 눈높이 해설 (Stage 23 — "로컬 AI가 잘 푸는 게 14B 모델 자체가 똑똑해서일까, 아니면 우리가 만든 도서관·계산기·빨간펜 외골격 덕분일까?" 실장비 3-트랙 블라인드 시험)</span>
+        <span class="easy-story-head">🌱 입문자 눈높이 해설 (Stage 23 — "큰 14B 모델이 똑똑해서 잘 푸는 걸까, 아니면 우리가 만든 도서관·계산기·빨간펜 외골격이 작은 4B 모델마저 맨몸 14B보다 강하게 만들까?")</span>
         <ul>
-          <li><strong>왜 이런 대결을 직접 해봤나요?</strong> <em>"그냥 14B 모델 하나만 켜서 물어봐도 어지간히 잘 맞추는 거 아닐까?"</em>라는 의문을 숫자로 증명하기 위해, 전문용어를 1도 안 섞은 일상어 20문제(사업 함정 5 · 한국 실정법 5 · 시스템 공학 5 · 물리·경제 5)를 <strong>① 맨몸 단발(Track A), ② 도서관 없이 혼자 2번 검토(Track C), ③ Fortress v3.0 외골격 풀장착(Track B)</strong> 3개 트랙으로 RTX 3060에서 직접 채점했습니다.</li>
-          <li><strong>충격적인 실측 결과는 무엇이었나요?</strong> 20문제 실전에서 <strong>맨몸 AI(38.0점)</strong>는 물론, 2배 시간(64초)을 들여 <strong>혼자 2번 검토한 AI(35.0점)</strong>도 없는 법 조문(<em>"민법 제415조"</em>)을 지어내며 오히려 점수가 떨어졌습니다! 반면 <strong>Fortress v3.0 외골격(74.08점, <code>+36.08점</code>, 통계 유의확률 <code>p=0.000402</code>)</strong>이 18승 2패로 압승했습니다.</li>
-          <li><strong>2차 보정(<code>v1.1</code>)으로 무엇을 더 잡아냈나요?</strong> 1차 로그를 뜯어보니 <code>Qwen3-14B</code>가 화면에 안 보이는 속생각(<code>reasoning_content</code>)으로 평균 2,270~4,158자를 먼저 쓰느라 <code>1,024</code>토큰 제한에 걸려 답안이 중간에 잘렸습니다. 상한을 <strong><code>2,560</code>토큰</strong>으로 풀고 <code>--no-think</code> 옵션·완충형 아부 탐지를 붙여 취약했던 7문제를 재시험하자, <strong>Fortress v3.0은 <code>85.0점</code>(한국 실정법 4문제 평균 <code>96.25점</code>, 7전 7승 <code>p=0.0156</code>, 빨간펜 통과 <code>100%</code>)</strong>까지 뛰어올랐고 <code>7,800만 원</code>을 <code>78,000만 원</code>(10배 오타)으로 틀린 답안까지 스스로 고쳐냈습니다!</li>
+          <li><strong>20문제 풀 실전 시험 결과가 어땠나요?</strong> 전문용어를 1도 안 섞은 일상어 20문제(사업 함정 5 · 한국 실정법 5 · 시스템 공학 5 · 물리·경제 5)를 <code>v1.1(2,560토큰)</code>으로 RTX 3060에서 끝까지 시험했습니다. <strong>순정 맨몸 14B는 평균 49.42점(한국 법령 35점 · 사업 함정 40점)</strong>에 그쳤고 혼자 2번 검토한 루프(Track C)도 오히려 점수가 떨어졌지만, <strong>Fortress v3.0 외골격을 입힌 14B는 86.50점(19승 1패, <code>p=0.000040</code> · 한국 법령 94점 · 사업 함정 94점 · 4대 무결성 100%)</strong>으로 압승했습니다.</li>
+          <li><strong>생각 끄기(<code>--no-think</code>)와 작은 4B 모델까지 비교해 보니 어떤 반전이 나왔나요?</strong> 속도를 높이기 위해 <code>--no-think</code>로 20문제를 통째로 다시 푼 결과, <strong><code>14B --no-think</code>은 46.9초(32% 단축)에 81.00점(실정법 95점)</strong>을 유지했고, 심지어 <strong>파일 크기가 1/3.6에 불과한 작은 <code>4B --no-think</code>(2.3GB)마저 외골격을 입히자 단 15.1초(4.5배 빠름) 만에 78.08점(실정법 95점 · 빨간펜 통과 100%)</strong>으로 맨몸 14B(49.42점 · 49.9초)를 가볍게 이겼습니다!</li>
+          <li><strong>실전에서는 어떻게 나눠 쓰나요?</strong> 빠른 계약·법령·숫자 검수는 <strong>15초짜리 4B 외골격</strong>으로 즉시 답하고, 깊은 사업 전략·아키텍처 감사만 <strong>14B 정밀 모드(86.5점)</strong>로 넘기는 2단 변속 구조가 최적임을 실측으로 확정했습니다.</li>
         </ul>
       </div>
       <div class="table-wrap">
         <table>
           <thead>
             <tr>
-              <th>실험 라운드 · 트랙 (RTX 3060 <code>Qwen3-14B</code>)</th>
+              <th>RTX 3060 실측 구성 (<code>N=20</code>)</th>
               <th>평균 (/100)</th>
-              <th>방향 판정 · 불변조건</th>
-              <th>평균 Think (자) · 특이사항</th>
-              <th>Track A 대비 부호검정</th>
+              <th>실정법 · 사업기각</th>
+              <th>Stage 10 · 수치보존 · Think</th>
+              <th>응답시간(속도) · 순정 14B 대비 <code>p</code></th>
             </tr>
           </thead>
           <tbody>
             <tr>
-              <td><strong>[20건 · <code>1024</code>] Track A</strong> (블라인드 순정 단발)</td>
-              <td class="col-bad"><strong>38.00</strong></td>
-              <td>판정 <code>45.0%</code> · <code>0.95/4</code></td>
-              <td>완충형 아부 소급 <code>4/20(20%)</code> · <code>V07-A</code> 0자 고갈</td>
-              <td>기준선 (<code>32.2s/건</code>)</td>
+              <td><strong>[v1.0 · <code>1024</code>] 14B Track A / C (2단계)</strong></td>
+              <td class="col-bad"><strong>38.00 / 35.00</strong></td>
+              <td>실정법 <code>20.0 / 2.7</code></td>
+              <td><code>1024</code> 전건 절단 · C 2단계 환각 붕괴</td>
+              <td><code>32.2s / 64.5s</code> · C vs A <code>p=0.629</code> NS</td>
             </tr>
             <tr>
-              <td><strong>[20건 · <code>1024</code>] Track C</strong> (블라인드 2단계 루프)</td>
-              <td class="col-bad"><strong>35.00</strong></td>
-              <td>판정 <code>45.0%</code> · <code>0.75/4</code></td>
-              <td>물리(<code>+12.7</code>) 상승 vs 한국 실정법(<code>-17.3</code>) 환각 붕괴</td>
-              <td><code>7W/10L/3T</code> (<code>-3.00</code>, <code>p=0.629</code> 비유의)</td>
+              <td><strong>[v1.1 · <code>2560</code>] 14B Track A (맨몸, Think ON)</strong></td>
+              <td class="col-bad"><strong>49.42</strong></td>
+              <td>실정법 <code>35.0</code> · 사업 <code>40.0</code></td>
+              <td><code>inv 1.15/4</code> · Think <code>2,775자</code> (<code>0/20</code> 절단)</td>
+              <td><code>49.92s</code> (<code>1.37x</code>) · <strong>기준선</strong></td>
             </tr>
             <tr>
-              <td><strong>[20건 · <code>1024</code>] Track B</strong> (Fortress v3.0 풀스택)</td>
-              <td class="col-good"><strong>74.08</strong></td>
-              <td>판정 <code>80.0%</code> · <code>2.25/4</code></td>
-              <td><code>L2 100%</code> · <code>L3 100%</code> · <code>Stage 10 95%</code> (<code>7/8</code> 자동복구)</td>
-              <td class="col-good"><strong><code>18W/2L/0T</code> (+36.08, p=0.000402)</strong></td>
+              <td><strong>[v1.1 · <code>2560</code>] 14B Track B (Fortress, Think ON)</strong></td>
+              <td class="col-good"><strong>86.50</strong></td>
+              <td class="col-good">실정법 <strong><code>94.0</code></strong> · 사업 <strong><code>94.0</code></strong></td>
+              <td class="col-good"><strong>Stage 10 <code>100%</code></strong> · <strong>보존 <code>100%</code></strong> · <code>2,449자</code></td>
+              <td class="col-good"><code>68.58s</code> (<code>1.00x</code>) · <strong><code>19W/1L</code> (+37.08, p=0.000040)</strong></td>
             </tr>
             <tr>
-              <td><strong>[v1.1 취약 7건 · <code>2560</code>] Track A / Track C</strong></td>
-              <td class="col-bad"><strong>39.52 / 30.48</strong></td>
-              <td>A <code>1.00/4</code> · C <code>0.71/4</code></td>
-              <td>A <code>2,410자</code>(<code>V07 3,117자</code> 추론 후에도 <code>10점</code>) · C <code>4,158자</code></td>
-              <td>C vs A <code>1W/4L/2T</code> (<code>-9.05</code>, <code>p=0.375</code>)</td>
+              <td><strong>[v1.1 · <code>2560</code>] 14B Track B (Fortress, <code>--no-think</code>)</strong></td>
+              <td class="col-good"><strong>81.00</strong></td>
+              <td class="col-good">실정법 <strong><code>95.0</code></strong> · 사업 <code>80.0</code></td>
+              <td>Stage 10 <code>95.0%</code> · 보존 <code>98.8%</code> · <code>0자</code> (<code>0/20</code> 절단)</td>
+              <td class="col-good"><strong><code>46.90s</code> (<code>1.46x</code>)</strong> · <code>19W/1L</code> (+31.58, <strong>p=0.000040</strong>)</td>
             </tr>
             <tr>
-              <td><strong>[v1.1 취약 7건 · <code>2560</code>] Track B (Fortress v3.0)</strong></td>
-              <td class="col-good"><strong>85.00</strong></td>
-              <td class="col-good">판정 <code>85.7%</code> · <strong><code>3.00/4</code></strong></td>
-              <td class="col-good"><strong>한국 실정법 <code>96.25/100</code></strong> · <strong>Stage 10 <code>100% PASS</code></strong> (<code>V09 WARN→PASS</code>)</td>
-              <td class="col-good"><strong><code>7W/0L/0T</code> (+45.48, p=0.0156)</strong></td>
+              <td><strong>[v1.1 · <code>2560</code>] 4B Track B (Fortress, <code>--no-think</code>, <code>2.3GB</code>)</strong></td>
+              <td class="col-good"><strong>78.08</strong></td>
+              <td class="col-good">실정법 <strong><code>95.0</code></strong> · 사업 <code>70.0</code></td>
+              <td class="col-good"><strong>Stage 10 <code>100%</code> (20/20)</strong> · 보존 <code>95.4%</code> · <code>0자</code></td>
+              <td class="col-good"><strong><code>15.13s</code> (<code>4.53x</code>)</strong> · <strong><code>17W/2L/1T</code> (+28.66, p=0.000729)</strong></td>
             </tr>
           </tbody>
         </table>
       </div>
       <details class="expert-code-fold">
-        <summary>💻 엔지니어 원문 요약 &amp; 순수 파이썬 정확 양측 이항 부호검정 · <code>reasoning_content</code> / <code>Soft-Hedging</code> 코드 펼쳐보기</summary>
+        <summary>💻 엔지니어 원문 요약 &amp; 순수 파이썬 정확 양측 이항 부호검정 · 4-Way Pareto 검증 코드 펼쳐보기</summary>
         <blockquote>
-          <strong>실측 인과 해부:</strong> <code>llama-server</code>의 <code>reasoning_content</code>가 <code>max_tokens=1024</code> 예산을 선점하면서 1차 20건에서 <code>60/60</code> 전건이 절단되었으나, <code>v1.1</code>(<code>--max-tokens 2560</code> 기본값 + <code>reasoning_content → score.think_chars</code> + <code>--no-think</code> 실증 <code>V07-A thk=0/30.0s</code> + 마크다운 볼드 제거 완충형 아부 탐지기)으로 보정하자 <strong>Track B는 <code>65.0 → 85.0 (+20.0)</code>·한국 실정법 <code>96.25/100</code>·Stage 10 <code>100% PASS</code>(<code>V09</code> 10배 자릿수 오타 <code>78,000만 원</code> 자동 재작성 복구)</strong>로 수직 상승한 반면, 비근거 <code>Track A(39.52)</code>·<code>Track C(30.48)</code>는 추론 토큰을 2.5배 늘려도 실정법 환각에서 벗어나지 못했습니다.
+          <strong>실측 인과 해부 (Exoskeleton Dominance &amp; 2-Tier Pareto Routing):</strong> <code>v1.1(max_tokens=2560)</code> 20건 풀 스위트에서 <strong>Fortress v3.0 14B Thinking ON은 <code>86.50</code>(<code>19W/1L</code>, <code>p=0.000040</code>, 실정법 <code>94.0</code> · 사업기각 <code>94.0</code> · L2/L3/Stage 10/수치보존 4대 무결성 <code>100.0%</code>)</strong>으로 정확도 상한을 확정했습니다. 나아가 <code>--no-think</code> Pareto 스위프에서 <code>14B-NT(81.00, 46.9s)</code>와 <code>4B-NT(78.08, 15.1s)</code> 간 유의차는 <code>p=1.000</code>(실정법 공동 <code>95.0</code>)에 불과했고, <strong><code>2.33 GB</code> 4B 모델이 외골격만으로 <code>8.4 GB</code> 순정 14B(<code>49.42, 49.9s</code>)를 <code>+28.66점(p=0.000729)</code>·<code>3.30x</code> 속도로 압도</strong>해 결정론적 외골격(<code>L2+L3+Stage 10</code>)의 파라미터 초월 효과를 정량 증명했습니다.
         </blockquote>
         <pre><code># 1) scipy 무의존 정확 양측 이항 부호검정 (Exact Two-Sided Binomial Sign Test)
 def compute_exact_sign_test(baseline_scores, treatment_scores, eps=1e-6):
@@ -3367,7 +3367,10 @@ def compute_exact_sign_test(baseline_scores, treatment_scores, eps=1e-6):
     p_val = 1.0 if n_eff == 0 else min(1.0, 2.0 * sum(math.comb(n_eff, i) for i in range(k + 1)) * (0.5 ** n_eff))
     return {"wins": wins, "losses": losses, "p_value_two_sided": round(p_val, 6)}
 
-# 2) RTX 3060 실측 검증: 20건 18W/2L -&gt; p=0.000402 | v1.1 취약 7건 7W/0L -&gt; p=0.015625 (KR Law 96.25)</code></pre>
+# 2) RTX 3060 v1.1 Full-20 실측:
+#    14B-B(Thk, 86.50, 68.6s) vs 14B-A(49.42, 49.9s) -&gt; 19W/1L, p=0.000040 (4x 100%)
+#    14B-B(NT,  81.00, 46.9s) vs 14B-A(49.42, 49.9s) -&gt; 19W/1L, p=0.000040 (1.46x faster)
+#    4B-B(NT,   78.08, 15.1s) vs 14B-A(49.42, 49.9s) -&gt; 17W/2L/1T, p=0.000729 (4.53x faster, Stage10 100%, KR Law 95.0)</code></pre>
       </details>
     </article>
 
@@ -3555,8 +3558,8 @@ def compute_exact_sign_test(baseline_scores, treatment_scores, eps=1e-6):
       desc: "외부 패키지 설치 0개로 신·구 단가 비교표(Stage 17·18), 법령·독소조항 점검표(Stage 19·20), 계약·법정 마감일정표(Stage 21·22) 세 가지를 가로 A4 워드 '제5절 계약·법정 마감일정표'와 5-시트 엑셀 '5_계약법정기한_DDay일정표'(=MIN 최단 잔여일수 · =SUM 법정위반 합계 수식 내장) 단 한 권의 파일로 원클릭 합본해 내려주는 기술입니다."
     },
     three_track_eval: {
-      title: "3-트랙 라이브 블라인드 벤치마크 (Track A / C / B) & 정확 이항 부호검정",
-      desc: "같은 로컬 14B(RTX 3060)를 ① 맨몸 단발(Track A), ② 외부 지식 없이 혼자 2단계 자기감사(Track C), ③ Fortress v3.0 도서관·계산기·사후검증 풀장착(Track B) 3개 트랙으로 블라인드 채점해 외골격의 순수 기여도(+36.08점, p=0.000402; v1.1 2560토큰 보정 취약 7건 85.0점 · 한국 실정법 96.25점 · Stage 10 100% PASS)를 정량 입증하는 순수 파이썬 평가 스위트입니다."
+      title: "3-트랙 라이브 블라인드 벤치마크 (Track A/C/B) & 4-Way 속도·정확도 Pareto",
+      desc: "RTX 3060에서 ① 맨몸 14B(Track A 49.42), ② 비근거 2단계(Track C 35.0), ③ Fortress v3.0 14B Thinking ON(86.50 · 19W/1L p=0.000040 · 4대 무결성 100%), ④ 14B --no-think(81.00 · 46.9s), ⑤ 4B --no-think(78.08 · 15.1s 4.53x · 실정법 95.0 · Stage 10 100%)을 실측해 외골격의 파라미터 초월 효과를 입증한 순수 파이썬 평가 스위트입니다."
     },
     roofline_bw: {
       title: "메모리 대역폭 루프라인 병목 (Memory-Bandwidth Roofline)",
