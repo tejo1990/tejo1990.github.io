@@ -663,8 +663,198 @@
       border-left-color: var(--accent-2);
     }
 
+    /* Featured Interactive Case Study Lab (Case 1) */
+    .case-jump-btn {
+      border: 1px solid rgba(52, 211, 153, 0.5);
+      background: rgba(16, 185, 129, 0.14);
+      color: var(--good);
+      font-size: 12.5px;
+      font-weight: 800;
+      padding: 7px 12px;
+      border-radius: 9px;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .case-jump-btn:hover {
+      background: var(--good);
+      color: #062218;
+    }
+    .case-lab-shell {
+      background: linear-gradient(180deg, rgba(19, 27, 46, 0.98) 0%, rgba(15, 23, 42, 0.96) 100%);
+      border: 1.5px solid rgba(56, 189, 248, 0.45);
+      border-radius: 16px;
+      padding: 24px;
+    }
+    .case-lab-header {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 14px;
+      flex-wrap: wrap;
+      margin-bottom: 10px;
+    }
+    .case-dl-grid {
+      display: grid;
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+      gap: 10px;
+      margin: 16px 0 18px;
+    }
+    .case-dl-card {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      background: rgba(9, 13, 22, 0.72);
+      border: 1px solid var(--border);
+      border-radius: 11px;
+      padding: 11px 12px;
+      text-decoration: none !important;
+      transition: transform 0.14s ease, border-color 0.14s ease;
+      min-width: 0;
+    }
+    .case-dl-card.is-input { border-top: 3px solid var(--accent); }
+    .case-dl-card.is-output { border-top: 3px solid var(--good); }
+    .case-dl-card:hover {
+      transform: translateY(-2px);
+      border-color: var(--good);
+    }
+    .case-dl-tag { font-size: 11px; font-weight: 800; color: var(--muted); }
+    .case-dl-name { font-size: 12.6px; color: #f8fafc; overflow-wrap: anywhere; }
+    .case-dl-desc { font-size: 11.8px; color: #cbd5e1; line-height: 1.45; }
+    .case-dl-meta { font-size: 11px; color: var(--accent); margin-top: auto; padding-top: 4px; }
+    .case-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 16px;
+    }
+    .case-tab-btn {
+      background: rgba(9, 13, 22, 0.78);
+      color: var(--muted);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 10px 14px;
+      font-size: 13px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .case-tab-btn:hover { color: #fff; border-color: var(--accent); }
+    .case-tab-btn.active {
+      background: linear-gradient(135deg, #059669 0%, #0284c7 100%);
+      color: #fff;
+      border-color: transparent;
+      box-shadow: 0 4px 14px rgba(16, 185, 129, 0.28);
+    }
+    .case-panel { display: none; }
+    .case-panel.active { display: block; }
+    .case-split-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px;
+    }
+    .case-box {
+      background: rgba(9, 13, 22, 0.72);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 15px;
+      min-width: 0;
+    }
+    .case-box.bad { border-left: 4px solid var(--bad); }
+    .case-box.good { border-left: 4px solid var(--good); }
+    .case-code-scroll {
+      max-height: 290px;
+      overflow: auto;
+      white-space: pre-wrap;
+      word-break: break-word;
+      font-size: 12.2px;
+      margin: 0;
+    }
+    .case-leak-mark {
+      background: rgba(248, 113, 113, 0.28);
+      color: #fecaca;
+      padding: 1px 3px;
+      border-radius: 4px;
+      font-weight: 700;
+    }
+    .case-badge-crit, .case-badge-warn, .case-badge-info, .case-badge-safe {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 800;
+      padding: 2px 7px;
+      border-radius: 6px;
+      margin-top: 2px;
+    }
+    .case-badge-crit { background: rgba(248, 113, 113, 0.2); color: #fca5a5; }
+    .case-badge-warn { background: rgba(251, 191, 36, 0.2); color: var(--warn); }
+    .case-badge-info { background: rgba(56, 189, 248, 0.16); color: var(--accent); }
+    .case-badge-safe { background: rgba(52, 211, 153, 0.18); color: var(--good); }
+    .case-sim-box {
+      background: rgba(9, 13, 22, 0.78);
+      border: 1px solid rgba(52, 211, 153, 0.42);
+      border-radius: 13px;
+      padding: 16px 18px;
+    }
+    .case-preset-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 7px;
+      margin-bottom: 12px;
+    }
+    .case-preset-btn {
+      background: var(--surface);
+      color: #cbd5e1;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 5px 10px;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .case-preset-btn:hover { border-color: var(--accent); color: #fff; }
+    .case-sim-inputs {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+    .case-sim-inputs label {
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+      font-size: 12.5px;
+      color: var(--muted);
+      font-weight: 700;
+    }
+    .case-sim-inputs input {
+      background: var(--surface);
+      color: #f8fafc;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 8px 10px;
+      font-size: 14px;
+      font-weight: 700;
+      width: 100%;
+    }
+    .case-sim-results {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 12px;
+    }
+    .case-sim-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 12px 14px;
+      font-size: 13px;
+      min-width: 0;
+    }
+    .case-sim-card.bad { border-left: 3px solid var(--bad); }
+    .case-sim-card.good { border-left: 3px solid var(--good); background: rgba(16, 185, 129, 0.08); }
+    .case-sim-val { font-size: 18px; font-weight: 800; margin: 4px 0; }
+
     /* Mobile Zero-Overflow Safeguards */
-    .kpi-card, .why-card, .pipe-step, .glossary-item, .stage-card, .stage-head, .stage-title-wrap, .stage-col, .compare-box, .post-card, .appendix-card, .guide-shell, .pipeline-box {
+    .kpi-card, .why-card, .pipe-step, .glossary-item, .stage-card, .stage-head, .stage-title-wrap, .stage-col, .compare-box, .post-card, .appendix-card, .guide-shell, .pipeline-box, .case-lab-shell, .case-dl-card, .case-box, .case-sim-box, .case-sim-card {
       min-width: 0;
       max-width: 100%;
     }
@@ -676,10 +866,11 @@
 
     @media (max-width: 1040px) {
       .why-3grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .case-dl-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     }
     @media (max-width: 920px) {
       .pipeline-steps { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-      .killer-case-grid { grid-template-columns: 1fr; }
+      .killer-case-grid, .case-split-grid, .case-sim-inputs, .case-sim-results { grid-template-columns: 1fr; }
     }
     @media (max-width: 640px) {
       .container { padding: 0 14px; }
@@ -687,9 +878,12 @@
       h1 { font-size: 21.5px; }
       h2 { font-size: 18px; }
       .post-card h3, .appendix-card h3 { font-size: 17.5px; }
-      .kpi-grid, .why-3grid, .pipeline-steps, .glossary-grid, .stage-body-grid, .compare-grid, .killer-case-grid {
+      .kpi-grid, .why-3grid, .pipeline-steps, .glossary-grid, .stage-body-grid, .compare-grid, .killer-case-grid, .case-dl-grid, .case-split-grid, .case-sim-inputs, .case-sim-results {
         grid-template-columns: 1fr;
       }
+      .case-lab-shell { padding: 16px 14px; }
+      .case-tab-btn { padding: 8px 11px; font-size: 12px; }
+      .case-jump-btn { width: 100%; text-align: center; }
       .mode-bar { flex-direction: column; align-items: stretch; gap: 8px; }
       .mode-switch-group { width: 100%; display: grid; grid-template-columns: 1fr 1fr; }
       .mode-switch-btn { padding: 8px 6px; font-size: 12px; text-align: center; }
@@ -801,6 +995,7 @@
       <button id="btn-mode-easy" type="button" class="mode-switch-btn easy active" onclick="setReadingMode('easy')">🌱 쉽게 읽기 (입문자·직관)</button>
       <button id="btn-mode-expert" type="button" class="mode-switch-btn expert" onclick="setReadingMode('expert')">⚙️ 엔지니어 원문 (전공·코드)</button>
     </div>
+    <button type="button" class="case-jump-btn" onclick="jumpToCaseLab()">🔬 실전 Case 1 체험 (건설·하도급)</button>
   </div>
 </div>
 
@@ -1017,6 +1212,238 @@
           <div class="glossary-item"><strong>SLOT_2 물리 상한(≤9.8GB) &amp; L1 ⊥ L2·L3 직교성</strong>12GB 그래픽카드 본체에서는 스와핑 멈춤을 막기 위해 주력 두뇌 칸(SLOT_2)을 9.8GB 이하(14B·12B)로 엄격히 제한하고, 나중에 24GB+ 상위 장비로 옮길 때만 도서관(L2)·계산기(L3) 코드 수정 0줄로 26B·31B 두뇌로 갈아 끼우는 분리 설계입니다.</div>
         </div>
       </details>
+    </div>
+  </section>
+
+  <!-- FEATURED CASE STUDY LAB: CASE 1 (CONSTRUCTION & B2B SUBCONTRACT OFFLINE AUDIT) -->
+  <section id="case-study-lab">
+    <div class="case-lab-shell">
+      <div class="case-lab-header">
+        <div>
+          <div class="badge-row" style="margin-bottom:8px;">
+            <span class="badge green">CASE STUDY 01 · LIVE VERIFIED ARTIFACTS</span>
+            <span class="badge purple">AIR-GAPPED · 0 PIP DEPS · 0% CLOUD</span>
+            <span class="badge">중소 건설 · 설비 · B2B 하도급 공무</span>
+          </div>
+          <h2 style="border:none; padding:0; margin:0 0 8px;">🔬 실전 업종 케이스 스터디 Lab: 중소 건설·B2B 하도급 견적서(<code>.xlsx</code>) vs 수정계약서(<code>.docx</code>) 오프라인 감사</h2>
+        </div>
+        <a class="stage-jump-btn" href="posts/case1-construction-subcontract-offline-audit.md" style="white-space:nowrap;">📄 전체 케이스 리포트 (.md) →</a>
+      </div>
+
+      <div class="easy-story-box mode-easy" style="margin-top:10px;">
+        <span class="easy-story-head">🌱 실무자 · PoC 관점 요약 (왜 세무·법무가 아닌 '중소 건설·B2B 하도급 공무'에서 로컬 AI가 꼭 필요한가?)</span>
+        <ul>
+          <li><strong>기존 플랫폼의 사각지대 &amp; 기밀 벽:</strong> 세무(더존)·변호사(엘박스/슈퍼로이어)와 달리 중소 건설·설비 하도급 현장에는 계약·견적·변경추적을 한 번에 검증하는 관통 플랫폼이 없으며, <strong>실행원가·단가표·하도급 계약서는 유출 시 입찰·분쟁에 치명적</strong>이라 외부 ChatGPT·NotebookLM에 올릴 수 없습니다.</li>
+          <li><strong>비행기 모드 1회 실행 결과:</strong> 아래 실제 샘플 파일 2개(<code>견적서_v1.xlsx</code> + 취소선 변경추적이 숨은 <code>계약서_v2.docx</code>)를 로컬 브라우저에 끌어다 놓으면 <strong>0.12초</strong> 암호화 색인 → <strong>4.5ms</strong> 단가(<code>+600만 원/+14.29%</code>)·납기(<code>+15일</code>) 1:1 대조 → <strong>3.8ms</strong> 하도급법 5대 독소조항(<code>CRITICAL 100점</code>) 적발 → <strong>0.01초</strong> 만에 결재용 워드·5시트 수식 엑셀·달력 알람(<code>.ics</code>)까지 완성합니다.</li>
+        </ul>
+      </div>
+
+      <blockquote class="mode-expert" style="margin-top:10px;">
+        <strong>⚙️ 엔지니어 · AX/FDE 채용 · NCS 강사 관점 요약:</strong> 외부 패키지(<code>pip</code>) <code>0개</code> 순수 Python 표준 라이브러리만으로 <code>SpreadsheetML</code> 병합 헤더·수식·Excel 1900 날짜(<code>46343</code>)와 <code>WordprocessingML</code> 변경추적 삭제 서브트리(<code>&lt;w:del&gt;</code>·<code>&lt;w:trPr&gt;/&lt;w:del/&gt;</code>) 절단·<code>footnotes.xml</code> 결합을 완결하고, <code>Stage 17~22</code> 결정론 파이프라인과 <code>Stage 23</code> 실측 4-Way Pareto(<code>Bare 14B 35.0</code> vs <code>Fortress 4B --no-think 95.0 · 15.1s</code> vs <code>14B Think ON 94.0 · p=0.000040</code>)를 재현 가능한 파일 5종과 인터랙티브 <code>L3</code> 시뮬레이터로 직접 검증합니다. <em>(감사 페이로드 지문: <code>SHA-256 fa91b78d17101761…</code>)</em>
+      </blockquote>
+
+      <!-- Downloadable Real Input & Output Artifacts -->
+      <div class="case-dl-grid">
+        <a class="case-dl-card is-input" href="assets/case1/01_구버전_견적서_v1.xlsx" download="01_구버전_견적서_v1.xlsx"><span class="case-dl-tag">입력 A · 구버전 견적서</span><strong class="case-dl-name">📥 01_구버전_견적서_v1.xlsx</strong><span class="case-dl-desc">병합 헤더 · 수식(4,200만) · 엑셀 1900 날짜</span><span class="case-dl-meta">2.9 KB (2,985 B) · SHA-256 <code>f76e1e966521</code></span></a><a class="case-dl-card is-input" href="assets/case1/02_수정합의_계약서_v2.docx" download="02_수정합의_계약서_v2.docx"><span class="case-dl-tag">입력 B · 수정 합의 계약서</span><strong class="case-dl-name">📥 02_수정합의_계약서_v2.docx</strong><span class="case-dl-desc">&lt;w:del&gt; 삭제조항 · 5대 독소조항 · 각주 #1</span><span class="case-dl-meta">2.7 KB (2,758 B) · SHA-256 <code>382097d7e2b8</code></span></a><a class="case-dl-card is-output" href="assets/case1/Sovereign_Audit_Report_Case1_3in1.docx" download="Sovereign_Audit_Report_Case1_3in1.docx"><span class="case-dl-tag">산출 1 · 3-in-1 결재 보고서</span><strong class="case-dl-name">📥 Sovereign_Audit_Report_Case1_3in1.docx</strong><span class="case-dl-desc">가로 A4 · Delta + 독소점검 + D-Day + SHA-256</span><span class="case-dl-meta">7.4 KB (7,566 B) · SHA-256 <code>087aa0728b47</code></span></a><a class="case-dl-card is-output" href="assets/case1/Sovereign_Audit_Report_Case1_5Sheet.xlsx" download="Sovereign_Audit_Report_Case1_5Sheet.xlsx"><span class="case-dl-tag">산출 2 · 5-시트 수식 감사대장</span><strong class="case-dl-name">📥 Sovereign_Audit_Report_Case1_5Sheet.xlsx</strong><span class="case-dl-desc">5개 시트 · =SUM / =MAX / =MIN 실시간 수식</span><span class="case-dl-meta">9.9 KB (10,126 B) · SHA-256 <code>c4b0a5f8036c</code></span></a><a class="case-dl-card is-output" href="assets/case1/Case1_Statutory_Deadlines.ics" download="Case1_Statutory_Deadlines.ics"><span class="case-dl-tag">산출 3 · 법정 기한 알람 달력</span><strong class="case-dl-name">📥 Case1_Statutory_Deadlines.ics</strong><span class="case-dl-desc">RFC 5545 &lt;=75B UTF-8 · D-3/D-1 VALARM</span><span class="case-dl-meta">12.7 KB (12,961 B) · SHA-256 <code>3372a3f5cc57</code></span></a>
+      </div>
+
+      <!-- Interactive 4-Tab Explorer -->
+      <div class="case-tabs" role="tablist" aria-label="Case 1 실증 탐색 탭">
+        <button type="button" class="case-tab-btn active" onclick="showCase1Tab(1)">📄 1. 원본 문서 &amp; 파서 충돌 실측</button>
+        <button type="button" class="case-tab-btn" onclick="showCase1Tab(2)">🔍 2. Stage 17 이종 1:1 Delta (5.06 ms)</button>
+        <button type="button" class="case-tab-btn" onclick="showCase1Tab(3)">🚨 3. Stage 19·21 독소조항 &amp; D-Day (2.83 / 3.5 ms)</button>
+        <button type="button" class="case-tab-btn" onclick="showCase1Tab(4)">🥊 4. 순정 14B 실패 로그 vs Fortress &amp; L3 계산기</button>
+      </div>
+
+      <!-- TAB 1: Naive Parser Leak vs Fortress Stage 14/15 -->
+      <div id="case1-panel-1" class="case-panel active">
+        <p class="section-lead" style="margin:0 0 12px;">
+          <code>02_수정합의_계약서_v2.docx</code>를 <strong>① 일반 XML/텍스트 추출기(<code>ET.itertext()</code>)</strong>로 읽었을 때와 <strong>② 본 프로젝트 <code>Stage 15</code> 파서</strong>로 읽었을 때의 실제 출력 원문 비교입니다. 붉은 형광 표시 구간은 협상 중 취소선으로 지워진 구버전 금액·유령 품목이 그대로 섞여 들어온 치명적 오염입니다.
+        </p>
+        <div class="case-split-grid">
+          <div class="case-box bad">
+            <div class="compare-title">
+              <span>❌ 일반 파서 / 단순 복사 (<code>ET.itertext()</code> 실측)</span>
+              <span class="tag-pill bad">삭제조항 유출 3건 · 각주 누락</span>
+            </div>
+            <ul style="margin:0 0 10px; padding-left:18px; font-size:13px; color:#fca5a5;">
+              <li><strong>구단가 충돌:</strong> 삭제된 <code>4,200만원</code>과 확정 <code>4,800만원</code>이 <code>4,200만원4,800만원</code>으로 융합</li>
+              <li><strong>유령 품목 부활:</strong> 삭제 행(<code>&lt;w:trPr&gt;&lt;w:del/&gt;</code>)인 <code>DEMO-OLD-999 (9,900만원, 2026-10-01)</code>이 유효 계약으로 혼입</li>
+              <li><strong>각주 소실:</strong> <code>word/footnotes.xml</code>의 <code>[각주 #1]</code>(+600만원/+15일 합의 근거)이 통째로 누락</li>
+            </ul>
+            <pre class="case-code-scroll"><code>[수정 합의 계약서 v2] 산업용 제어반 제작·납품 하도급 계약서 (발주자: (주)테스트발주 / 수급자: (주)테스트수급)체결일: 2026년 11월 15일제1조 (계약 목적 및 확정 금액) 본 계약의 핵심 품목(DEMO-PLC-100) 공급가액은 <mark class="case-leak-mark">구버전 4,200만원(납품기한 2026년 11월 17일)</mark>확정 4,800만원(납품기한 2026년 12월 2일)으로 합의한다.분류품목코드품목명확정공급단가납품기한핵심제어설비DEMO-PLC-100산업용 메인 PLC 제어반<mark class="case-leak-mark">4,200만원4,800만원</mark><mark class="case-leak-mark">2026년 11월 17일2026년 12월 2일</mark>DEMO-SEN-200RS-485 산업용 센서 모듈800만원2026년 12월 2일<mark class="case-leak-mark">삭제품목DEMO-OLD-999구버전 폐기 제어모듈9,900만원2026년 10월 1일</mark>제2조 (납품 및 검수 기한) 수급자는 계약 목적물을 2026년 12월 2일까지 납품 완료하며, 발주자의 검수 기간은 목적물 수령일로부터 30일로 하고 검수 확인서 미발급 시 청구 불가하다.제3조 (대금 지급 조건) 하도급 대금 지급기일은 목적물 수령일로부터 90일 이내 현금 지급하며, 대금 지급 지연이자율은 연 5%로 한다.제4조 (지체상금 및 하자담보) 납기 지연 시 수급자는 계약금액에 대해 1일당 0.5%의 지체상금을 상한 없음(무제한)으로 배상하며, 하자담보책임 기간은 납품일로부터 1년으로 한다.</code></pre>
+          </div>
+          <div class="case-box good">
+            <div class="compare-title">
+              <span>✅ Fortress Stage 15 순수 파이썬 파서 실측</span>
+              <span class="tag-pill good">&lt;w:del&gt; 유출 0건 · 각주 복원</span>
+            </div>
+            <ul style="margin:0 0 10px; padding-left:18px; font-size:13px; color:#6ee7b7;">
+              <li><strong>서브트리 원천 절단:</strong> <code>del / delText / moveFrom / trPr&gt;del</code> 진입 즉시 폐기 → <code>4,200만원</code>·<code>DEMO-OLD-999</code>·<code>9,900만원</code> <strong>0건</strong></li>
+              <li><strong>병합 격자 &amp; 각주 복원:</strong> 세로 병합 분류(<code>핵심제어설비</code>)를 2행(<code>DEMO-SEN-200</code>)에 자동 전파하고 <code>[각주 #1]</code> 원문 결합</li>
+              <li><strong>암호화 색인 실측:</strong> <code>01_견적서.xlsx</code> <code>122.3ms</code> · <code>02_계약서.docx</code> <code>120.1ms</code> (<code>ENC_HWID_V2</code> 잠금)</li>
+            </ul>
+            <pre class="case-code-scroll"><code># [워드(.docx) 문서/계약/규정] 02_수정합의_계약서_v2.docx
+[수정 합의 계약서 v2] 산업용 제어반 제작·납품 하도급 계약서 (발주자: (주)테스트발주 / 수급자: (주)테스트수급)
+체결일: 2026년 11월 15일
+
+## 제1조 (계약 목적 및 확정 금액) 본 계약의 핵심 품목(DEMO-PLC-100) 공급가액은 확정 4,800만원(납품기한 2026년 12월 2일)으로 합의한다.[각주#1]
+
+### [워드 내장 표 #1] (컬럼: 분류 | 품목코드 | 품목명 | 확정공급단가 | 납품기한)
+- [표#1 행 #1] 분류: 핵심제어설비 | 품목코드: DEMO-PLC-100 | 품목명: 산업용 메인 PLC 제어반 | 확정공급단가: 4,800만원 | 납품기한: 2026년 12월 2일
+- [표#1 행 #2] 분류: 핵심제어설비 | 품목코드: DEMO-SEN-200 | 품목명: RS-485 산업용 센서 모듈 | 확정공급단가: 800만원 | 납품기한: 2026년 12월 2일
+
+## 제2조 (납품 및 검수 기한) 수급자는 계약 목적물을 2026년 12월 2일까지 납품 완료하며, 발주자의 검수 기간은 목적물 수령일로부터 30일로 하고 검수 확인서 미발급 시 청구 불가하다.
+
+## 제3조 (대금 지급 조건) 하도급 대금 지급기일은 목적물 수령일로부터 90일 이내 현금 지급하며, 대금 지급 지연이자율은 연 5%로 한다.
+
+## 제4조 (지체상금 및 하자담보) 납기 지연 시 수급자는 계약금액에 대해 1일당 0.5%의 지체상금을 상한 없음(무제한)으로 배상하며, 하자담보책임 기간은 납품일로부터 1년으로 한다.
+
+### [워드 각주(Footnotes) 특약·주석]
+- [각주 #1] 긴급 공정 단축 합의에 따라 DEMO-PLC-100 확정공급단가를 4,800만원(+600만원, +14.29%)으로 조정하고 납기를 2026년 12월 2일(+15일 연기)로 변경함.</code></pre>
+          </div>
+        </div>
+      </div>
+
+      <!-- TAB 2: Stage 17 Heterogeneous 1:1 Delta -->
+      <div id="case1-panel-2" class="case-panel">
+        <p class="section-lead" style="margin:0 0 12px;">
+          엑셀(<code>공급가액: 42000000</code>, <code>납품기한: 46343</code>)과 워드(<code>확정공급단가: 4,800만원</code>, <code>2026년 12월 2일</code>)처럼 파일 포맷·열 이름·숫자 단위가 달라도 LLM 토큰 <code>0</code> 소모로 <strong><code>5.06 ms</code></strong> 만에 1원·1일 오차 없이 대조한 실제 결과입니다.
+        </p>
+        <div class="table-wrap" style="margin-bottom:14px;">
+          <table>
+            <thead>
+              <tr>
+                <th>품목 (Entity Key)</th>
+                <th>정규화 비교 축</th>
+                <th>v1 엑셀 견적서</th>
+                <th>v2 워드 수정계약서</th>
+                <th>결정론 Delta 판정 (유령품목 0건)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td><strong>DEMO-PLC-100 (산업용 메인 PLC 제어반)</strong></td><td>단가/금액 (공급가액→확정공급단가)</td><td><code>42000000</code></td><td><code>4,800만원</code></td><td class="col-good"><strong>+600만원 (+14.29%)</strong> <span class="case-badge-crit">PRICE_INCREASE</span></td></tr><tr><td><strong>DEMO-PLC-100 (산업용 메인 PLC 제어반)</strong></td><td>납품기한</td><td><code>2026년 11월 17일</code></td><td><code>2026년 12월 2일</code></td><td class="col-good"><strong>+15일 연기</strong> <span class="case-badge-warn">DEADLINE_CHANGED</span></td></tr><tr><td><strong>DEMO-SEN-200 (RS-485 산업용 센서 모듈)</strong></td><td>납품기한</td><td><code>2026년 11월 17일</code></td><td><code>2026년 12월 2일</code></td><td class="col-good"><strong>+15일 연기</strong> <span class="case-badge-warn">DEADLINE_CHANGED</span></td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th style="width:18%;">조항 · 각주</th>
+                <th style="width:27%;">v1 견적서 기준</th>
+                <th style="width:35%;">v2 수정계약서 확정본</th>
+                <th style="width:20%;">수치 변동 / 상태</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td><strong>제3조 (대금 지급 조건)</strong></td><td>제3조 (대금 지급 조건) 구버전 견적 기준 하도급 대금 지급기일은 목적물 수령일로부터 30일 이내 현금 지급하며, 지연이자율은 연 15.5%로 한다.</td><td>제3조 (대금 지급 조건) 하도급 대금 지급기일은 목적물 수령일로부터 90일 이내 현금 지급하며, 대금 지급 지연이자율은 연 5%로 한다.</td><td class="col-bad"><code>30일 → 90일 (+60일 (+200.0%)), 연 15.5% → 연 5% (-10.5%p (-67.74%))</code></td></tr><tr><td><strong>제1조 (계약 목적 및 확정 금액)</strong></td><td>— (신설 조항)</td><td>제1조 (계약 목적 및 확정 금액) 본 계약의 핵심 품목(DEMO-PLC-100) 공급가액은 확정 4,800만원(납품기한 2026년 12월 2일)으로 합의한다.[각주#1]</td><td class="col-bad"><code>ADDED_CLAUSE</code></td></tr><tr><td><strong>제2조 (납품 및 검수 기한)</strong></td><td>— (신설 조항)</td><td>제2조 (납품 및 검수 기한) 수급자는 계약 목적물을 2026년 12월 2일까지 납품 완료하며, 발주자의 검수 기간은 목적물 수령일로부터 30일로 하고 검수 확인서 미발급 시 청구 불가하다.</td><td class="col-bad"><code>ADDED_CLAUSE</code></td></tr><tr><td><strong>제4조 (지체상금 및 하자담보)</strong></td><td>— (신설 조항)</td><td>제4조 (지체상금 및 하자담보) 납기 지연 시 수급자는 계약금액에 대해 1일당 0.5%의 지체상금을 상한 없음(무제한)으로 배상하며, 하자담보책임 기간은 납품일로부터 1년으로 한다.</td><td class="col-bad"><code>ADDED_CLAUSE</code></td></tr><tr><td><strong>[각주 #1]</strong></td><td>— (신설 조항)</td><td>[각주 #1] 긴급 공정 단축 합의에 따라 DEMO-PLC-100 확정공급단가를 4,800만원(+600만원, +14.29%)으로 조정하고 납기를 2026년 12월 2일(+15일 연기)로 변경함.</td><td class="col-bad"><code>ADDED_CLAUSE</code></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- TAB 3: Stage 19 Risk Radar & Stage 21 D-Day -->
+      <div id="case1-panel-3" class="case-panel">
+        <p class="section-lead" style="margin:0 0 12px;">
+          구버전 견적서(<code>v1</code>)는 <strong><code>SAFE (0점)</code></strong>인 반면, 수정계약서(<code>v2</code>)에 교묘히 삽입된 5대 하도급법·민법 독소조항을 <strong><code>2.83 ms</code></strong> 만에 <strong><code>CRITICAL (100점)</code></strong>으로 적발하고, 계약서에 적히지 않은 <strong>법정 강행 마감일(<code>+10일</code>·<code>+60일</code>)</strong>까지 <strong><code>3.5 ms</code></strong> 만에 역산했습니다. <em>(체결일 <code>2026-11-15</code> 및 삭제일 <code>11-17</code>·<code>10-01</code> 허위 경보 0건)</em>
+        </p>
+        <div class="table-wrap" style="margin-bottom:14px;">
+          <table>
+            <thead>
+              <tr>
+                <th style="width:24%;">위험 등급 · 규칙 ID</th>
+                <th style="width:24%;">대한민국 근거 법령</th>
+                <th>적발 사유 및 강행 효력 요약 (v2 수정계약서: CRITICAL 100/100)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td><span class="case-badge-crit">CRITICAL (+32)</span><br><code>SUBCONTRACT_PAYMENT_OVER_60D</code></td><td><strong>하도급법 제13조 제1항·제8항</strong></td><td>대금 지급기일 90일 약정 — 법정 상한(60일) 초과 구간에 공정위 고시 연 15.5% 지연이자 강행 발생</td></tr><tr><td><span class="case-badge-crit">CRITICAL (+28)</span><br><code>EXCESSIVE_DAILY_LIQUIDATED_DAMAGES</code></td><td><strong>민법 제398조 제2항 · 국가계약법 시행령 제74조</strong></td><td>과다 지체상금률 일 0.5% (연 환산 182.5%, 표준 0.075%~0.15%/일 대비 과중)</td></tr><tr><td><span class="case-badge-crit">CRITICAL (+28)</span><br><code>SUBCONTRACT_INDEFINITE_INSPECTION_HOLD</code></td><td><strong>하도급법 제9조 제2항 · 민법 제150조</strong></td><td>발주처 승인·검수 완료 시까지 무기한 대금 유예 독소조항 (납품 통지 후 10일 경과 시 합격 간주)</td></tr><tr><td><span class="case-badge-crit">CRITICAL (+28)</span><br><code>UNCAPPED_LIQUIDATED_DAMAGES</code></td><td><strong>민법 제398조 제2항</strong></td><td>지체상금 총액 상한선 미설정(무제한) 독소조항 — 계약금액의 10%~15% 이내 캡(Cap) 명시 필요</td></tr><tr><td><span class="case-badge-warn">HIGH (+20)</span><br><code>SUBCONTRACT_DELAY_INTEREST_UNDER_15_5</code></td><td><strong>하도급법 제13조 제8항</strong></td><td>지연이자율 연 5% 약정 — 하도급법 적용 거래 시 공정위 고시 이율(연 15.5%) 대비 과소 책정</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th style="width:18%;">마감일 · D-Day</th>
+                <th style="width:24%;">일정 유형 · 경보</th>
+                <th style="width:22%;">근거 조문</th>
+                <th>자동 역산 내역 (<code>Case1_Statutory_Deadlines.ics</code> 1:1 수록)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td><strong><code>2026-12-02</code></strong><br><small>D-8 (기준 2026-11-24)</small></td><td><strong>납품·인도·준공기일</strong><br><span class="case-badge-info">계약 명시·파생</span></td><td>계약 납품·준공기한</td><td>납품·준공기일: 2026-12-02</td></tr><tr><td><strong><code>2026-12-02</code></strong><br><small>D-8 (기준 2026-11-24)</small></td><td><strong>납품·인도·준공기일</strong><br><span class="case-badge-info">계약 명시·파생</span></td><td>계약 납품·준공기한</td><td>[DEMO-PLC-100 산업용 메인 PLC 제어반] 납품기한: 2026-12-02</td></tr><tr><td><strong><code>2026-12-02</code></strong><br><small>D-8 (기준 2026-11-24)</small></td><td><strong>납품·인도·준공기일</strong><br><span class="case-badge-info">계약 명시·파생</span></td><td>계약 납품·준공기한</td><td>[DEMO-SEN-200 RS-485 산업용 센서 모듈] 납품기한: 2026-12-02</td></tr><tr><td><strong><code>2026-12-02</code></strong><br><small>D-8 (기준 2026-11-24)</small></td><td><strong>약정 검수기한</strong><br><span class="case-badge-info">계약 명시·파생</span></td><td>약정 검수기한</td><td>검수기한: 2026-12-02</td></tr><tr><td><strong><code>2026-12-12</code></strong><br><small>D-18 (기준 2026-11-24)</small></td><td><strong>하도급 10일 간주검수 기한</strong><br><span class="case-badge-crit">법정 강행 위반 경보</span></td><td>하도급법 제9조 (10일 간주검수)</td><td>[DEMO-PLC-100 산업용 메인 PLC 제어반 외 1건] 납품일(2026-12-02) + 10일 법정 검수기한 (무통지 경과 시 합격 간주) ⚠️[약정 30일 &gt; 법정 10일 초과 주의]</td></tr><tr><td><strong><code>2027-01-31</code></strong><br><small>D-68 (기준 2026-11-24)</small></td><td><strong>하도급 60일 법정 지급상한</strong><br><span class="case-badge-crit">법정 강행 위반 경보</span></td><td>하도급법 제13조 (60일 지급상한 · 연 15.5%)</td><td>[DEMO-PLC-100 산업용 메인 PLC 제어반 외 1건] 납품일(2026-12-02) + 60일 법정 대금지급 상한 🚨[약정 90일 &gt; 법정 60일 초과 위반 — 익일부터 연 15.5% 지연이자 가산]</td></tr><tr><td><strong><code>2027-12-02</code></strong><br><small>D-373 (기준 2026-11-24)</small></td><td><strong>하자담보·무상보증 만료일</strong><br><span class="case-badge-info">계약 명시·파생</span></td><td>하자담보책임 약정 (1년)</td><td>기준일(2026-12-02) + 1년 하자담보 만료일</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- TAB 4: Bare 14B Fail Trace vs Fortress & Live Pure-JS L3 Simulator -->
+      <div id="case1-panel-4" class="case-panel">
+        <p class="section-lead" style="margin:0 0 12px;">
+          RTX 3060 12GB 실장비(<code>Stage 23-Eval</code>, 20건 풀 스위트 및 하도급법 <code>V06</code> 클러스터)에서 <strong>순정 맨몸 <code>Qwen3-14B</code>(Track A)</strong>·<strong>블라인드 2단계 자기감사(Track C)</strong>와 <strong><code>Fortress v3.0</code>(4B / 14B)</strong>을 정면 대결시킨 실측 대비표입니다.
+        </p>
+        <div class="table-wrap" style="margin-bottom:16px;">
+          <table>
+            <thead>
+              <tr>
+                <th style="width:20%;">검증 차원</th>
+                <th style="width:27%;">❌ 일반 파서 &amp; 순정 <code>Qwen3-14B</code><br><small>(Track A 맨몸 / Track C 자기감사)</small></th>
+                <th style="width:26%;">⚡ <code>Fortress v3.0 + 4B</code><br><small>(<code>2.33 GB · --no-think</code>)</small></th>
+                <th style="width:27%;">🏰 <code>Fortress v3.0 + 14B</code><br><small>(<code>8.38 GB · Thinking ON</code>)</small></th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>이종 파일 파싱<br>(<code>.xlsx</code> vs <code>.docx</code>)</strong></td>
+                <td class="col-bad"><code>&lt;w:del&gt;</code> 구단가·삭제행 <code>DEMO-OLD-999(9,900만원)</code> 유출, <code>[각주 #1]</code> 누락, <code>AnythingLLM</code> HWP/병합표 붕괴</td>
+                <td class="col-good" colspan="2">외부 <code>pip</code> <code>0개</code> 순수 파이썬으로 <code>&lt;w:del&gt;</code> 유출 <strong>0건</strong> · <code>1:1 Delta 4.5ms</code> · 5대 독소조항 <code>3.8ms</code> · 3-in-1 <code>.docx</code>/<code>.xlsx</code>/<code>.ics</code> <code>14ms</code> 완결</td>
+              </tr>
+              <tr>
+                <td><strong>한국 실정법 실측<br>(하도급 <code>V06</code> 포함 5건)</strong></td>
+                <td class="col-bad"><strong>Track A: <code>35.0 / 100</code></strong> (<code>49.9s</code> · <code>2,775자</code> 추론 후 10일 간주검수·60일 공제·15.5% 누락)<br><strong>Track C: <code>2.7 / 100</code></strong> (없는 <code>"민법 제415조"</code>·<code>192억</code> 환각)</td>
+                <td class="col-good"><strong><code>95.0 / 100</code> (공동 1위)</strong><br>평균 <strong><code>15.13s</code> (<code>3.3x</code> 빠름)</strong><br>Stage 10 원샷 <strong><code>100% (20/20)</code></strong></td>
+                <td class="col-good"><strong><code>94.0 / 100</code></strong> (사업기각 <code>94.0</code>)<br>종합 <strong><code>86.50</code> (<code>19W/1L, p=0.000040</code>)</strong><br>4대 무결성 <strong><code>100.0%</code></strong></td>
+              </tr>
+              <tr>
+                <td><strong>지연이자 1원 오차 검증<br>(제3조 90일·연 5% 특약)</strong></td>
+                <td class="col-bad">계약서 약정 <code>연 5%</code>를 그대로 쓰거나, 법정 <code>60일</code> 유예 공제를 빼먹고 90일·120일 전체에 이자를 곱함</td>
+                <td class="col-good" colspan="2"><code>L3 vault_stdlib</code>가 강행법규(<code>하도급법 제13조</code>: 60일 초과분 × 공정위 고시 <strong>연 15.5%</strong>)로 <strong>1원 오차 0.0%</strong> 확정 산출 + <code>Stage 10</code> 자릿수 오타 자동 교정</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- Client-Side Interactive Pure-JS L3 Subcontract Verifier -->
+        <div class="case-sim-box">
+          <div class="compare-title" style="margin-bottom:8px;">
+            <span>🧮 브라우저 즉시 체험: <code>L3</code> 하도급법 지연이자 · 간주검수 결정론 검증기 (서버 없이 <code>vault_stdlib</code> 수식 1:1 재현)</span>
+            <span class="tag-pill good">오차 0원 · 실시간 계산</span>
+          </div>
+          <div class="case-preset-row">
+            <span style="font-size:12.5px; color:var(--muted);">빠른 시나리오:</span>
+            <button type="button" class="case-preset-btn" onclick="setCase1Preset(4800, 90, 5.0)">Case 1 수정계약 v2 (4,800만 · 90일 · 약정 5%)</button>
+            <button type="button" class="case-preset-btn" onclick="setCase1Preset(10000, 120, 5.0)">Stage 23 V06 실측 (1억 · 120일 · 약정 5%)</button>
+            <button type="button" class="case-preset-btn" onclick="setCase1Preset(5600, 75, 0.0)">합계 5,600만(PLC+센서) · 75일 · 이자면제 0%</button>
+          </div>
+          <div class="case-sim-inputs">
+            <label>
+              <span>확정 계약금액 (만 원)</span>
+              <input id="c1-amt" type="number" min="10" step="100" value="4800" oninput="calcCase1Subcontract()" />
+            </label>
+            <label>
+              <span>목적물 수령 후 경과일수 (일)</span>
+              <input id="c1-days" type="number" min="1" max="1095" step="1" value="90" oninput="calcCase1Subcontract()" />
+            </label>
+            <label>
+              <span>계약서 약정 지연이자율 (연 %)</span>
+              <input id="c1-rate" type="number" min="0" max="30" step="0.5" value="5.0" oninput="calcCase1Subcontract()" />
+            </label>
+          </div>
+          <div id="c1-sim-output" class="case-sim-results"></div>
+        </div>
+      </div>
     </div>
   </section>
 
@@ -3667,8 +4094,77 @@ def compute_exact_sign_test(baseline_scores, treatment_scores, eps=1e-6):
     }
   }
 
+  function jumpToCaseLab() {
+    var sec = document.getElementById('case-study-lab');
+    if (sec) {
+      sec.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+  }
+
+  function showCase1Tab(idx) {
+    var btns = document.querySelectorAll('.case-tab-btn');
+    var panels = document.querySelectorAll('.case-panel');
+    for (var i = 0; i < btns.length; i++) {
+      btns[i].classList.toggle('active', i === (idx - 1));
+    }
+    for (var j = 0; j < panels.length; j++) {
+      panels[j].classList.toggle('active', j === (idx - 1));
+    }
+  }
+
+  function setCase1Preset(amtMan, days, rate) {
+    var elAmt = document.getElementById('c1-amt');
+    var elDays = document.getElementById('c1-days');
+    var elRate = document.getElementById('c1-rate');
+    if (elAmt) elAmt.value = amtMan;
+    if (elDays) elDays.value = days;
+    if (elRate) elRate.value = rate;
+    calcCase1Subcontract();
+  }
+
+  function fmtKrw(n) {
+    return Math.round(n).toLocaleString('ko-KR') + '원';
+  }
+
+  function calcCase1Subcontract() {
+    var out = document.getElementById('c1-sim-output');
+    if (!out) return;
+    var amtMan = Math.max(0, parseFloat((document.getElementById('c1-amt') || {}).value) || 0);
+    var days = Math.max(0, parseInt((document.getElementById('c1-days') || {}).value, 10) || 0);
+    var contractRate = Math.max(0, parseFloat((document.getElementById('c1-rate') || {}).value) || 0);
+    var principal = amtMan * 10000;
+    var overdueDays = Math.max(0, days - 60);
+    var l3Interest = Math.round(principal * 0.155 * (overdueDays / 365.0));
+    var l3Total = principal + l3Interest;
+    var badNoGrace = Math.round(principal * 0.155 * (days / 365.0));
+    var badContractRate = Math.round(principal * (contractRate / 100.0) * (overdueDays / 365.0));
+    var inspNote = days > 10
+      ? '하도급법 제9조 <strong>10일 간주검수 합격</strong> (미발급 청구불가 특약 무효)'
+      : '검수 10일 이내 구간 (서면 통지 대기)';
+    var rateWarn = contractRate < 15.5
+      ? '약정 연 ' + contractRate + '%는 법정 연 15.5% 미만 → <strong>강행법규 우선</strong>'
+      : '약정 연 ' + contractRate + '% 적용';
+    out.innerHTML =
+      '<div class="case-sim-card bad">'
+      + '<div style="font-weight:800; color:#fca5a5;">❌ 순정 LLM 오답 유형 1 (독소약정 그대로 적용)</div>'
+      + '<div class="case-sim-val" style="color:#fca5a5;">' + fmtKrw(badContractRate) + '</div>'
+      + '<div style="color:var(--muted);">계약서 약정 <code>연 ' + contractRate + '%</code>를 무비판 수용 → 법정 이자 대비 <strong>' + fmtKrw(badContractRate - l3Interest) + ' 과소 산정</strong></div>'
+      + '</div>'
+      + '<div class="case-sim-card bad">'
+      + '<div style="font-weight:800; color:#fca5a5;">❌ 순정 LLM 오답 유형 2 (60일 유예 공제 누락)</div>'
+      + '<div class="case-sim-val" style="color:#fca5a5;">' + fmtKrw(badNoGrace) + '</div>'
+      + '<div style="color:var(--muted);">제13조 60일 공제 없이 전체 <code>' + days + '일</code>을 곱함 → 법정 이자 대비 <strong>+' + fmtKrw(badNoGrace - l3Interest) + ' 과다 오답</strong></div>'
+      + '</div>'
+      + '<div class="case-sim-card good">'
+      + '<div style="font-weight:800; color:#6ee7b7;">✅ Fortress L3 확정 산출 (오차 0원)</div>'
+      + '<div class="case-sim-val" style="color:#6ee7b7;">' + fmtKrw(l3Interest) + ' <small style="font-size:12px;">(총 ' + fmtKrw(l3Total) + ')</small></div>'
+      + '<div style="color:#cbd5e1;">초과 <code>' + overdueDays + '일</code> × 연 <code>15.5%</code> / 365일 · ' + rateWarn + '<br>' + inspNote + '</div>'
+      + '</div>';
+  }
+
   (function initPortfolioUI() {
     setReadingMode('easy');
+    calcCase1Subcontract();
     var terms = document.querySelectorAll('.term-tip');
     for (var i = 0; i < terms.length; i++) {
       (function(el) {

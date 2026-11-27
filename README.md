@@ -105,6 +105,9 @@ flowchart TB
 | **Stage 22** | **[22부: 계약·법정 마감일정표 통합 `.docx` 제5절 & 5-시트 수식 `.xlsx` 제5시트 감사 보고서 익스포터](posts/22-stage22-unified-deadline-schedule-audit-report-exporter.md)** | `.ics` 달력 외 결재 품의서·정산 대장 내 마감일정 분리 및 5시트 `sharedStrings` 정합성 | `.docx` 제5절(`~19.4ms`) · 5-시트 `.xlsx` 제5시트(`MIN`/`SUM`, `~9.1ms`) + **`2.64GB` 0/82 유출 · `50/50`** |
 | **Stage 23** | **[23부: RTX 3060 `Qwen3-14B`·`4B` 3-트랙 라이브 벤치마크 & 4-Way 속도·정확도 Pareto 실증](posts/23-stage23-3track-live-qwen3-14b-eval-and-v11-calibration.md)** | 순정 `14B` 대 `Fortress v3.0` 외골격 기여도 분리 검증 & `Thinking ON`/`--no-think`/`4B` 속도·정확도 파레토 측정 | **20건 최종 Track B `86.50` vs 맨몸 `49.42` (`19W/1L p=0.000040`, 4대 무결성 `100%`)** · **`4B --no-think` `78.08` (`15.1s` `4.53x` · 실정법 `95.0` · Stage 10 `100%`)** |
 
+#### 🔬 실전 업종 케이스 스터디 (`Live Verified Artifacts`)
+* **[Case 1: 중소 건설·B2B 하도급 견적서(`.xlsx`) vs 수정계약서(`.docx`) 비행기 모드 오프라인 감사](posts/case1-construction-subcontract-offline-audit.md)** — 실제 입력 2종 + 3-in-1 결재 워드(`.docx`) + 5-시트 수식 엑셀(`.xlsx`) + RFC 5545 달력(`.ics`) 원본 파일 [`assets/case1/`](assets/case1/) 수록 및 일반 파서·순정 `14B` 실패 로그 정면 대조
+
 #### 📎 별첨 연구 노트 (외전 2편)
 * **[별첨 A: 단일 프롬프트의 한계를 넘는 '3-Way 서브에이전트 토너먼트' — 250문항 안전·편향 벤치마크 실증](posts/appendix-a-subagent-tournament-250-benchmark.md)**
 * **[별첨 B: 멀티세션 Split-Brain을 막는 `Dual-SSOT MVCC` 상태 원장과 `ThreadPoolExecutor` 병렬 수집기](posts/appendix-b-dual-ssot-mvcc-and-parallel-radar.md)**
@@ -138,8 +141,9 @@ flowchart TB
 
 ```text
 tejo1990.github.io/
-├── index.html      # 단일 파일 무의존성 인터랙티브 포트폴리오 웹앱 (🌱 쉽게 읽기 ↔ ⚙️ 엔지니어 원문 토글)
-├── posts/          # Stage 01 ~ Stage 23 본편 및 별첨 A·B 기술 아티클 마크다운 원문 (25편)
+├── index.html      # 단일 파일 무의존성 인터랙티브 포트폴리오 웹앱 (🌱 쉽게 읽기 ↔ ⚙️ 엔지니어 원문 토글 + Case 1 Lab)
+├── assets/case1/   # Case 1 실제 입력 2종(.xlsx/.docx) + 오프라인 생성 결재 산출물 3종(.docx/.xlsx/.ics)
+├── posts/          # Stage 01 ~ Stage 23 본편 + Case 1 + 별첨 A·B 마크다운 원문 (26편)
 ├── .nojekyll       # GitHub Pages 정적 에셋 직출 서빙 설정
 └── README.md       # 마스터 엔지니어링 포트폴리오 인덱스 & 로컬 실행 가이드
 ```

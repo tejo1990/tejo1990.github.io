@@ -1,0 +1,274 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Sovereign AI Fortress//Stage 21 Contract Deadline Radar//KO
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Sovereign 계약·법정기한 레이더
+X-WR-TIMEZONE:Asia/Seoul
+X-SOVEREIGN-AUDIT-SHA256:fa91b78d17101761969d4ede959137ef8169e0f7d9c175f363
+ 0f73ec68e039c1
+BEGIN:VEVENT
+UID:ef2f31db05f58511501f372c@sovereign-fortress.local
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:[납품·인도·준공기일] [워드 문서] [수정 합의 계
+ 약서 v2] 산업용 제어반 제작·납품 하도급 계약서 (발주
+ 자: (주)테스트발주 / 수급자: (주)테스트수급)
+CATEGORIES:DELIVERY_COMPLETION,UPCOMING_30D
+DESCRIPTION:문서명: [워드 문서] [수정 합의 계약서 v2] 산업
+ 용 제어반 제작·납품 하도급 계약서 (발주자: (주)테스
+ 트발주 / 수급자: (주)테스트수급) (CUSTOM-02_수정합의_계
+ 약서_v2)\n기한유형: 납품·인도·준공기일\n법정/계약근
+ 거: 계약 납품·준공기한\n기준일(2026-11-24) 대비: D-8\n상
+ 세내역: 납품·준공기일: 2026-12-02\n원문발췌: ## 제1조 (계
+ 약 목적 및 확정 금액) 본 계약의 핵심 품목(DEMO-PLC-100) 
+ 공급가액은 확정 4\,800만원(납품기한 2026년 12월 2일)으로
+  합의한다.[각주#1]
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P3D
+ACTION:DISPLAY
+DESCRIPTION:[D-3 사전알림] [납품·인도·준공기일] [워드 문
+ 서] [수정 합의 계약서 v2] 산업용 제어반 제작·납품 하
+ 도급 계약서 (발주자: (주)테스트발주 / 수급자: (주)테스
+ 트수급)
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:[D-1 마감임박] [납품·인도·준공기일] [워드 문
+ 서] [수정 합의 계약서 v2] 산업용 제어반 제작·납품 하
+ 도급 계약서 (발주자: (주)테스트발주 / 수급자: (주)테스
+ 트수급)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:aa93b5dcad6952a6803c747b@sovereign-fortress.local
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:[납품·인도·준공기일] [워드 문서] [수정 합의 계
+ 약서 v2] 산업용 제어반 제작·납품 하도급 계약서 (발주
+ 자: (주)테스트발주 / 수급자: (주)테스트수급) (DEMO-PLC-100
+  산업용 메인 PLC 제어반)
+CATEGORIES:DELIVERY_COMPLETION,UPCOMING_30D
+DESCRIPTION:문서명: [워드 문서] [수정 합의 계약서 v2] 산업
+ 용 제어반 제작·납품 하도급 계약서 (발주자: (주)테스
+ 트발주 / 수급자: (주)테스트수급) (CUSTOM-02_수정합의_계
+ 약서_v2)\n기한유형: 납품·인도·준공기일\n법정/계약근
+ 거: 계약 납품·준공기한\n기준일(2026-11-24) 대비: D-8\n상
+ 세내역: [DEMO-PLC-100 산업용 메인 PLC 제어반] 납품기한: 202
+ 6-12-02\n원문발췌: - [표#1 행 #1] 분류: 핵심제어설비 | 품
+ 목코드: DEMO-PLC-100 | 품목명: 산업용 메인 PLC 제어반 | 확
+ 정공급단가: 4\,800만원 | 납품기한: 2026년 12월 2일
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P3D
+ACTION:DISPLAY
+DESCRIPTION:[D-3 사전알림] [납품·인도·준공기일] [워드 문
+ 서] [수정 합의 계약서 v2] 산업용 제어반 제작·납품 하
+ 도급 계약서 (발주자: (주)테스트발주 / 수급자: (주)테스
+ 트수급) (DEMO-PLC-100 산업용 메인 PLC 제어반)
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:[D-1 마감임박] [납품·인도·준공기일] [워드 문
+ 서] [수정 합의 계약서 v2] 산업용 제어반 제작·납품 하
+ 도급 계약서 (발주자: (주)테스트발주 / 수급자: (주)테스
+ 트수급) (DEMO-PLC-100 산업용 메인 PLC 제어반)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:c2b1ad38b648d5ea2b1d9f98@sovereign-fortress.local
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:[납품·인도·준공기일] [워드 문서] [수정 합의 계
+ 약서 v2] 산업용 제어반 제작·납품 하도급 계약서 (발주
+ 자: (주)테스트발주 / 수급자: (주)테스트수급) (DEMO-SEN-200
+  RS-485 산업용 센서 모듈)
+CATEGORIES:DELIVERY_COMPLETION,UPCOMING_30D
+DESCRIPTION:문서명: [워드 문서] [수정 합의 계약서 v2] 산업
+ 용 제어반 제작·납품 하도급 계약서 (발주자: (주)테스
+ 트발주 / 수급자: (주)테스트수급) (CUSTOM-02_수정합의_계
+ 약서_v2)\n기한유형: 납품·인도·준공기일\n법정/계약근
+ 거: 계약 납품·준공기한\n기준일(2026-11-24) 대비: D-8\n상
+ 세내역: [DEMO-SEN-200 RS-485 산업용 센서 모듈] 납품기한: 202
+ 6-12-02\n원문발췌: - [표#1 행 #2] 분류: 핵심제어설비 | 품
+ 목코드: DEMO-SEN-200 | 품목명: RS-485 산업용 센서 모듈 | 확
+ 정공급단가: 800만원 | 납품기한: 2026년 12월 2일
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P3D
+ACTION:DISPLAY
+DESCRIPTION:[D-3 사전알림] [납품·인도·준공기일] [워드 문
+ 서] [수정 합의 계약서 v2] 산업용 제어반 제작·납품 하
+ 도급 계약서 (발주자: (주)테스트발주 / 수급자: (주)테스
+ 트수급) (DEMO-SEN-200 RS-485 산업용 센서 모듈)
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:[D-1 마감임박] [납품·인도·준공기일] [워드 문
+ 서] [수정 합의 계약서 v2] 산업용 제어반 제작·납품 하
+ 도급 계약서 (발주자: (주)테스트발주 / 수급자: (주)테스
+ 트수급) (DEMO-SEN-200 RS-485 산업용 센서 모듈)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:8580de6796a575a311c4dc62@sovereign-fortress.local
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:[약정 검수기한] [워드 문서] [수정 합의 계약서 v2] 
+ 산업용 제어반 제작·납품 하도급 계약서 (발주자: (주)
+ 테스트발주 / 수급자: (주)테스트수급)
+CATEGORIES:INSPECTION_DEADLINE,UPCOMING_30D
+DESCRIPTION:문서명: [워드 문서] [수정 합의 계약서 v2] 산업
+ 용 제어반 제작·납품 하도급 계약서 (발주자: (주)테스
+ 트발주 / 수급자: (주)테스트수급) (CUSTOM-02_수정합의_계
+ 약서_v2)\n기한유형: 약정 검수기한\n법정/계약근거: 약정
+  검수기한\n기준일(2026-11-24) 대비: D-8\n상세내역: 검수기
+ 한: 2026-12-02\n원문발췌: ## 제2조 (납품 및 검수 기한) 수
+ 급자는 계약 목적물을 2026년 12월 2일까지 납품 완료하며
+ \, 발주자의 검수 기간은 목적물 수령일로부터 30일로 하
+ 고 검수 확인서 미발급 시 청구 불가하다.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P3D
+ACTION:DISPLAY
+DESCRIPTION:[D-3 사전알림] [약정 검수기한] [워드 문서] [수
+ 정 합의 계약서 v2] 산업용 제어반 제작·납품 하도급 계
+ 약서 (발주자: (주)테스트발주 / 수급자: (주)테스트수급)
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:[D-1 마감임박] [약정 검수기한] [워드 문서] [수
+ 정 합의 계약서 v2] 산업용 제어반 제작·납품 하도급 계
+ 약서 (발주자: (주)테스트발주 / 수급자: (주)테스트수급)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ee0a02d7e9953fd8f8512431@sovereign-fortress.local
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:🚨[법령주의] [하도급 10일 간주검수 기한] [워드 
+ 문서] [수정 합의 계약서 v2] 산업용 제어반 제작·납품 
+ 하도급 계약서 (발주자: (주)테스트발주 / 수급자: (주)테
+ 스트수급)
+CATEGORIES:SUBCONTRACT_INSPECTION_10D,UPCOMING_30D
+DESCRIPTION:문서명: [워드 문서] [수정 합의 계약서 v2] 산업
+ 용 제어반 제작·납품 하도급 계약서 (발주자: (주)테스
+ 트발주 / 수급자: (주)테스트수급) (CUSTOM-02_수정합의_계
+ 약서_v2)\n기한유형: 하도급 10일 간주검수 기한\n법정/계
+ 약근거: 하도급법 제9조 (10일 간주검수)\n기준일(2026-11-24
+ ) 대비: D-18\n상세내역: [DEMO-PLC-100 산업용 메인 PLC 제어반
+  외 1건] 납품일(2026-12-02) + 10일 법정 검수기한 (무통지 
+ 경과 시 합격 간주) ⚠️[약정 30일 > 법정 10일 초과 주의
+ ]\n원문발췌: ## 제1조 (계약 목적 및 확정 금액) 본 계약
+ 의 핵심 품목(DEMO-PLC-100) 공급가액은 확정 4\,800만원(납품
+ 기한 2026년 12월 2일)으로 합의한다.[각주#1]
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P3D
+ACTION:DISPLAY
+DESCRIPTION:[D-3 사전알림] 🚨[법령주의] [하도급 10일 간주
+ 검수 기한] [워드 문서] [수정 합의 계약서 v2] 산업용 제
+ 어반 제작·납품 하도급 계약서 (발주자: (주)테스트발주
+  / 수급자: (주)테스트수급)
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:[D-1 마감임박] 🚨[법령주의] [하도급 10일 간주
+ 검수 기한] [워드 문서] [수정 합의 계약서 v2] 산업용 제
+ 어반 제작·납품 하도급 계약서 (발주자: (주)테스트발주
+  / 수급자: (주)테스트수급)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2794af24c108ed1f1cf038f3@sovereign-fortress.local
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:🚨[법령주의] [하도급 60일 법정 지급상한] [워드 
+ 문서] [수정 합의 계약서 v2] 산업용 제어반 제작·납품 
+ 하도급 계약서 (발주자: (주)테스트발주 / 수급자: (주)테
+ 스트수급)
+CATEGORIES:SUBCONTRACT_PAYMENT_60D,WATCH_90D
+DESCRIPTION:문서명: [워드 문서] [수정 합의 계약서 v2] 산업
+ 용 제어반 제작·납품 하도급 계약서 (발주자: (주)테스
+ 트발주 / 수급자: (주)테스트수급) (CUSTOM-02_수정합의_계
+ 약서_v2)\n기한유형: 하도급 60일 법정 지급상한\n법정/계
+ 약근거: 하도급법 제13조 (60일 지급상한 · 연 15.5%)\n기준
+ 일(2026-11-24) 대비: D-68\n상세내역: [DEMO-PLC-100 산업용 메인
+  PLC 제어반 외 1건] 납품일(2026-12-02) + 60일 법정 대금지급
+  상한 🚨[약정 90일 > 법정 60일 초과 위반 — 익일부터 
+ 연 15.5% 지연이자 가산]\n원문발췌: ## 제1조 (계약 목적 
+ 및 확정 금액) 본 계약의 핵심 품목(DEMO-PLC-100) 공급가액
+ 은 확정 4\,800만원(납품기한 2026년 12월 2일)으로 합의한
+ 다.[각주#1]
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P3D
+ACTION:DISPLAY
+DESCRIPTION:[D-3 사전알림] 🚨[법령주의] [하도급 60일 법정 
+ 지급상한] [워드 문서] [수정 합의 계약서 v2] 산업용 제
+ 어반 제작·납품 하도급 계약서 (발주자: (주)테스트발주
+  / 수급자: (주)테스트수급)
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:[D-1 마감임박] 🚨[법령주의] [하도급 60일 법정 
+ 지급상한] [워드 문서] [수정 합의 계약서 v2] 산업용 제
+ 어반 제작·납품 하도급 계약서 (발주자: (주)테스트발주
+  / 수급자: (주)테스트수급)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad2f931b494e878f18e554ad@sovereign-fortress.local
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271202
+DTEND;VALUE=DATE:20271203
+SUMMARY:[하자담보·무상보증 만료일] [워드 문서] [수정 합
+ 의 계약서 v2] 산업용 제어반 제작·납품 하도급 계약서 (
+ 발주자: (주)테스트발주 / 수급자: (주)테스트수급)
+CATEGORIES:WARRANTY_EXPIRY,SCHEDULED
+DESCRIPTION:문서명: [워드 문서] [수정 합의 계약서 v2] 산업
+ 용 제어반 제작·납품 하도급 계약서 (발주자: (주)테스
+ 트발주 / 수급자: (주)테스트수급) (CUSTOM-02_수정합의_계
+ 약서_v2)\n기한유형: 하자담보·무상보증 만료일\n법정/계
+ 약근거: 하자담보책임 약정 (1년)\n기준일(2026-11-24) 대비:
+  D-373\n상세내역: 기준일(2026-12-02) + 1년 하자담보 만료일\
+ n원문발췌: 하자담보책임 기간은 납품일로부터 1년
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P3D
+ACTION:DISPLAY
+DESCRIPTION:[D-3 사전알림] [하자담보·무상보증 만료일] [워
+ 드 문서] [수정 합의 계약서 v2] 산업용 제어반 제작·납
+ 품 하도급 계약서 (발주자: (주)테스트발주 / 수급자: (주
+ )테스트수급)
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:[D-1 마감임박] [하자담보·무상보증 만료일] [워
+ 드 문서] [수정 합의 계약서 v2] 산업용 제어반 제작·납
+ 품 하도급 계약서 (발주자: (주)테스트발주 / 수급자: (주
+ )테스트수급)
+END:VALARM
+END:VEVENT
+END:VCALENDAR
