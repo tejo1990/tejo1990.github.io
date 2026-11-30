@@ -1,0 +1,228 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Sovereign AI Fortress//Stage 21 Contract Deadline Radar//KO
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Sovereign 계약·법정기한 레이더
+X-WR-TIMEZONE:Asia/Seoul
+X-SOVEREIGN-AUDIT-SHA256:4a722e7a1dee833eef8a655cd347636d09e88f1f9a94b6aa39
+ aa4b827f85d5af
+BEGIN:VEVENT
+UID:308687e3b70ac5e09e9e6230@sovereign-fortress.local
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:[납품·인도·준공기일] [한글(.hwpx) 문서] [제안요청
+ 서] 공공 AI 통합지식플랫폼 구축사업 RFP (한국테스트디
+ 지털진흥원) (PUB-SW-01 AI 코어·RAG 엔진 구축)
+CATEGORIES:DELIVERY_COMPLETION,SCHEDULED
+DESCRIPTION:문서명: [한글(.hwpx) 문서] [제안요청서] 공공 AI 
+ 통합지식플랫폼 구축사업 RFP (한국테스트디지털진흥원)
+  (CUSTOM-01_공공AI플랫폼_제안요청서_RFP)\n기한유형: 납품·
+ 인도·준공기일\n법정/계약근거: 계약 납품·준공기한\n
+ 기준일(2026-11-30) 대비: D-151\n상세내역: [PUB-SW-01 AI 코어·R
+ AG 엔진 구축] 납품기한: 2027-04-30\n원문발췌: - [표#1 행 #1]
+  분류: SW구축 | 품목코드: PUB-SW-01 | 품목명: AI 코어·RAG 
+ 엔진 구축 | 과업요건: 온프레미스 RAG·HWPX 파서(상주 6명
+ ) | 공급가액: 240\,000\,000원 | 납품기한: 2027-04-30
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P3D
+ACTION:DISPLAY
+DESCRIPTION:[D-3 사전알림] [납품·인도·준공기일] [한글(.hwpx
+ ) 문서] [제안요청서] 공공 AI 통합지식플랫폼 구축사업 R
+ FP (한국테스트디지털진흥원) (PUB-SW-01 AI 코어·RAG 엔진 
+ 구축)
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:[D-1 마감임박] [납품·인도·준공기일] [한글(.hwpx
+ ) 문서] [제안요청서] 공공 AI 통합지식플랫폼 구축사업 R
+ FP (한국테스트디지털진흥원) (PUB-SW-01 AI 코어·RAG 엔진 
+ 구축)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:8e3895a3234f3de988694921@sovereign-fortress.local
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:[납품·인도·준공기일] [한글(.hwpx) 문서] [제안요청
+ 서] 공공 AI 통합지식플랫폼 구축사업 RFP (한국테스트디
+ 지털진흥원) (PUB-HW-02 국정원 N2SF 보안서버·망연계)
+CATEGORIES:DELIVERY_COMPLETION,SCHEDULED
+DESCRIPTION:문서명: [한글(.hwpx) 문서] [제안요청서] 공공 AI 
+ 통합지식플랫폼 구축사업 RFP (한국테스트디지털진흥원)
+  (CUSTOM-01_공공AI플랫폼_제안요청서_RFP)\n기한유형: 납품·
+ 인도·준공기일\n법정/계약근거: 계약 납품·준공기한\n
+ 기준일(2026-11-30) 대비: D-151\n상세내역: [PUB-HW-02 국정원 N2
+ SF 보안서버·망연계] 납품기한: 2027-04-30\n원문발췌: - [표
+ #1 행 #2] 분류: 인프라 | 품목코드: PUB-HW-02 | 품목명: 국정
+ 원 N2SF 보안서버·망연계 | 과업요건: 64KB 헤더잠금·망연
+ 계 장비 2식 | 공급가액: 120\,000\,000원 | 납품기한: 2027-04-3
+ 0
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P3D
+ACTION:DISPLAY
+DESCRIPTION:[D-3 사전알림] [납품·인도·준공기일] [한글(.hwpx
+ ) 문서] [제안요청서] 공공 AI 통합지식플랫폼 구축사업 R
+ FP (한국테스트디지털진흥원) (PUB-HW-02 국정원 N2SF 보안서
+ 버·망연계)
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:[D-1 마감임박] [납품·인도·준공기일] [한글(.hwpx
+ ) 문서] [제안요청서] 공공 AI 통합지식플랫폼 구축사업 R
+ FP (한국테스트디지털진흥원) (PUB-HW-02 국정원 N2SF 보안서
+ 버·망연계)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:7a64d448f40be3ba12a97092@sovereign-fortress.local
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:[납품·인도·준공기일] [한글(.hwpx) 문서] [제안요청
+ 서] 공공 AI 통합지식플랫폼 구축사업 RFP (한국테스트디
+ 지털진흥원)
+CATEGORIES:DELIVERY_COMPLETION,SCHEDULED
+DESCRIPTION:문서명: [한글(.hwpx) 문서] [제안요청서] 공공 AI 
+ 통합지식플랫폼 구축사업 RFP (한국테스트디지털진흥원)
+  (CUSTOM-01_공공AI플랫폼_제안요청서_RFP)\n기한유형: 납품·
+ 인도·준공기일\n법정/계약근거: 계약 납품·준공기한\n
+ 기준일(2026-11-30) 대비: D-151\n상세내역: 납품·준공기일: 2
+ 027-04-30\n원문발췌: ## 제10조 (지체상금): 계약상대자가 
+ 납품기한(2027-04-30) 내에 과업을 완료하지 못한 경우 지
+ 체일수 매 1일당 계약금액의 일 0.25%(지체상금률 0.25%)를 
+ 지체상금으로 부과하며\, 지체상금 총액 상한선은 계약
+ 금액의 30%로 한다.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P3D
+ACTION:DISPLAY
+DESCRIPTION:[D-3 사전알림] [납품·인도·준공기일] [한글(.hwpx
+ ) 문서] [제안요청서] 공공 AI 통합지식플랫폼 구축사업 R
+ FP (한국테스트디지털진흥원)
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:[D-1 마감임박] [납품·인도·준공기일] [한글(.hwpx
+ ) 문서] [제안요청서] 공공 AI 통합지식플랫폼 구축사업 R
+ FP (한국테스트디지털진흥원)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2adc95fcdea927080f559ea0@sovereign-fortress.local
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20270510
+DTEND;VALUE=DATE:20270511
+SUMMARY:[하도급 10일 간주검수 기한] [한글(.hwpx) 문서] [제
+ 안요청서] 공공 AI 통합지식플랫폼 구축사업 RFP (한국테
+ 스트디지털진흥원)
+CATEGORIES:SUBCONTRACT_INSPECTION_10D,SCHEDULED
+DESCRIPTION:문서명: [한글(.hwpx) 문서] [제안요청서] 공공 AI 
+ 통합지식플랫폼 구축사업 RFP (한국테스트디지털진흥원)
+  (CUSTOM-01_공공AI플랫폼_제안요청서_RFP)\n기한유형: 하도
+ 급 10일 간주검수 기한\n법정/계약근거: 하도급법 제9조 (
+ 10일 간주검수)\n기준일(2026-11-30) 대비: D-161\n상세내역: [P
+ UB-SW-01 AI 코어·RAG 엔진 구축 외 1건] 납품일(2027-04-30) + 10
+ 일 법정 검수기한 (무통지 경과 시 합격 간주)\n원문발췌
+ : - [표#1 행 #1] 분류: SW구축 | 품목코드: PUB-SW-01 | 품목명:
+  AI 코어·RAG 엔진 구축 | 과업요건: 온프레미스 RAG·HWPX 
+ 파서(상주 6명) | 공급가액: 240\,000\,000원 | 납품기한: 2027-
+ 04-30
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P3D
+ACTION:DISPLAY
+DESCRIPTION:[D-3 사전알림] [하도급 10일 간주검수 기한] [한
+ 글(.hwpx) 문서] [제안요청서] 공공 AI 통합지식플랫폼 구
+ 축사업 RFP (한국테스트디지털진흥원)
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:[D-1 마감임박] [하도급 10일 간주검수 기한] [한
+ 글(.hwpx) 문서] [제안요청서] 공공 AI 통합지식플랫폼 구
+ 축사업 RFP (한국테스트디지털진흥원)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:56ef68359b78d1adcf203006@sovereign-fortress.local
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20270629
+DTEND;VALUE=DATE:20270630
+SUMMARY:[하도급 60일 법정 지급상한] [한글(.hwpx) 문서] [제
+ 안요청서] 공공 AI 통합지식플랫폼 구축사업 RFP (한국테
+ 스트디지털진흥원)
+CATEGORIES:SUBCONTRACT_PAYMENT_60D,SCHEDULED
+DESCRIPTION:문서명: [한글(.hwpx) 문서] [제안요청서] 공공 AI 
+ 통합지식플랫폼 구축사업 RFP (한국테스트디지털진흥원)
+  (CUSTOM-01_공공AI플랫폼_제안요청서_RFP)\n기한유형: 하도
+ 급 60일 법정 지급상한\n법정/계약근거: 하도급법 제13조 
+ (60일 지급상한 · 연 15.5%)\n기준일(2026-11-30) 대비: D-211\n
+ 상세내역: [PUB-SW-01 AI 코어·RAG 엔진 구축 외 1건] 납품일(
+ 2027-04-30) + 60일 법정 대금지급 상한 (초과 시 연 15.5% 지
+ 연이자 발생)\n원문발췌: - [표#1 행 #1] 분류: SW구축 | 품
+ 목코드: PUB-SW-01 | 품목명: AI 코어·RAG 엔진 구축 | 과업요
+ 건: 온프레미스 RAG·HWPX 파서(상주 6명) | 공급가액: 240\,00
+ 0\,000원 | 납품기한: 2027-04-30
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P3D
+ACTION:DISPLAY
+DESCRIPTION:[D-3 사전알림] [하도급 60일 법정 지급상한] [한
+ 글(.hwpx) 문서] [제안요청서] 공공 AI 통합지식플랫폼 구
+ 축사업 RFP (한국테스트디지털진흥원)
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:[D-1 마감임박] [하도급 60일 법정 지급상한] [한
+ 글(.hwpx) 문서] [제안요청서] 공공 AI 통합지식플랫폼 구
+ 축사업 RFP (한국테스트디지털진흥원)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:30dfa83a856b7ffdc8ddd91b@sovereign-fortress.local
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20290430
+DTEND;VALUE=DATE:20290501
+SUMMARY:[하자담보·무상보증 만료일] [한글(.hwpx) 문서] [제
+ 안요청서] 공공 AI 통합지식플랫폼 구축사업 RFP (한국테
+ 스트디지털진흥원)
+CATEGORIES:WARRANTY_EXPIRY,SCHEDULED
+DESCRIPTION:문서명: [한글(.hwpx) 문서] [제안요청서] 공공 AI 
+ 통합지식플랫폼 구축사업 RFP (한국테스트디지털진흥원)
+  (CUSTOM-01_공공AI플랫폼_제안요청서_RFP)\n기한유형: 하자
+ 담보·무상보증 만료일\n법정/계약근거: 하자담보책임 
+ 약정 (2년)\n기준일(2026-11-30) 대비: D-882\n상세내역: 기준
+ 일(2027-04-30) + 2년 하자담보 만료일\n원문발췌: 하자담보 
+ 기간은 2년
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P3D
+ACTION:DISPLAY
+DESCRIPTION:[D-3 사전알림] [하자담보·무상보증 만료일] [한
+ 글(.hwpx) 문서] [제안요청서] 공공 AI 통합지식플랫폼 구
+ 축사업 RFP (한국테스트디지털진흥원)
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:[D-1 마감임박] [하자담보·무상보증 만료일] [한
+ 글(.hwpx) 문서] [제안요청서] 공공 AI 통합지식플랫폼 구
+ 축사업 RFP (한국테스트디지털진흥원)
+END:VALARM
+END:VEVENT
+END:VCALENDAR

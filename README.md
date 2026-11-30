@@ -110,6 +110,7 @@ flowchart TB
 #### 🔬 실전 업종 케이스 스터디 (`Live Verified Artifacts`)
 * **[Case 1: 중소 건설·B2B 하도급 견적서(`.xlsx`) vs 수정계약서(`.docx`) 비행기 모드 오프라인 감사](posts/case1-construction-subcontract-offline-audit.md)** — 실제 입력 2종 + 3-in-1 결재 워드(`.docx`) + 5-시트 수식 엑셀(`.xlsx`) + RFC 5545 달력(`.ics`) 원본 파일 [`assets/case1/`](assets/case1/) 수록 및 4-Way 실전 대안 비교·`L3` 하도급 지연이자 계산기
 * **[Case 2: 방산·2/3차 제조 NDA 기술규격서(`.pptx`) vs 설계변경통보서(`ECO .xlsx`) 오프라인 감사 & 0B 포렌식 실증](posts/case2-defense-manufacturing-nda-eco-offline-audit.md)** — `vMerge` 병합표·`notesSlide1.xml` 발표자 노트 해독, 공학규격(`kW`·`℃`) Delta, 방산 5대 독소조항(`CRITICAL 100점`), `64KB` 헤더 잠금·슬랙 소거 후 평문 `0 B` 실증 및 [`assets/case2/`](assets/case2/) 5종 + `L3` 제조 납품대금 연동제·금형 유치권·MOQ 계산기
+* **[Case 3: 공공 조달·SW/SI 입찰 RFP(`.hwpx` 중첩표) vs 내부 입찰원가(`.xlsx`) 오프라인 감사 실증](posts/case3-public-procurement-hwpx-rfp-offline-audit.md)** — `KS X 6101` 셀 내 중첩표(`<hp:tbl>`) ↔ 2-시트 수식 교차 Delta, 역방향 6대 공공 독소조항(지체상한 `30%`·`3.3%` 상주 위장도급, `CRITICAL 100점`), [`assets/case3/`](assets/case3/) 5종 + `L3` 공공 ESC(`90일·±3%`)·5인 상전이/3.3% 3년 소급 계산기
 
 #### 📎 별첨 연구 노트 (외전 3편)
 * **[별첨 A: 단일 프롬프트의 한계를 넘는 '3-Way 서브에이전트 토너먼트' — 250문항 안전·편향 벤치마크 실증](posts/appendix-a-subagent-tournament-250-benchmark.md)**
