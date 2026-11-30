@@ -1,0 +1,180 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Sovereign AI Fortress//Stage 21 Contract Deadline Radar//KO
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Sovereign 계약·법정기한 레이더
+X-WR-TIMEZONE:Asia/Seoul
+X-SOVEREIGN-AUDIT-SHA256:533c18761fb90712b997c239c7b693e2b4164cf33f04d32c4d
+ f2268043a74d34
+BEGIN:VEVENT
+UID:ab9de3d5e2c8bfc5328fa004@sovereign-fortress.local
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:[납품·인도·준공기일] [엑셀 표/단가 데이터] 02_ECO
+ _설계변경_원가통보서_Rev2.xlsx (DEF-PSU-400 군용 400Hz 전원
+ 모듈)
+CATEGORIES:DELIVERY_COMPLETION,UPCOMING_30D
+DESCRIPTION:문서명: [엑셀 표/단가 데이터] 02_ECO_설계변경_
+ 원가통보서_Rev2.xlsx (CUSTOM-02_ECO_설계변경_원가통보서_Rev2
+ )\n기한유형: 납품·인도·준공기일\n법정/계약근거: 계약
+  납품·준공기한\n기준일(2026-11-30) 대비: D-28\n상세내역: [
+ DEF-PSU-400 군용 400Hz 전원모듈] 납품예정일: 2026-12-28\n원문
+ 발췌: - [ECO_변경내역및특약 행 #1] 구분: 전원제어부 | 품
+ 목코드: DEF-PSU-400 | 품목명: 군용 400Hz 전원모듈 | 핵심규
+ 격(정격출력): 7.5kW | 핵심규격(동작온도): 155℃ | 공급단
+ 가: 78500000 | 납품예정일: 2026년 12월 28일
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P3D
+ACTION:DISPLAY
+DESCRIPTION:[D-3 사전알림] [납품·인도·준공기일] [엑셀 표/
+ 단가 데이터] 02_ECO_설계변경_원가통보서_Rev2.xlsx (DEF-PSU-4
+ 00 군용 400Hz 전원모듈)
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:[D-1 마감임박] [납품·인도·준공기일] [엑셀 표/
+ 단가 데이터] 02_ECO_설계변경_원가통보서_Rev2.xlsx (DEF-PSU-4
+ 00 군용 400Hz 전원모듈)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:982e162e921eb1c6020f0b6f@sovereign-fortress.local
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:[납품·인도·준공기일] [엑셀 표/단가 데이터] 02_ECO
+ _설계변경_원가통보서_Rev2.xlsx (DEF-CON-220 EMI 차폐 커넥터)
+CATEGORIES:DELIVERY_COMPLETION,UPCOMING_30D
+DESCRIPTION:문서명: [엑셀 표/단가 데이터] 02_ECO_설계변경_
+ 원가통보서_Rev2.xlsx (CUSTOM-02_ECO_설계변경_원가통보서_Rev2
+ )\n기한유형: 납품·인도·준공기일\n법정/계약근거: 계약
+  납품·준공기한\n기준일(2026-11-30) 대비: D-28\n상세내역: [
+ DEF-CON-220 EMI 차폐 커넥터] 납품예정일: 2026-12-28\n원문발
+ 췌: - [ECO_변경내역및특약 행 #2] 구분: 전원제어부 | 품목
+ 코드: DEF-CON-220 | 품목명: EMI 차폐 커넥터 | 핵심규격(정
+ 격출력): 28V | 핵심규격(동작온도): 105℃ | 공급단가: 12000
+ 000 | 납품예정일: 2026년 12월 28일
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P3D
+ACTION:DISPLAY
+DESCRIPTION:[D-3 사전알림] [납품·인도·준공기일] [엑셀 표/
+ 단가 데이터] 02_ECO_설계변경_원가통보서_Rev2.xlsx (DEF-CON-2
+ 20 EMI 차폐 커넥터)
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:[D-1 마감임박] [납품·인도·준공기일] [엑셀 표/
+ 단가 데이터] 02_ECO_설계변경_원가통보서_Rev2.xlsx (DEF-CON-2
+ 20 EMI 차폐 커넥터)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:be762bc16722e48c44e9c287@sovereign-fortress.local
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:🚨[법령주의] [하도급 10일 간주검수 기한] [엑셀 
+ 표/단가 데이터] 02_ECO_설계변경_원가통보서_Rev2.xlsx
+CATEGORIES:SUBCONTRACT_INSPECTION_10D,WATCH_90D
+DESCRIPTION:문서명: [엑셀 표/단가 데이터] 02_ECO_설계변경_
+ 원가통보서_Rev2.xlsx (CUSTOM-02_ECO_설계변경_원가통보서_Rev2
+ )\n기한유형: 하도급 10일 간주검수 기한\n법정/계약근거:
+  하도급법 제9조 (10일 간주검수)\n기준일(2026-11-30) 대비: 
+ D-38\n상세내역: [DEF-PSU-400 군용 400Hz 전원모듈 외 1건] 납
+ 품일(2026-12-28) + 10일 법정 검수기한 (무통지 경과 시 합
+ 격 간주) ⚠️[약정 30일 > 법정 10일 초과 주의]\n원문발
+ 췌: - [ECO_변경내역및특약 행 #1] 구분: 전원제어부 | 품목
+ 코드: DEF-PSU-400 | 품목명: 군용 400Hz 전원모듈 | 핵심규격(
+ 정격출력): 7.5kW | 핵심규격(동작온도): 155℃ | 공급단가: 
+ 78500000 | 납품예정일: 2026년 12월 28일
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P3D
+ACTION:DISPLAY
+DESCRIPTION:[D-3 사전알림] 🚨[법령주의] [하도급 10일 간주
+ 검수 기한] [엑셀 표/단가 데이터] 02_ECO_설계변경_원가통
+ 보서_Rev2.xlsx
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:[D-1 마감임박] 🚨[법령주의] [하도급 10일 간주
+ 검수 기한] [엑셀 표/단가 데이터] 02_ECO_설계변경_원가통
+ 보서_Rev2.xlsx
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ed30bd60ad01852d3a4721bd@sovereign-fortress.local
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270227
+SUMMARY:[하도급 60일 법정 지급상한] [엑셀 표/단가 데이터]
+  02_ECO_설계변경_원가통보서_Rev2.xlsx
+CATEGORIES:SUBCONTRACT_PAYMENT_60D,WATCH_90D
+DESCRIPTION:문서명: [엑셀 표/단가 데이터] 02_ECO_설계변경_
+ 원가통보서_Rev2.xlsx (CUSTOM-02_ECO_설계변경_원가통보서_Rev2
+ )\n기한유형: 하도급 60일 법정 지급상한\n법정/계약근거:
+  하도급법 제13조 (60일 지급상한 · 연 15.5%)\n기준일(2026-1
+ 1-30) 대비: D-88\n상세내역: [DEF-PSU-400 군용 400Hz 전원모듈 
+ 외 1건] 납품일(2026-12-28) + 60일 법정 대금지급 상한 (초과
+  시 연 15.5% 지연이자 발생)\n원문발췌: - [ECO_변경내역및
+ 특약 행 #1] 구분: 전원제어부 | 품목코드: DEF-PSU-400 | 품
+ 목명: 군용 400Hz 전원모듈 | 핵심규격(정격출력): 7.5kW | 
+ 핵심규격(동작온도): 155℃ | 공급단가: 78500000 | 납품예정
+ 일: 2026년 12월 28일
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P3D
+ACTION:DISPLAY
+DESCRIPTION:[D-3 사전알림] [하도급 60일 법정 지급상한] [엑
+ 셀 표/단가 데이터] 02_ECO_설계변경_원가통보서_Rev2.xlsx
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:[D-1 마감임박] [하도급 60일 법정 지급상한] [엑
+ 셀 표/단가 데이터] 02_ECO_설계변경_원가통보서_Rev2.xlsx
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:212422e59e18c1ef4c39df73@sovereign-fortress.local
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20281228
+DTEND;VALUE=DATE:20281229
+SUMMARY:[하자담보·무상보증 만료일] [엑셀 표/단가 데이터
+ ] 02_ECO_설계변경_원가통보서_Rev2.xlsx
+CATEGORIES:WARRANTY_EXPIRY,SCHEDULED
+DESCRIPTION:문서명: [엑셀 표/단가 데이터] 02_ECO_설계변경_
+ 원가통보서_Rev2.xlsx (CUSTOM-02_ECO_설계변경_원가통보서_Rev2
+ )\n기한유형: 하자담보·무상보증 만료일\n법정/계약근거
+ : 하자담보·무상보증 만료\n기준일(2026-11-30) 대비: D-759\n
+ 상세내역: 하자담보·보증 만료일: 2028-12-28\n원문발췌: - 
+ [시트주석] 제8조 (검수 및 하자담보) 발주처의 인수검사
+  기간은 목적물 수령일로부터 30일로 하며\, 하자담보책
+ 임 만료일은 2028년 12월 28일로 한다.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P3D
+ACTION:DISPLAY
+DESCRIPTION:[D-3 사전알림] [하자담보·무상보증 만료일] [엑
+ 셀 표/단가 데이터] 02_ECO_설계변경_원가통보서_Rev2.xlsx
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:[D-1 마감임박] [하자담보·무상보증 만료일] [엑
+ 셀 표/단가 데이터] 02_ECO_설계변경_원가통보서_Rev2.xlsx
+END:VALARM
+END:VEVENT
+END:VCALENDAR

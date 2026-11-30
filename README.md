@@ -108,7 +108,8 @@ flowchart TB
 | **Stage 23** | **[23부: RTX 3060 `Qwen3-14B`·`4B` 3-트랙 라이브 벤치마크 & 4-Way 속도·정확도 Pareto 실증](posts/23-stage23-3track-live-qwen3-14b-eval-and-v11-calibration.md)** | 순정 `14B` 대 `Fortress v3.0` 외골격 기여도 분리 검증 & `Thinking ON`/`--no-think`/`4B` 속도·정확도 파레토 측정 | **20건 최종 Track B `86.50` vs 맨몸 `49.42` (`19W/1L p=0.000040`, 4대 무결성 `100%`)** · **`4B --no-think` `78.08` (`15.1s` `4.53x` · 실정법 `95.0` · Stage 10 `100%`)** |
 
 #### 🔬 실전 업종 케이스 스터디 (`Live Verified Artifacts`)
-* **[Case 1: 중소 건설·B2B 하도급 견적서(`.xlsx`) vs 수정계약서(`.docx`) 비행기 모드 오프라인 감사](posts/case1-construction-subcontract-offline-audit.md)** — 실제 입력 2종 + 3-in-1 결재 워드(`.docx`) + 5-시트 수식 엑셀(`.xlsx`) + RFC 5545 달력(`.ics`) 원본 파일 [`assets/case1/`](assets/case1/) 수록 및 일반 파서·순정 `14B` 실패 로그 정면 대조
+* **[Case 1: 중소 건설·B2B 하도급 견적서(`.xlsx`) vs 수정계약서(`.docx`) 비행기 모드 오프라인 감사](posts/case1-construction-subcontract-offline-audit.md)** — 실제 입력 2종 + 3-in-1 결재 워드(`.docx`) + 5-시트 수식 엑셀(`.xlsx`) + RFC 5545 달력(`.ics`) 원본 파일 [`assets/case1/`](assets/case1/) 수록 및 4-Way 실전 대안 비교·`L3` 하도급 지연이자 계산기
+* **[Case 2: 방산·2/3차 제조 NDA 기술규격서(`.pptx`) vs 설계변경통보서(`ECO .xlsx`) 오프라인 감사 & 0B 포렌식 실증](posts/case2-defense-manufacturing-nda-eco-offline-audit.md)** — `vMerge` 병합표·`notesSlide1.xml` 발표자 노트 해독, 공학규격(`kW`·`℃`) Delta, 방산 5대 독소조항(`CRITICAL 100점`), `64KB` 헤더 잠금·슬랙 소거 후 평문 `0 B` 실증 및 [`assets/case2/`](assets/case2/) 5종 + `L3` 제조 납품대금 연동제·금형 유치권·MOQ 계산기
 
 #### 📎 별첨 연구 노트 (외전 3편)
 * **[별첨 A: 단일 프롬프트의 한계를 넘는 '3-Way 서브에이전트 토너먼트' — 250문항 안전·편향 벤치마크 실증](posts/appendix-a-subagent-tournament-250-benchmark.md)**
