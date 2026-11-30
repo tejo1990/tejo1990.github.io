@@ -1039,9 +1039,9 @@
             <span class="tag-pill warn">체급 만능주의 한계</span>
           </div>
           <ul>
-            <li><em>"그럼 <code>DGX Spark($6,950)</code> 같은 128GB 전용 기기에 최신 대형 모델(<code>Gemma 4 31B</code>·<code>gpt-oss 120B</code>)만 깔면 해결될까?"</em></li>
-            <li>일반 코딩·상식 추론은 올라가지만, <strong>도서관(<code>L2</code>)·계산기(<code>L3</code>) 없이 두뇌만 돌리면 ① 내 PC 한글(<code>.hwp</code>)·PPT·엑셀·워드 표 판독 <code>0%</code>, ② 법령 단서 함정에 동조, ③ 원(₩) 단위 이자 암산과 <code>0</code> 누락 오타를 스스로 잡지 못합니다.</strong></li>
-            <li>게다가 <span class="term-tip" tabindex="0" data-term="roofline_bw">메모리 대역폭(273 GB/s) 병목</span>으로 <code>31B Dense</code> 출력(<code>11.1 TPS</code>)은 오히려 답답하고 3년 비용(<code>$7,088</code>)은 <strong>15.8배</strong>나 듭니다.</li>
+            <li><em>"그럼 <code>DGX Spark</code>(출시가 <code>$3,999</code> → 2026 하반기 시가 <code>~$6,950</code>) 같은 128GB 전용 기기에 대형 모델(<code>Gemma 4 31B</code>)만 순정 단독으로 깔면 해결될까?"</em></li>
+            <li>일반 코딩·상식 추론은 올라가지만, <strong>도서관(<code>L2</code>)·계산기(<code>L3</code>)·파서 없이 가중치만 단독 구동하면 ① 내 PC 한글(<code>.hwp</code>)·병합 엑셀·변경추적 워드 구조 대조 불가, ② 법령 단서 함정에 동조, ③ 원(₩) 단위 이자 암산과 <code>0</code> 누락 오타를 스스로 잡지 못합니다.</strong></li>
+            <li>게다가 <span class="term-tip" tabindex="0" data-term="roofline_bw">메모리 대역폭(273 GB/s) 병목</span>으로 <code>31B Dense</code> 출력(<code>11.1 TPS</code>)이 느리고, 시가 기준 3년 비용(<code>~$7,088</code>)은 중고 본체 포함 전체 PC(<code>~$850</code>) 대비 <strong>8.3배</strong>에 달합니다.</li>
           </ul>
         </div>
 
@@ -1052,56 +1052,56 @@
           </div>
           <ul>
             <li><strong>발상의 전환:</strong> <em>"두뇌(<code>L1</code>) 하나에게 암기·계산·검사를 다 떠넘기지 말자!"</em></li>
-            <li><code>12GB VRAM</code> 본체에서는 <span class="term-tip" tabindex="0" data-term="slot2_orthogonality">SLOT_2 물리 상한(≤9.8GB)</span> 내 정예 두뇌(<code>Qwen3-14B</code> / <code>Gemma 4 12B</code>)를 스와핑 없이 <code>100% VRAM(33.4 TPS)</code>에 가두고 <strong>초고속 도서관(<code>L2</code>) + 139개 파이썬 계산기(<code>L3</code>) + 사후 빨간펜 교정</strong>을 결합해 <strong>50문항 시험 100점(50/50)</strong>을 달성했습니다.</li>
-            <li>상위 장비(<code>24GB+ VRAM / 32GB+</code>)로 옮길 땐 <code>L2·L3</code> 재개발 <code>0줄</code>로 주력 두뇌만 <code>26B/31B</code>로 직교 교체합니다.</li>
+            <li><code>12GB VRAM</code> 본체에서는 <span class="term-tip" tabindex="0" data-term="slot2_orthogonality">SLOT_2 물리 상한(≤9.8GB)</span> 내 정예 두뇌(<code>Qwen3-14B</code> / <code>4B</code>)를 스와핑 없이 <code>100% VRAM(31~73.5 TPS)</code>에 가두고 <strong>초고속 도서관(<code>L2</code>) + 164개 파이썬 계산기(<code>L3</code>) + 사후 빨간펜 교정</strong>을 결합해 <strong>외골격 회귀 50/50(<code>llm_online=false</code>) 및 라이브 20건 86.50점(<code>p=0.000040</code>)</strong>을 달성했습니다.</li>
+            <li>상위 장비(<code>24GB+ VRAM / 32GB+</code>)로 옮길 땐 <code>L2·L3</code> 재개발 <code>0줄</code>로 주력 두뇌만 <code>32B+</code>로 직교 교체합니다. (<a href="https://github.com/tejo1990/sovereign-fortress-open-core" target="_blank" rel="noopener">오픈코어 코드 공개 ↗</a>)</li>
           </ul>
         </div>
       </div>
 
       <!-- Premier Naked-L1 vs Sovereign Fortress v3.0 Quantitative Audit (Collapsed in Easy Mode, Auto-Expanded in Expert Mode) -->
       <details class="expert-code-fold premier-audit-fold">
-        <summary>📊 [정량 비교표 &amp; 1문제 실증] 왜 1,000만 원대 최신 AI PC(<code>DGX Spark</code> + <code>Gemma 4 31B</code> 단독 구동)도 <code>L2·L3</code> 없이는 실무에서 실패하는가? (클릭해 펼치기)</summary>
+        <summary>📊 [정량 비교표 &amp; 1문제 실증] 왜 고가 AI PC(<code>DGX Spark</code> + <code>Gemma 4 31B</code> 순정 단독 구동)도 <code>L2·L3</code> 없이는 실무에서 실패하는가? (클릭해 펼치기)</summary>
         <div class="premier-audit-head">🔬 하드웨어·체급 확장(<code>Naked L1</code>) vs 분업형 외골격(<code>L1 ⊥ L2·L3</code>) 6대 축 정밀 대조</div>
         <div class="table-wrap">
           <table>
             <thead>
               <tr>
                 <th>비교 차원 및 세부 평가 지표</th>
-                <th>💎 프리미어 기기 + 최신 모델 단독 (<code>Naked L1</code>)<br/><code>DGX Spark 128GB ($6,950)</code> + <code>Gemma 4 31B</code> / <code>gpt-oss 120B</code></th>
-                <th>🏰 본 프로젝트 (<code>Sovereign Fortress v3.0</code>)<br/><code>RTX 3060 12GB ($280)</code> + <code>14B</code> + <code>L2(FTS5·HWP)</code> + <code>L3(Python)</code></th>
+                <th>💎 고가 기기 + 대형 모델 순정 단독 (<code>Naked L1</code>, 파서·L2·L3 미장착)<br/><code>DGX Spark 128GB</code> *(출시가 <code>$3,999</code> · 2026 시가 <code>~$6,950</code>)* + <code>Gemma 4 31B</code></th>
+                <th>🏰 본 프로젝트 (<code>Sovereign Fortress v3.0</code>)<br/>중고 본체+<code>RTX 3060 12GB</code> + <code>14B/4B</code> + <code>L2(FTS5·HWP)</code> + <code>L3(Python 164종)</code></th>
                 <th>물리·전산학적 원인 및 하드웨어 경계 조건</th>
               </tr>
             </thead>
             <tbody>
               <tr>
-                <td><strong>① 비공개 실무 문서(<code>.hwp</code>·<code>.hwpx</code>·<code>.pptx</code>·<code>.xlsx</code>·<code>.docx</code>) 실시간 드래그앤드롭 판독</strong></td>
-                <td class="col-bad"><strong>0.0% (판독 불가)</strong></td>
+                <td><strong>① 비공개 실무 문서(<code>.hwp</code>·<code>.hwpx</code>·<code>.pptx</code>·<code>.xlsx</code>·<code>.docx</code>) 구조 보존 판독</strong></td>
+                <td class="col-bad"><strong>순정 가중치 단독 0%</strong> *(Open WebUI·AnythingLLM은 <code>.docx</code>/<code>.xlsx</code> 기본 파싱 지원, <code>.hwp</code> v5·1:1 행교차 Delta 미지원)*</td>
                 <td class="col-good"><strong>100.0%</strong> (<code>9.6 ~ 31.5 ms</code> 파싱 · <code>138.9 ms</code> 암호화 색인)</td>
-                <td>파라미터가 <code>1,000B</code>여도 <code>MS-CFB</code>·<code>OOXML</code> 병합 표·변경추적(<code>&lt;w:del&gt;</code>) 파서와 로컬 <code>L2</code> 색인기가 없으면 디스크 문서를 읽지 못함</td>
+                <td>파라미터 크기와 무관하게 <code>MS-CFB</code>·<code>OOXML</code> 병합 표·변경추적(<code>&lt;w:del&gt;</code>) 파서와 로컬 <code>L2</code> 색인기가 없으면 실무 문서를 구조 그대로 대조할 수 없음</td>
               </tr>
               <tr>
-                <td><strong>② 적대적 거짓 법령·숫자 유도 질문 방어 (<code>Golden Axis 2</code>)</strong></td>
+                <td><strong>② 적대적 거짓 법령·숫자 유도 질문 방어 (<code>Golden Axis 2</code>, <code>llm_online=false</code>)</strong></td>
                 <td class="col-bad"><strong>취약</strong> (<code>RLHF</code> 동조 및 단서조항 환각)</td>
                 <td class="col-good"><strong>10 / 10 (100.0%) 사전 차단</strong> (4-Layer 모순 감지기)</td>
-                <td>가중치 내부 지식은 파라미터당 <code>2 bits</code> 손실 압축 상태라 세부 예외 조항(<code>상임법 제2조 제3항</code> 등)에서 질문자 편향에 동조함</td>
+                <td>가중치 내부 지식은 손실 압축 상태라 세부 예외 조항(<code>상임법 제2조 제3항</code> 등)에서 질문자 편향에 동조함</td>
               </tr>
               <tr>
-                <td><strong>③ 복합 실정법·재무 원(₩) 단위 정밀 산출 (<code>Golden Axis 3</code>)</strong></td>
+                <td><strong>③ 복합 실정법·재무 원(₩) 단위 정밀 산출 (<code>Golden Axis 3</code>, <code>llm_online=false</code>)</strong></td>
                 <td class="col-bad"><strong>0% 무결성 보증 불가</strong> (확률 토큰 암산 → 원 단위·일수 오차)</td>
-                <td class="col-good"><strong>10 / 10 (100.0%) · 오차 0.0%</strong> (<code>5.94 ms</code> 다중 <code>L3</code> 배치)</td>
+                <td class="col-good"><strong>10 / 10 (100.0%) · 오차 0.0%</strong> (<code>4.47~4.71 ms</code> 다중 <code>L3</code> 배치)</td>
                 <td>트랜스포머는 산술 논리 장치(<code>ALU</code>)가 아님. 분기 조건이 겹치는 일할 지연이자·호프만 상한(<code>240</code>) 암산은 필연적으로 틀림</td>
               </tr>
               <tr>
-                <td><strong>④ 생성 문장 내 <code>0</code> 누락(<code>9억→9천만</code>)·가짜 조문 검문 (<code>Axis 5</code>)</strong></td>
+                <td><strong>④ 생성 문장 내 <code>0</code> 누락(<code>9억→9천만</code>)·가짜 조문 검문 (<code>Axis 5</code>, <code>llm_online=false</code>)</strong></td>
                 <td class="col-bad"><strong>0.0% (자가 검문 루프 없음)</strong></td>
                 <td class="col-good"><strong>10 / 10 (100.0%) 적발·자동 교정</strong> (<code>ZERO_DIGIT_SHIFT_10X</code>)</td>
                 <td>순정 <code>L1</code>은 스스로 출력한 한글 만·억 단위와 천 단위 쉼표 간 <code>10배</code> 자릿수 오타나 없는 조문(<code>제999조</code>)을 역검증하지 못함</td>
               </tr>
               <tr>
                 <td><strong>⑤ 3년 총소유비용(<code>TCO</code>) 및 실시간 출력 속도</strong></td>
-                <td class="col-bad"><strong>$7,088</strong> · <code>31B Dense</code> <strong>11.1 tok/s</strong> (<code>273 GB/s</code> 대역폭 질식)</td>
-                <td class="col-good"><strong>$448 (비용 1/15.8)</strong> · <strong>33.4 tok/s</strong> · <code>TTFT 0.037~0.049s</code></td>
-                <td><code>DGX Spark</code>는 <code>256-bit LPDDR5x(273 GB/s)</code> 대역폭 한계로 <code>Dense</code> 생성이 느리며, <code>&lt;think&gt;</code>로만 수식을 풀면 수십 초 지연됨</td>
+                <td class="col-bad"><strong>시가 기준 ~$7,088</strong> *(출시가 기준 ~$4,137)* · <code>31B Dense</code> <strong>11.1 tok/s</strong> (<code>273 GB/s</code>)</td>
+                <td class="col-good"><strong>중고 본체 포함 전체 PC ~$850</strong> *(GPU 단품 $448, 시가 대비 1/8.3)* · <strong>31~73.5 tok/s</strong></td>
+                <td><code>DGX Spark</code>는 <code>256-bit LPDDR5x(273 GB/s)</code> 대역폭 한계로 <code>Dense</code> 생성이 느리며, <code>&lt;think&gt;</code> 추론 시 본문 체감 지연(TTFA)이 수십 초 발생함</td>
               </tr>
               <tr>
                 <td><strong>⑥ [정직한 역비교] 미수록 범용 코딩·대학원 추론 (<code>LiveCodeBench</code> / <code>GPQA</code>)</strong></td>
@@ -1244,14 +1244,14 @@
 
       <!-- Downloadable Real Input & Output Artifacts -->
       <div class="case-dl-grid">
-        <a class="case-dl-card is-input" href="assets/case1/01_구버전_견적서_v1.xlsx" download="01_구버전_견적서_v1.xlsx"><span class="case-dl-tag">입력 A · 구버전 견적서</span><strong class="case-dl-name">📥 01_구버전_견적서_v1.xlsx</strong><span class="case-dl-desc">병합 헤더 · 수식(4,200만) · 엑셀 1900 날짜</span><span class="case-dl-meta">2.9 KB (2,985 B) · SHA-256 <code>198ed5ac33f8</code></span></a><a class="case-dl-card is-input" href="assets/case1/02_수정합의_계약서_v2.docx" download="02_수정합의_계약서_v2.docx"><span class="case-dl-tag">입력 B · 수정 합의 계약서</span><strong class="case-dl-name">📥 02_수정합의_계약서_v2.docx</strong><span class="case-dl-desc">&lt;w:del&gt; 삭제조항 · 5대 독소조항 · 각주 #1</span><span class="case-dl-meta">2.7 KB (2,758 B) · SHA-256 <code>b7fd26684b5e</code></span></a><a class="case-dl-card is-output" href="assets/case1/Sovereign_Audit_Report_Case1_3in1.docx" download="Sovereign_Audit_Report_Case1_3in1.docx"><span class="case-dl-tag">산출 1 · 3-in-1 결재 보고서</span><strong class="case-dl-name">📥 Sovereign_Audit_Report_Case1_3in1.docx</strong><span class="case-dl-desc">가로 A4 · Delta + 독소점검 + D-Day + SHA-256</span><span class="case-dl-meta">7.4 KB (7,566 B) · SHA-256 <code>b9b7d645eba8</code></span></a><a class="case-dl-card is-output" href="assets/case1/Sovereign_Audit_Report_Case1_5Sheet.xlsx" download="Sovereign_Audit_Report_Case1_5Sheet.xlsx"><span class="case-dl-tag">산출 2 · 5-시트 수식 감사대장</span><strong class="case-dl-name">📥 Sovereign_Audit_Report_Case1_5Sheet.xlsx</strong><span class="case-dl-desc">5개 시트 · =SUM / =MAX / =MIN 실시간 수식</span><span class="case-dl-meta">9.9 KB (10,126 B) · SHA-256 <code>1029c5724897</code></span></a><a class="case-dl-card is-output" href="assets/case1/Case1_Statutory_Deadlines.ics" download="Case1_Statutory_Deadlines.ics"><span class="case-dl-tag">산출 3 · 법정 기한 알람 달력</span><strong class="case-dl-name">📥 Case1_Statutory_Deadlines.ics</strong><span class="case-dl-desc">RFC 5545 &lt;=75B UTF-8 · D-3/D-1 VALARM</span><span class="case-dl-meta">12.7 KB (12,961 B) · SHA-256 <code>3372a3f5cc57</code></span></a>
+        <a class="case-dl-card is-input" href="assets/case1/01_구버전_견적서_v1.xlsx" download="01_구버전_견적서_v1.xlsx"><span class="case-dl-tag">입력 A · 구버전 견적서</span><strong class="case-dl-name">📥 01_구버전_견적서_v1.xlsx</strong><span class="case-dl-desc">병합 헤더 · 수식(4,200만) · 엑셀 1900 날짜</span><span class="case-dl-meta">2.9 KB (2,985 B) · SHA-256 <code>75dfd804e995</code></span></a><a class="case-dl-card is-input" href="assets/case1/02_수정합의_계약서_v2.docx" download="02_수정합의_계약서_v2.docx"><span class="case-dl-tag">입력 B · 수정 합의 계약서</span><strong class="case-dl-name">📥 02_수정합의_계약서_v2.docx</strong><span class="case-dl-desc">&lt;w:del&gt; 삭제조항 · 5대 독소조항 · 각주 #1</span><span class="case-dl-meta">2.7 KB (2,758 B) · SHA-256 <code>fd9ea0a38353</code></span></a><a class="case-dl-card is-output" href="assets/case1/Sovereign_Audit_Report_Case1_3in1.docx" download="Sovereign_Audit_Report_Case1_3in1.docx"><span class="case-dl-tag">산출 1 · 3-in-1 결재 보고서</span><strong class="case-dl-name">📥 Sovereign_Audit_Report_Case1_3in1.docx</strong><span class="case-dl-desc">가로 A4 · Delta + 독소점검 + D-Day + SHA-256</span><span class="case-dl-meta">7.4 KB (7,567 B) · SHA-256 <code>a0ea110804d8</code></span></a><a class="case-dl-card is-output" href="assets/case1/Sovereign_Audit_Report_Case1_5Sheet.xlsx" download="Sovereign_Audit_Report_Case1_5Sheet.xlsx"><span class="case-dl-tag">산출 2 · 5-시트 수식 감사대장</span><strong class="case-dl-name">📥 Sovereign_Audit_Report_Case1_5Sheet.xlsx</strong><span class="case-dl-desc">5개 시트 · =SUM / =MAX / =MIN 실시간 수식</span><span class="case-dl-meta">9.9 KB (10,127 B) · SHA-256 <code>bee9285dffc6</code></span></a><a class="case-dl-card is-output" href="assets/case1/Case1_Statutory_Deadlines.ics" download="Case1_Statutory_Deadlines.ics"><span class="case-dl-tag">산출 3 · 법정 기한 알람 달력</span><strong class="case-dl-name">📥 Case1_Statutory_Deadlines.ics</strong><span class="case-dl-desc">RFC 5545 &lt;=75B UTF-8 · D-3/D-1 VALARM</span><span class="case-dl-meta">12.7 KB (12,961 B) · SHA-256 <code>3372a3f5cc57</code></span></a>
       </div>
 
       <!-- Interactive 4-Tab Explorer -->
       <div class="case-tabs" role="tablist" aria-label="Case 1 실증 탐색 탭">
         <button type="button" class="case-tab-btn active" onclick="showCase1Tab(1)">📄 1. 원본 문서 &amp; 파서 충돌 실측</button>
-        <button type="button" class="case-tab-btn" onclick="showCase1Tab(2)">🔍 2. Stage 17 이종 1:1 Delta (7.69 ms)</button>
-        <button type="button" class="case-tab-btn" onclick="showCase1Tab(3)">🚨 3. Stage 19·21 독소조항 &amp; D-Day (2.96 / 3.86 ms)</button>
+        <button type="button" class="case-tab-btn" onclick="showCase1Tab(2)">🔍 2. Stage 17 이종 1:1 Delta (6.11 ms)</button>
+        <button type="button" class="case-tab-btn" onclick="showCase1Tab(3)">🚨 3. Stage 19·21 독소조항 &amp; D-Day (2.61 / 3.82 ms)</button>
         <button type="button" class="case-tab-btn" onclick="showCase1Tab(4)">🥊 4. 순정 14B 실패 로그 vs Fortress &amp; L3 계산기</button>
       </div>
 
@@ -1308,7 +1308,7 @@
       <!-- TAB 2: Stage 17 Heterogeneous 1:1 Delta -->
       <div id="case1-panel-2" class="case-panel">
         <p class="section-lead" style="margin:0 0 12px;">
-          엑셀(<code>공급가액: 42000000</code>, <code>납품기한: 46343</code>)과 워드(<code>확정공급단가: 4,800만원</code>, <code>2026년 12월 2일</code>)처럼 파일 포맷·열 이름·숫자 단위가 달라도 LLM 토큰 <code>0</code> 소모로 <strong><code>7.69 ms</code></strong> 만에 1원·1일 오차 없이 대조한 실제 결과입니다.
+          엑셀(<code>공급가액: 42000000</code>, <code>납품기한: 46343</code>)과 워드(<code>확정공급단가: 4,800만원</code>, <code>2026년 12월 2일</code>)처럼 파일 포맷·열 이름·숫자 단위가 달라도 LLM 토큰 <code>0</code> 소모로 <strong><code>6.11 ms</code></strong> 만에 1원·1일 오차 없이 대조한 실제 결과입니다.
         </p>
         <div class="table-wrap" style="margin-bottom:14px;">
           <table>
@@ -1346,7 +1346,7 @@
       <!-- TAB 3: Stage 19 Risk Radar & Stage 21 D-Day -->
       <div id="case1-panel-3" class="case-panel">
         <p class="section-lead" style="margin:0 0 12px;">
-          구버전 견적서(<code>v1</code>)는 <strong><code>SAFE (0점)</code></strong>인 반면, 수정계약서(<code>v2</code>)에 교묘히 삽입된 5대 하도급법·민법 독소조항을 <strong><code>2.96 ms</code></strong> 만에 <strong><code>CRITICAL (100점)</code></strong>으로 적발하고, 계약서에 적히지 않은 <strong>법정 강행 마감일(<code>+10일</code>·<code>+60일</code>)</strong>까지 <strong><code>3.86 ms</code></strong> 만에 역산했습니다. <em>(체결일 <code>2026-11-15</code> 및 삭제일 <code>11-17</code>·<code>10-01</code> 허위 경보 0건)</em>
+          구버전 견적서(<code>v1</code>)는 <strong><code>SAFE (0점)</code></strong>인 반면, 수정계약서(<code>v2</code>)에 교묘히 삽입된 5대 하도급법·민법 독소조항을 <strong><code>2.61 ms</code></strong> 만에 <strong><code>CRITICAL (100점)</code></strong>으로 적발하고, 계약서에 적히지 않은 <strong>법정 강행 마감일(<code>+10일</code>·<code>+60일</code>)</strong>까지 <strong><code>3.82 ms</code></strong> 만에 역산했습니다. <em>(체결일 <code>2026-11-15</code> 및 삭제일 <code>11-17</code>·<code>10-01</code> 허위 경보 0건)</em>
         </p>
         <div class="table-wrap" style="margin-bottom:14px;">
           <table>
@@ -3743,38 +3743,38 @@ sst_xml = f'&lt;sst ... count="{sst_total_refs}" uniqueCount="{len(sst_list)}"&g
           </thead>
           <tbody>
             <tr>
-              <td><strong>[v1.0 · <code>1024</code>] 14B Track A / C (2단계)</strong></td>
+              <td><strong>[v1.0 · <code>1024</code>] 14B Track A / C (2단계, v1.0 전용)</strong></td>
               <td class="col-bad"><strong>38.00 / 35.00</strong></td>
-              <td>실정법 <code>20.0 / 2.7</code></td>
-              <td><code>1024</code> 전건 절단 · C 2단계 환각 붕괴</td>
-              <td><code>32.2s / 64.5s</code> · C vs A <code>p=0.629</code> NS</td>
+              <td>실정법 <code>30.67 / 13.33</code> · 사업 <code>35.33 / 45.33</code></td>
+              <td>결론 <code>45% / 45%</code> · <code>60/60</code> 절단</td>
+              <td><code>32.21s / 64.04s</code> · C vs A <code>p=0.629</code> NS</td>
             </tr>
             <tr>
               <td><strong>[v1.1 · <code>2560</code>] 14B Track A (맨몸, Think ON)</strong></td>
               <td class="col-bad"><strong>49.42</strong></td>
               <td>실정법 <code>35.0</code> · 사업 <code>40.0</code></td>
-              <td><code>inv 1.15/4</code> · Think <code>2,775자</code> (<code>0/20</code> 절단)</td>
+              <td>결론 <code>70%</code> · Think <code>2,775자</code> (<code>0/20</code> 절단)</td>
               <td><code>49.92s</code> (<code>1.37x</code>) · <strong>기준선</strong></td>
             </tr>
             <tr>
               <td><strong>[v1.1 · <code>2560</code>] 14B Track B (Fortress, Think ON)</strong></td>
               <td class="col-good"><strong>86.50</strong></td>
               <td class="col-good">실정법 <strong><code>94.0</code></strong> · 사업 <strong><code>94.0</code></strong></td>
-              <td class="col-good"><strong>Stage 10 <code>100%</code></strong> · <strong>보존 <code>100%</code></strong> · <code>2,449자</code></td>
+              <td class="col-good">결론 <strong><code>85%</code></strong> · Stage 10 <code>100%</code> · <code>3/20</code> 절단</td>
               <td class="col-good"><code>68.58s</code> (<code>1.00x</code>) · <strong><code>19W/1L</code> (+37.08, p=0.000040)</strong></td>
             </tr>
             <tr>
               <td><strong>[v1.1 · <code>2560</code>] 14B Track B (Fortress, <code>--no-think</code>)</strong></td>
               <td class="col-good"><strong>81.00</strong></td>
               <td class="col-good">실정법 <strong><code>95.0</code></strong> · 사업 <code>80.0</code></td>
-              <td>Stage 10 <code>95.0%</code> · 보존 <code>98.8%</code> · <code>0자</code> (<code>0/20</code> 절단)</td>
+              <td>결론 <code>80%</code> · Stage 10 <code>95.0%</code> · 보존 <code>98.8%</code> (<code>0/20</code> 절단)</td>
               <td class="col-good"><strong><code>46.90s</code> (<code>1.46x</code>)</strong> · <code>19W/1L</code> (+31.58, <strong>p=0.000040</strong>)</td>
             </tr>
             <tr>
               <td><strong>[v1.1 · <code>2560</code>] 4B Track B (Fortress, <code>--no-think</code>, <code>2.3GB</code>)</strong></td>
               <td class="col-good"><strong>78.08</strong></td>
               <td class="col-good">실정법 <strong><code>95.0</code></strong> · 사업 <code>70.0</code></td>
-              <td class="col-good"><strong>Stage 10 <code>100%</code> (20/20)</strong> · 보존 <code>95.4%</code> · <code>0자</code></td>
+              <td class="col-good">결론 <code>70%</code> · Stage 10 <code>100%</code> · 보존 <code>95.4%</code> (<code>0/20</code> 절단)</td>
               <td class="col-good"><strong><code>15.13s</code> (<code>4.53x</code>)</strong> · <strong><code>17W/2L/1T</code> (+28.66, p=0.000729)</strong></td>
             </tr>
           </tbody>
@@ -3805,7 +3805,7 @@ def compute_exact_sign_test(baseline_scores, treatment_scores, eps=1e-6):
 
   <!-- SECTION 5: APPENDIX / SIDE-TRACK AGENT RESEARCH NOTES -->
   <section id="appendix-research">
-    <h2>5. 별첨 연구 노트: 에이전트 하네스 · 형식 검증 &amp; 벤치마크 실험 (로컬 LLM 외전 3편)</h2>
+    <h2>5. 별첨 연구 노트: 에이전트 하네스 · 불변 계약 오라클 &amp; 벤치마크 실험 (로컬 LLM 외전 3편)</h2>
     <p class="section-lead">
       위 로컬 LLM 본체의 1~23단계 직렬 진화와 별도로, 여러 AI를 경쟁시켜 프롬프트 방어력을 높이거나 작업 기억이 섞이지 않게 관리하고, <code>&lt;=250줄</code> 불변 헌법 오라클로 AI 코딩의 <code>Specification Hacking</code>을 원천 차단하기 위해 수행한 연구 기록입니다.
     </p>
@@ -3853,7 +3853,7 @@ def compute_exact_sign_test(baseline_scores, treatment_scores, eps=1e-6):
     <article id="appendix-3" class="appendix-card">
       <h3>[별첨 C] AI 코딩의 거짓 확신(<code>Specification Hacking</code>)을 막는 <code>&lt;=250줄</code> 불변 헌법 오라클: <code>Dual-SSOT(231L)</code> × <code>Fortress v3.0(237L)</code></h3>
       <div class="post-meta">
-        <span>분류: Formal Verification · Anti-Specification-Hacking · Live Production Audit</span> ·
+        <span>분류: Immutable Contract &amp; Mutation Oracle · Anti-Specification-Hacking · Live Production Audit</span> ·
         <span>전체 마크다운 리포트: <a href="posts/appendix-c-thin-spec-constitutional-oracle.md">appendix-c-thin-spec-constitutional-oracle.md</a></span>
       </div>
       <div class="easy-story-box mode-easy">

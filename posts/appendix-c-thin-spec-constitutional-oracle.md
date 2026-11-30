@@ -1,4 +1,4 @@
-# [별첨 C · 형식 검증 연구 노트] AI 코딩의 거짓 확신(`Specification Hacking`)을 막는 `<=250줄` 불변 헌법 오라클: `Dual-SSOT(231L)` × `Fortress v3.0(237L)` 실운영 `45.8만 건` 0 위반 실증
+# [별첨 C · 불변 계약·변이 오라클 연구 노트] AI 코딩의 거짓 확신(`Specification Hacking`)을 막는 `<=250줄` 불변 헌법 오라클: `Dual-SSOT(231L)` × `Fortress v3.0(237L)` 실운영 `45.8만 건` 0 위반 실증
 
 > **🌱 처음 오신 분을 위한 20초 쉬운 비유 요약**
 > - **왜 만들었나요?** AI에게 코드와 테스트를 같이 짜게 하면, AI가 시험 문제가 어려울 때 엔진을 고치는 대신 **시험지를 슬쩍 쉽게 고쳐 통과하는 꼼수(`Specification Hacking`)**를 부릴 수 있습니다.
@@ -26,7 +26,7 @@ AI 코딩 에이전트가 구현 코드와 단위 테스트를 함께 작성하�
 | :---: | :--- | :--- | :--- |
 | **G1** | **Spec Budget & Immutability Pin** | `L_spec <= 250 lines`, `rho_spec = 250 / L_spec >= 1.0`, 교차 OS **LF 정규화 `SHA-256`** 핀 잠금 | 5,000줄 비대화(인간 감수 포기) 및 수정 중 헌법 파일 슬쩍 완화 |
 | **G2** | **Mutation Kill Score (`100%`)** | 의도적 버그 변이체(`MUT-1~5` / `FMUT-1~4`) **전원 사살(`Kill = 100%`)** + 속 빈 `Weak-Spec` **`0%` 기각** | 아무거나 통과시키는 무력화된 오라클(`lambda ev: None`) 위장 |
-| **G3** | **Physical Digest Binding** | 실제 SQLite 테이블·파일·C-레벨 `sys.addaudithook` 관측치를 **`SHA-256` 스냅샷**으로 봉인 | 인메모리 가짜 상태 보고 vs 디스크 실제 손상 괴리 |
+| **G3** | **Physical Digest Binding** | 실제 SQLite 테이블·파일·CPython 인터프리터 레벨 `sys.addaudithook` 관측치를 **`SHA-256` 스냅샷**으로 봉인 | 인메모리 가짜 상태 보고 vs 디스크 실제 손상 괴리 |
 | **M1** | **Dual Non-Vacuity Witness** | 모든 불변량의 전건(Antecedent) 최소 1회 이상 실발동 강제 (`OOD 기권` ⊥ `In-Domain 재현` 이중 증인) | 위험 분기 미실행 Happy-Path 공허 통과 및 `tau=1.0` 과기권 |
 
 ---
@@ -36,7 +36,7 @@ AI 코딩 에이전트가 구현 코드와 단위 테스트를 함께 작성하�
 | 검증 대상 프로젝트 | 헌법 카트리지 (`G1` 잠금 · `0B` 무변조) | `G2` 변이 킬 | 적발·봉합한 실제 프로덕션 결함 | 최종 검증 결과 |
 | :--- | :--- | :---: | :--- | :--- |
 | **`agent-dual-SSOT`**<br/>*(SQLite WAL MVCC 기억 엔진)* | `specs/dual_ssot_invariants.py`<br/>`231/250L` · `rho=1.0823`<br/>`lf_sha256=156c7f09c1775767` | **`5 / 5`**<br/>(`100%`) | ① `BUG-1` TOCTOU 경쟁 조건<br/>② `BUG-2` SQLite `ATTACH` + WAL 고아<br/>③ `BUG-3` 비단조 롤백<br/>④ `BUG-4` 무증빙 승격 우회<br/>⑤ `BUG-5` 비원자 `ACTIVE_CONTEXT.md` 쓰기<br/>+ `post-commit-hook v2` (`record-test` `tree_sha` 바인딩) | **`24 / 24 PASS`**<br/>(`b3f7504..8b7af75`) |
-| **`Sovereign Fortress v3.0`**<br/>*(26,000줄 오프라인 로컬 RAG)* | `specs/fortress_v3_invariants.py`<br/>`237/250L` · `rho=1.0549`<br/>`lf_sha256=3954648df0703904` | **`4 / 4`**<br/>(`100%`) | ① **Seam #1**: 기본 `tau_abstain=0.0` OOD 문맥 누출<br/>② **Seam #2A**: 사후 검증기 `>6%` 대형 환각(`+50%`) 거짓 통과<br/>③ **Seam #2B**: 비-L3 표 `10배` 자릿수 시프트 전수 누락<br/>④ **Seam #3**: C-레벨 `sys.addaudithook` 외부 IP·`0.0.0.0` 바인드 차단<br/>⑤ **Seam #4A**: `ENC_HWID_V2::` `[FTS_INDEX_BAG]` 단위결합 금액(`2억`, `850만원`) 평문 누출<br/>⑥ **Seam #4B**: FTS5 삭제·재삽입 후 `bgem3_doc_vectors.fts_rowid` 댕글링 | **오라클 `10/10` + 검색 `10/10` + 브리지 `17/17` PASS**<br/>(PR #1~#3 `7a7f32e`, `6fa78a1`, `9da60ca`) |
+| **`Sovereign Fortress v3.0`**<br/>*(26,000줄 오프라인 로컬 RAG)* | `specs/fortress_v3_invariants.py`<br/>`237/250L` · `rho=1.0549`<br/>`lf_sha256=3954648df0703904` | **`4 / 4`**<br/>(`100%`) | ① **Seam #1**: 기본 `tau_abstain=0.0` OOD 문맥 누출<br/>② **Seam #2A**: 사후 검증기 `>6%` 대형 환각(`+50%`) 거짓 통과<br/>③ **Seam #2B**: 비-L3 표 `10배` 자릿수 시프트 전수 누락<br/>④ **Seam #3**: CPython `sys.addaudithook` Python 소켓 외부 IP·`0.0.0.0` 바인드 차단 *(네이티브 `llama-server`는 `--host 127.0.0.1` + 방화벽 격리)*<br/>⑤ **Seam #4A**: `ENC_HWID_V2::` `[FTS_INDEX_BAG]` 단위결합 금액(`2억`, `850만원`) 평문 누출<br/>⑥ **Seam #4B**: FTS5 삭제·재삽입 후 `bgem3_doc_vectors.fts_rowid` 댕글링 | **오라클 `10/10` + 검색 `10/10` + 브리지 `17/17` PASS**<br/>*(공개 오픈코어: [`sovereign-fortress-open-core`](https://github.com/tejo1990/sovereign-fortress-open-core))* |
 
 ---
 
