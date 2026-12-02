@@ -1,0 +1,787 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
+  <title>RhythmLab — 45초 수면·데일리 리듬 정밀 진단 리포트 (B2C MVP 데모)</title>
+  <meta name="description" content="6가지 생활 패턴을 4대 리듬 축으로 가공해 24시간 에너지 커브와 맞춤형 회복 리포트를 생성하는 모바일 퍼스트 B2C 리포트 웹 MVP 데모입니다." />
+  <style>
+    :root {
+      --bg: #F4F6FA;
+      --surface: #FFFFFF;
+      --surface-soft: #F8FAFC;
+      --text: #191F28;
+      --text-sub: #4E5968;
+      --text-muted: #8B95A1;
+      --primary: #3182F6;
+      --primary-dark: #1B64DA;
+      --primary-soft: #EBF4FF;
+      --mint: #00B894;
+      --mint-soft: #E6F9F4;
+      --coral: #F04452;
+      --coral-soft: #FFECEE;
+      --amber: #F59E0B;
+      --amber-soft: #FEF3C7;
+      --border: #E5E8EB;
+      --radius-lg: 22px;
+      --radius-md: 16px;
+      --radius-sm: 12px;
+      --shadow: 0 8px 28px rgba(25, 31, 40, 0.06);
+      --font: -apple-system, BlinkMacSystemFont, "Pretendard Variable", "Pretendard", "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", sans-serif;
+    }
+
+    * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+    html, body {
+      margin: 0; padding: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: var(--font);
+      line-height: 1.55;
+      overflow-x: hidden;
+    }
+
+    /* Top Sticky Header */
+    .topbar {
+      position: sticky; top: 0; z-index: 40;
+      background: rgba(255, 255, 255, 0.92);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+    }
+    .topbar-inner {
+      max-width: 980px; margin: 0 auto;
+      padding: 12px 16px;
+      display: flex; align-items: center; justify-content: space-between; gap: 10px;
+    }
+    .brand {
+      display: flex; align-items: center; gap: 8px;
+      font-weight: 800; font-size: 16px; letter-spacing: -0.02em;
+      color: var(--text); text-decoration: none; cursor: pointer;
+    }
+    .brand-dot {
+      width: 24px; height: 24px; border-radius: 8px;
+      background: linear-gradient(135deg, #3182F6 0%, #00B894 100%);
+      display: inline-flex; align-items: center; justify-content: center;
+      color: #fff; font-size: 13px; font-weight: 900;
+    }
+    .badge-demo {
+      font-size: 11px; font-weight: 700;
+      padding: 2px 7px; border-radius: 999px;
+      background: var(--primary-soft); color: var(--primary-dark);
+    }
+    .pm-toggle-btn {
+      display: inline-flex; align-items: center; gap: 6px;
+      padding: 7px 12px; border-radius: 999px;
+      border: 1px solid var(--border); background: #fff;
+      color: var(--text-sub); font-size: 12.5px; font-weight: 700;
+      cursor: pointer; transition: all 0.16s ease;
+      white-space: nowrap;
+    }
+    .pm-toggle-btn:hover { border-color: var(--primary); color: var(--primary); }
+    .pm-toggle-btn.active {
+      background: #191F28; color: #FFFFFF; border-color: #191F28;
+    }
+
+    /* Main Responsive Layout */
+    .stage {
+      max-width: 980px; margin: 0 auto;
+      padding: 18px 14px 64px;
+      display: flex; justify-content: center; align-items: flex-start; gap: 20px;
+    }
+    .app-shell {
+      width: 100%; max-width: 440px; min-width: 0;
+      background: var(--surface);
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow);
+      border: 1px solid rgba(229, 232, 235, 0.85);
+      overflow: hidden;
+    }
+    .screen { display: none; padding: 24px 20px 28px; }
+    .screen.active { display: block; animation: fadeIn 0.24s ease; }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* PM Side / Inline Drawer */
+    .pm-panel {
+      display: none;
+      width: 100%; max-width: 480px; min-width: 0;
+      background: #131922; color: #E5ECF5;
+      border-radius: var(--radius-lg);
+      border: 1px solid #263143;
+      box-shadow: 0 12px 34px rgba(15, 23, 42, 0.22);
+      overflow: hidden;
+    }
+    .pm-panel.open { display: block; animation: fadeIn 0.2s ease; }
+
+    @media (max-width: 920px) {
+      .stage { flex-direction: column; align-items: center; }
+      .pm-panel { max-width: 440px; }
+    }
+
+    /* Typography & Pills */
+    .pill-row { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 14px; }
+    .pill {
+      display: inline-flex; align-items: center; gap: 4px;
+      font-size: 12px; font-weight: 700;
+      padding: 4px 10px; border-radius: 999px;
+      background: var(--surface-soft); color: var(--text-sub);
+      border: 1px solid var(--border);
+      white-space: nowrap; flex-shrink: 0;
+    }
+    .pill.blue { background: var(--primary-soft); color: var(--primary-dark); border-color: #D2E4FF; }
+    .pill.mint { background: var(--mint-soft); color: #00896E; border-color: #B9EFE1; }
+    .pill.coral { background: var(--coral-soft); color: #C92A38; border-color: #FFD0D5; }
+
+    h1.hero-title {
+      margin: 0 0 12px; font-size: 25px; line-height: 1.32;
+      font-weight: 800; letter-spacing: -0.03em; word-break: keep-all;
+    }
+    .hero-sub {
+      margin: 0 0 20px; font-size: 14.5px; color: var(--text-sub);
+      word-break: keep-all;
+    }
+
+    /* Hero Preview Card */
+    .preview-box {
+      background: linear-gradient(180deg, #F8FBFF 0%, #FFFFFF 100%);
+      border: 1px solid #DFEAFC; border-radius: var(--radius-md);
+      padding: 16px; margin-bottom: 20px;
+    }
+    .preview-head {
+      display: flex; justify-content: space-between; align-items: center;
+      font-size: 12px; font-weight: 700; color: var(--text-sub); margin-bottom: 10px;
+    }
+    .metric-mini-grid {
+      display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; margin-top: 12px;
+    }
+    .metric-mini {
+      background: #fff; border: 1px solid var(--border);
+      border-radius: 10px; padding: 9px 10px;
+    }
+    .metric-mini .lbl { font-size: 11px; color: var(--text-muted); font-weight: 600; }
+    .metric-mini .val { font-size: 13.5px; font-weight: 800; color: var(--text); margin-top: 2px; }
+
+    /* Buttons */
+    .btn {
+      width: 100%; border: none; border-radius: 14px;
+      padding: 15px 18px; font-size: 15.5px; font-weight: 700;
+      cursor: pointer; transition: transform 0.1s ease, background 0.15s ease;
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      font-family: var(--font);
+    }
+    .btn:active { transform: scale(0.99); }
+    .btn-primary { background: var(--primary); color: #fff; }
+    .btn-primary:hover { background: var(--primary-dark); }
+    .btn-secondary {
+      background: var(--surface-soft); color: var(--text-sub);
+      border: 1px solid var(--border); font-size: 13.5px; padding: 12px 14px;
+    }
+    .btn-secondary:hover { background: #EEF2F6; color: var(--text); }
+    .btn-dark { background: #191F28; color: #fff; }
+    .btn-dark:hover { background: #2D3645; }
+    .btn-mint { background: var(--mint); color: #fff; }
+    .btn-mint:hover { background: #009B7C; }
+
+    .btn-stack { display: flex; flex-direction: column; gap: 10px; }
+    .helper-note {
+      margin-top: 16px; padding: 12px 13px; border-radius: 12px;
+      background: var(--surface-soft); border: 1px dashed #CBD5E1;
+      font-size: 12px; color: var(--text-sub); line-height: 1.5; word-break: keep-all;
+    }
+
+    /* Quiz UI */
+    .progress-wrap { margin-bottom: 20px; }
+    .progress-meta {
+      display: flex; justify-content: space-between; align-items: center;
+      font-size: 12.5px; font-weight: 700; color: var(--text-sub); margin-bottom: 8px;
+    }
+    .progress-track {
+      width: 100%; height: 7px; border-radius: 999px;
+      background: #E8EDF4; overflow: hidden;
+    }
+    .progress-fill {
+      height: 100%; width: 0%; border-radius: 999px;
+      background: linear-gradient(90deg, #3182F6 0%, #00B894 100%);
+      transition: width 0.25s ease;
+    }
+    .q-title {
+      margin: 0 0 8px; font-size: 20px; line-height: 1.38;
+      font-weight: 800; letter-spacing: -0.02em; word-break: keep-all;
+    }
+    .q-desc { margin: 0 0 18px; font-size: 13.5px; color: var(--text-muted); }
+    .opt-list { display: flex; flex-direction: column; gap: 10px; }
+    .opt-btn {
+      width: 100%; text-align: left;
+      padding: 15px 16px; border-radius: 14px;
+      border: 1.5px solid var(--border); background: #fff;
+      cursor: pointer; transition: all 0.14s ease;
+      font-family: var(--font);
+    }
+    .opt-btn:hover { border-color: var(--primary); background: #F7FAFF; }
+    .opt-btn.selected {
+      border-color: var(--primary); background: var(--primary-soft);
+      box-shadow: 0 0 0 2px rgba(49, 130, 246, 0.12);
+    }
+    .opt-main { display: block; font-size: 14.5px; font-weight: 700; color: var(--text); }
+    .opt-sub { display: block; font-size: 12.5px; color: var(--text-sub); margin-top: 3px; }
+    .quiz-nav { margin-top: 18px; display: flex; justify-content: space-between; align-items: center; }
+    .link-btn {
+      background: none; border: none; color: var(--text-muted);
+      font-size: 13px; font-weight: 700; cursor: pointer; padding: 6px 4px;
+    }
+    .link-btn:hover { color: var(--text); }
+
+    /* Loading Screen */
+    .loader-wrap { padding: 48px 16px; text-align: center; }
+    .spinner {
+      width: 48px; height: 48px; margin: 0 auto 18px;
+      border: 4px solid #E5E8EB; border-top-color: var(--primary);
+      border-radius: 50%; animation: spin 0.8s linear infinite;
+    }
+    @keyframes spin { to { transform: rotate(360deg); } }
+    .loader-steps {
+      margin-top: 18px; text-align: left; max-width: 280px; margin-left: auto; margin-right: auto;
+      font-size: 13px; color: var(--text-sub); display: flex; flex-direction: column; gap: 8px;
+    }
+
+    /* Result Screen */
+    .result-hero {
+      background: linear-gradient(135deg, #191F28 0%, #24334A 100%);
+      color: #fff; border-radius: var(--radius-md);
+      padding: 20px 18px; margin-bottom: 16px;
+    }
+    .result-type-badge {
+      display: inline-block; font-size: 11.5px; font-weight: 800;
+      padding: 4px 10px; border-radius: 999px;
+      background: rgba(49, 130, 246, 0.25); color: #90C2FF;
+      margin-bottom: 10px;
+    }
+    .result-title { margin: 0 0 6px; font-size: 21px; font-weight: 800; line-height: 1.3; word-break: keep-all; }
+    .result-score-row {
+      display: flex; align-items: baseline; gap: 10px; margin: 12px 0 10px;
+    }
+    .score-big { font-size: 36px; font-weight: 900; color: #67E8F9; line-height: 1; }
+    .score-max { font-size: 14px; color: #94A3B8; font-weight: 700; }
+    .result-bottleneck {
+      margin: 0; font-size: 13px; color: #E2E8F0; line-height: 1.5;
+      padding-top: 10px; border-top: 1px solid rgba(255, 255, 255, 0.14);
+      word-break: keep-all;
+    }
+
+    .card {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: var(--radius-md); padding: 16px; margin-bottom: 14px;
+    }
+    .card-title {
+      margin: 0 0 12px; font-size: 15px; font-weight: 800;
+      display: flex; align-items: center; justify-content: space-between; gap: 8px;
+      word-break: keep-all;
+    }
+    .axis-row { margin-bottom: 11px; }
+    .axis-row:last-child { margin-bottom: 0; }
+    .axis-head {
+      display: flex; justify-content: space-between;
+      font-size: 13px; font-weight: 700; margin-bottom: 5px;
+    }
+    .axis-track {
+      height: 8px; border-radius: 999px; background: #EDF1F6; overflow: hidden;
+    }
+    .axis-bar { height: 100%; border-radius: 999px; transition: width 0.5s ease; }
+
+    .svg-box { width: 100%; overflow: hidden; }
+    .svg-box svg { width: 100%; height: auto; display: block; }
+    .chart-caption { font-size: 12px; color: var(--text-sub); margin-top: 8px; word-break: keep-all; }
+
+    .free-list { margin: 0; padding-left: 18px; font-size: 13.5px; color: var(--text-sub); }
+    .free-list li { margin-bottom: 6px; word-break: keep-all; }
+
+    /* Blur Paywall Section */
+    .locked-section { position: relative; overflow: hidden; }
+    .teaser-line {
+      font-size: 13.5px; font-weight: 600; color: var(--text);
+      padding: 10px 12px; border-radius: 10px; background: var(--surface-soft);
+      margin-bottom: 10px; word-break: keep-all;
+    }
+    .blur-body {
+      transition: filter 0.35s ease, opacity 0.35s ease;
+    }
+    .locked-section.is-locked .blur-body {
+      filter: blur(6.5px);
+      user-select: none;
+      pointer-events: none;
+      opacity: 0.62;
+    }
+    .lock-badge {
+      font-size: 11px; font-weight: 800; padding: 3px 8px; border-radius: 999px;
+      background: var(--coral-soft); color: #C92A38;
+      white-space: nowrap; flex-shrink: 0;
+    }
+    .unlock-badge {
+      font-size: 11px; font-weight: 800; padding: 3px 8px; border-radius: 999px;
+      background: var(--mint-soft); color: #00896E;
+      white-space: nowrap; flex-shrink: 0;
+    }
+
+    .timetable-item {
+      display: grid; grid-template-columns: 76px 1fr; gap: 10px;
+      padding: 9px 0; border-bottom: 1px solid #F1F3F5; font-size: 13px;
+    }
+    .timetable-item:last-child { border-bottom: none; }
+    .tt-time { font-weight: 800; color: var(--primary-dark); }
+    .tt-act { color: var(--text-sub); word-break: keep-all; }
+
+    .cross-sell-card {
+      margin-top: 12px; padding: 13px; border-radius: 12px;
+      background: linear-gradient(135deg, #F4F9FF 0%, #EEFBF7 100%);
+      border: 1px solid #CFE3FD;
+    }
+    .cross-sell-card h4 { margin: 0 0 6px; font-size: 13.5px; font-weight: 800; color: var(--text); }
+    .cross-sell-card p { margin: 0 0 10px; font-size: 12.5px; color: var(--text-sub); word-break: keep-all; }
+
+    /* Paywall CTA Box */
+    .paywall-box {
+      background: linear-gradient(180deg, #FFFFFF 0%, #F4F8FF 100%);
+      border: 2px solid var(--primary);
+      border-radius: var(--radius-md);
+      padding: 18px 16px; margin: 16px 0;
+      box-shadow: 0 10px 26px rgba(49, 130, 246, 0.14);
+    }
+    .paywall-box.hidden { display: none; }
+    .pw-head { font-size: 16px; font-weight: 800; margin: 0 0 6px; word-break: keep-all; }
+    .pw-sub { font-size: 12.5px; color: var(--text-sub); margin: 0 0 14px; word-break: keep-all; }
+    .price-tag {
+      display: inline-flex; align-items: baseline; gap: 6px; margin-bottom: 12px;
+    }
+    .price-orig { font-size: 13px; color: var(--text-muted); text-decoration: line-through; }
+    .price-now { font-size: 22px; font-weight: 900; color: var(--primary-dark); }
+    .ad-progress {
+      display: none; margin-top: 10px; padding: 12px; border-radius: 12px;
+      background: #191F28; color: #fff; font-size: 13px; font-weight: 700; text-align: center;
+    }
+    .ad-progress.active { display: block; }
+
+    /* Unlocked Banner & Actions */
+    .unlocked-banner {
+      display: none;
+      padding: 13px 14px; border-radius: 12px;
+      background: var(--mint-soft); border: 1px solid #9EE8D5;
+      color: #006B56; font-size: 13px; font-weight: 700;
+      margin-bottom: 14px;
+    }
+    .unlocked-banner.show { display: block; }
+    .action-grid {
+      display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 16px;
+    }
+
+    /* PM Analytics Panel Styling */
+    .pm-head {
+      padding: 16px 18px; border-bottom: 1px solid #263143;
+      display: flex; justify-content: space-between; align-items: center;
+    }
+    .pm-head h2 { margin: 0; font-size: 15px; font-weight: 800; color: #fff; }
+    .pm-tabs {
+      display: flex; gap: 6px; padding: 10px 14px;
+      border-bottom: 1px solid #263143; background: #0E131B;
+    }
+    .pm-tab {
+      flex: 1; padding: 8px 6px; border-radius: 10px; border: 1px solid #263143;
+      background: transparent; color: #94A3B8; font-size: 12px; font-weight: 700;
+      cursor: pointer; font-family: var(--font);
+    }
+    .pm-tab.active { background: #3182F6; color: #fff; border-color: #3182F6; }
+    .pm-body { padding: 16px; }
+    .pm-pane { display: none; }
+    .pm-pane.active { display: block; }
+
+    .event-log {
+      max-height: 290px; overflow-y: auto;
+      background: #0B0F15; border: 1px solid #232E40;
+      border-radius: 12px; padding: 10px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 11.5px; line-height: 1.5;
+    }
+    .ev-row {
+      padding: 6px 8px; border-bottom: 1px solid #1B2433;
+      display: flex; flex-direction: column; gap: 2px;
+    }
+    .ev-row:last-child { border-bottom: none; }
+    .ev-top { display: flex; justify-content: space-between; color: #67E8F9; font-weight: 700; }
+    .ev-meta { color: #94A3B8; word-break: break-all; }
+
+    .sim-group { margin-bottom: 13px; }
+    .sim-label {
+      display: flex; justify-content: space-between;
+      font-size: 12.5px; font-weight: 700; color: #CBD5E1; margin-bottom: 5px;
+    }
+    .sim-group input[type="range"] { width: 100%; accent-color: #3182F6; }
+    .channel-pills { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; margin-bottom: 14px; }
+    .ch-btn {
+      padding: 8px; border-radius: 10px; border: 1px solid #2B394F;
+      background: #1B2433; color: #CBD5E1; font-size: 12px; font-weight: 700;
+      cursor: pointer; font-family: var(--font);
+    }
+    .ch-btn.active { border-color: #3182F6; background: rgba(49,130,246,0.22); color: #fff; }
+    .kpi-grid {
+      display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 12px;
+    }
+    .kpi-card {
+      background: #0B0F15; border: 1px solid #232E40; border-radius: 12px; padding: 10px 12px;
+    }
+    .kpi-card .k { font-size: 11px; color: #94A3B8; }
+    .kpi-card .v { font-size: 17px; font-weight: 800; color: #fff; margin-top: 3px; }
+    .kpi-card .v.good { color: #34D399; }
+    .kpi-card .v.bad { color: #FB7185; }
+    .verdict-bar {
+      margin-top: 10px; padding: 10px 12px; border-radius: 10px;
+      font-size: 12.5px; font-weight: 700; line-height: 1.45;
+    }
+    .verdict-bar.good { background: rgba(16,185,129,0.16); color: #6EE7B7; border: 1px solid rgba(16,185,129,0.35); }
+    .verdict-bar.bad { background: rgba(244,63,94,0.16); color: #FDA4AF; border: 1px solid rgba(244,63,94,0.35); }
+
+    .arch-note {
+      font-size: 12.5px; color: #CBD5E1; line-height: 1.65;
+    }
+    .arch-note ul { margin: 8px 0 0; padding-left: 18px; }
+    .arch-note li { margin-bottom: 7px; }
+
+    /* Toast */
+    .toast {
+      position: fixed; bottom: 22px; left: 50%; transform: translateX(-50%) translateY(20px);
+      background: #191F28; color: #fff; padding: 11px 18px; border-radius: 999px;
+      font-size: 13px; font-weight: 700; opacity: 0; pointer-events: none;
+      transition: all 0.22s ease; z-index: 100; white-space: nowrap;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.22);
+    }
+    .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+
+    /* Footer */
+    .app-footer {
+      padding: 14px 20px 18px; border-top: 1px solid var(--border);
+      background: var(--surface-soft); font-size: 11.5px; color: var(--text-muted);
+      line-height: 1.55;
+    }
+    .app-footer a { color: var(--primary-dark); text-decoration: none; font-weight: 700; }
+
+    @media print {
+      .topbar, .pm-panel, .paywall-box, .action-grid, .btn-stack, .toast { display: none !important; }
+      body { background: #fff; }
+      .app-shell { max-width: 100%; box-shadow: none; border: none; }
+      .locked-section.is-locked .blur-body { filter: none; opacity: 1; }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" id="btn-home-logo" href="#top" aria-label="RhythmLab 홈">
+        <span class="brand-dot">R</span>
+        <span>RhythmLab</span>
+        <span class="badge-demo">B2C MVP DEMO</span>
+      </a>
+      <button type="button" class="pm-toggle-btn" id="btn-pm-toggle" aria-expanded="false">
+        <span>📊 PM 분석 뷰</span>
+      </button>
+    </div>
+  </header>
+
+  <main class="stage">
+    <!-- Mobile-First App Shell -->
+    <section class="app-shell" aria-label="RhythmLab 진단 앱">
+      <!-- SCREEN 1: LANDING -->
+      <div class="screen active" id="screen-landing">
+        <div class="pill-row">
+          <span class="pill blue">⏱️ 45초 · 6문항</span>
+          <span class="pill mint">📊 4축 정량 분석</span>
+          <span class="pill">비의료 라이프스타일</span>
+        </div>
+        <h1 class="hero-title">오후 3시만 되면 방전되는 이유,<br />의지가 아니라 <span style="color: var(--primary);">리듬 구조</span>입니다</h1>
+        <p class="hero-sub">6가지 수면·생활 패턴을 4대 리듬 지표로 가공해, 무료 핵심 진단과 개인별 24시간 회복 타임테이블 리포트를 즉시 생성합니다.</p>
+
+        <div class="preview-box">
+          <div class="preview-head">
+            <span>📈 24시간 에너지 커브 · 4축 리포트 미리보기</span>
+            <span style="color: var(--primary);">실시간 생성</span>
+          </div>
+          <svg viewBox="0 0 360 104" role="img" aria-label="24시간 에너지 커브 미리보기">
+            <defs>
+              <linearGradient id="prevGrad" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#3182F6" stop-opacity="0.28" />
+                <stop offset="100%" stop-color="#3182F6" stop-opacity="0.02" />
+              </linearGradient>
+            </defs>
+            <line x1="18" y1="84" x2="344" y2="84" stroke="#E2E8F0" stroke-width="1" />
+            <path d="M 18 68 C 60 32, 105 22, 145 36 C 175 46, 200 76, 228 66 C 260 54, 295 40, 344 58 L 344 84 L 18 84 Z" fill="url(#prevGrad)" />
+            <path d="M 18 68 C 60 32, 105 22, 145 36 C 175 46, 200 76, 228 66 C 260 54, 295 40, 344 58" fill="none" stroke="#3182F6" stroke-width="3" stroke-linecap="round" />
+            <circle cx="212" cy="70" r="5" fill="#F04452" stroke="#fff" stroke-width="2" />
+            <text x="180" y="60" font-size="10" font-weight="700" fill="#C92A38">15시 방전 구간</text>
+            <text x="18" y="98" font-size="10" fill="#8B95A1">07시</text>
+            <text x="108" y="98" font-size="10" fill="#8B95A1">11시</text>
+            <text x="198" y="98" font-size="10" fill="#8B95A1">15시</text>
+            <text x="278" y="98" font-size="10" fill="#8B95A1">20시</text>
+            <text x="326" y="98" font-size="10" fill="#8B95A1">00시</text>
+          </svg>
+          <div class="metric-mini-grid">
+            <div class="metric-mini">
+              <div class="lbl">무료 즉시 공개</div>
+              <div class="val">유형 · 4축 점수 · 병목 진단</div>
+            </div>
+            <div class="metric-mini">
+              <div class="lbl">유료 풀 리포트 (데모)</div>
+              <div class="val">24h 타임테이블 · 7일 플랜</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="btn-stack">
+          <button type="button" class="btn btn-primary" id="btn-start-quiz">내 리듬 무료 진단 시작하기 →</button>
+          <button type="button" class="btn btn-secondary" id="btn-quick-sample">⚡ 샘플 데이터로 결과·페이월 바로 보기</button>
+        </div>
+
+        <div class="helper-note">
+          <strong>채용·협업 검토 안내:</strong> 우측 상단 <strong>[📊 PM 분석 뷰]</strong>를 켜면 현재 세션의 퍼널 이벤트 로그(GA4/Meta CAPI 규격)와 웹 PG(3.5%) vs 앱인토스(15%) ROAS·공헌이익 시뮬레이터를 실시간으로 확인하실 수 있습니다.
+        </div>
+      </div>
+
+      <!-- SCREEN 2: 6-STEP QUIZ -->
+      <div class="screen" id="screen-quiz">
+        <div class="progress-wrap">
+          <div class="progress-meta">
+            <span id="quiz-step-label">문항 1 / 6</span>
+            <span id="quiz-pct-label">17%</span>
+          </div>
+          <div class="progress-track">
+            <div class="progress-fill" id="quiz-progress-fill"></div>
+          </div>
+        </div>
+        <h2 class="q-title" id="quiz-question"></h2>
+        <p class="q-desc" id="quiz-desc"></p>
+        <div class="opt-list" id="quiz-options"></div>
+        <div class="quiz-nav">
+          <button type="button" class="link-btn" id="btn-quiz-back">← 이전</button>
+          <span style="font-size: 12px; color: var(--text-muted);">선택 시 다음 단계로 자동 이동</span>
+        </div>
+      </div>
+
+      <!-- SCREEN 3: ANALYZING -->
+      <div class="screen" id="screen-loading">
+        <div class="loader-wrap">
+          <div class="spinner" aria-hidden="true"></div>
+          <h2 style="margin: 0 0 8px; font-size: 19px; font-weight: 800;">응답 데이터를 4축 리듬 지표로 가공 중입니다</h2>
+          <p style="margin: 0; font-size: 13.5px; color: var(--text-sub);">규칙 기반 스코어링 엔진으로 오차 없이 계산하고 있습니다.</p>
+          <div class="loader-steps" id="loader-steps">
+            <div>✓ 6개 생활 패턴 벡터 정규화 완료</div>
+            <div>✓ 24시간 에너지 방전 구간 연산 중...</div>
+            <div>✓ 맞춤 타임테이블 · 7일 액션 플랜 컴파일 중...</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- SCREEN 4: RESULT (FREE + BLUR PAYWALL + UNLOCKED) -->
+      <div class="screen" id="screen-result">
+        <div class="unlocked-banner" id="unlocked-banner">
+          🔓 풀 리포트 잠금이 해제되었습니다. 아래 24시간 타임테이블·7일 플랜·맞춤 환경 가이드를 확인하고 PDF로 저장할 수 있습니다.
+        </div>
+
+        <!-- FREE HERO -->
+        <div class="result-hero">
+          <span class="result-type-badge" id="res-type-code">TYPE · R-01</span>
+          <h2 class="result-title" id="res-type-name"></h2>
+          <div class="result-score-row">
+            <span class="score-big" id="res-total-score">0</span>
+            <span class="score-max">/ 100점 (종합 리듬 지수)</span>
+          </div>
+          <p class="result-bottleneck" id="res-bottleneck"></p>
+        </div>
+
+        <!-- FREE CARD 1: 4-AXIS SCORES -->
+        <div class="card">
+          <div class="card-title">
+            <span>📊 4대 리듬 지표 정밀 진단</span>
+            <span class="pill blue" style="font-size: 11px;">무료 공개</span>
+          </div>
+          <div id="res-axes"></div>
+        </div>
+
+        <!-- FREE CARD 2: 24H ENERGY CURVE SVG -->
+        <div class="card">
+          <div class="card-title">
+            <span>⚡ 내 24시간 에너지 예측 커브</span>
+            <span class="pill coral" id="res-dip-badge" style="font-size: 11px;">방전 경보</span>
+          </div>
+          <div class="svg-box" id="res-svg-curve"></div>
+          <div class="chart-caption" id="res-curve-caption"></div>
+        </div>
+
+        <!-- FREE CARD 3: FREE INSIGHTS -->
+        <div class="card">
+          <div class="card-title">
+            <span>🔍 무료 핵심 병목 요약 (20%)</span>
+            <span class="pill mint" style="font-size: 11px;">무료 공개</span>
+          </div>
+          <ul class="free-list" id="res-free-points"></ul>
+        </div>
+
+        <!-- PAYWALL CTA (2-TRACK MONETIZATION) -->
+        <div class="paywall-box" id="paywall-box">
+          <div class="pill-row" style="margin-bottom: 8px;">
+            <span class="pill blue">DEMO 체험 · 실제 결제 미청구</span>
+            <span class="pill mint">80% 심층 리포트 잠금 해제</span>
+          </div>
+          <h3 class="pw-head">내 리듬 병목을 깨는 24시간 회복 타임테이블 + 7일 리셋 플랜 열기</h3>
+          <p class="pw-sub">아래 3개 심층 처방 섹션(시간대별 실행표 · 중단 습관 Top 3 · 침실/루틴 맞춤 가이드)이 즉시 열립니다.</p>
+          <div class="price-tag">
+            <span class="price-orig">9,900원</span>
+            <span class="price-now">4,900원</span>
+            <span style="font-size: 12px; color: var(--text-sub);">(단건 리포트)</span>
+          </div>
+          <div class="btn-stack">
+            <button type="button" class="btn btn-primary" id="btn-unlock-pay">💳 4,900원 풀 리포트 열기 (웹 간편결제 데모)</button>
+            <button type="button" class="btn btn-dark" id="btn-unlock-ad">🎬 3초 리워드 광고 보고 열기 (앱인토스 데모)</button>
+          </div>
+          <div class="ad-progress" id="ad-progress">
+            리워드 광고 체험 중... <span id="ad-countdown">3</span>초 후 풀 리포트가 열립니다
+          </div>
+        </div>
+
+        <!-- LOCKED SECTION 1: 24H TIMETABLE -->
+        <div class="card locked-section is-locked" id="lock-sec-1">
+          <div class="card-title">
+            <span>🕒 1. 시간대별 24시간 맞춤 회복 타임테이블</span>
+            <span class="lock-badge" data-lock-badge>🔒 유료</span>
+          </div>
+          <div class="teaser-line" id="res-teaser-1"></div>
+          <div class="blur-body" id="res-timetable"></div>
+        </div>
+
+        <!-- LOCKED SECTION 2: 7-DAY PLAN -->
+        <div class="card locked-section is-locked" id="lock-sec-2">
+          <div class="card-title">
+            <span>📅 2. 7일 집중 리셋 액션 플랜 & 치명 습관 Top 3</span>
+            <span class="lock-badge" data-lock-badge>🔒 유료</span>
+          </div>
+          <div class="teaser-line" id="res-teaser-2"></div>
+          <div class="blur-body" id="res-plan"></div>
+        </div>
+
+        <!-- LOCKED SECTION 3: D2C CROSS-SELL SLOT -->
+        <div class="card locked-section is-locked" id="lock-sec-3">
+          <div class="card-title">
+            <span>🛏️ 3. 내 유형 맞춤 침실 환경 · 데일리 루틴 가이드</span>
+            <span class="lock-badge" data-lock-badge>🔒 유료</span>
+          </div>
+          <div class="teaser-line" id="res-teaser-3"></div>
+          <div class="blur-body">
+            <div id="res-env-guide" style="font-size: 13.5px; color: var(--text-sub); margin-bottom: 10px;"></div>
+            <div class="cross-sell-card">
+              <h4 id="res-cross-title"></h4>
+              <p id="res-cross-desc"></p>
+              <button type="button" class="btn btn-mint" id="btn-cross-sell" style="padding: 11px 14px; font-size: 13px;">
+                맞춤 수면·루틴 큐레이션 확인하기 (Cross-Sell 테스트) →
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- BOTTOM ACTIONS -->
+        <div class="action-grid">
+          <button type="button" class="btn btn-secondary" id="btn-print-pdf" style="white-space: nowrap;">📄 PDF 저장</button>
+          <button type="button" class="btn btn-secondary" id="btn-copy-share" style="white-space: nowrap;">🔗 요약 복사</button>
+        </div>
+        <button type="button" class="btn btn-secondary" id="btn-restart" style="margin-top: 8px;">🔄 처음부터 다시 진단하기</button>
+      </div>
+
+      <footer class="app-footer">
+        <div>※ 본 서비스는 비의료 라이프스타일 자가진단 B2C MVP 프로토타입이며 실제 결제가 청구되지 않습니다.</div>
+        <div>제작: 이태준 · 메인 포트폴리오 <a href="https://tejo1990.github.io/" target="_blank" rel="noopener">tejo1990.github.io ↗</a></div>
+      </footer>
+    </section>
+
+    <!-- PM ANALYTICS PANEL (TOGGLED BY REVIEWER) -->
+    <aside class="pm-panel" id="pm-panel" aria-label="PM 퍼널 및 단위경제학 분석 뷰">
+      <div class="pm-head">
+        <h2>📊 PM 퍼널 · 단위경제학 분석 뷰</h2>
+        <button type="button" class="link-btn" id="btn-pm-close" style="color: #94A3B8;">닫기 ✕</button>
+      </div>
+      <div class="pm-tabs" role="tablist">
+        <button type="button" class="pm-tab active" data-pm-tab="funnel">퍼널 이벤트 로그</button>
+        <button type="button" class="pm-tab" data-pm-tab="roas">ROAS·공헌이익 계산</button>
+        <button type="button" class="pm-tab" data-pm-tab="arch">MVP 설계 요약</button>
+      </div>
+      <div class="pm-body">
+        <!-- PANE 1: FUNNEL EVENT STREAM -->
+        <div class="pm-pane active" id="pm-pane-funnel">
+          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px;">
+            <span style="font-size: 12.5px; color: #CBD5E1; font-weight: 700;">실시간 GA4 / Meta CAPI 이벤트 (<span id="ev-count">0</span>건)</span>
+            <button type="button" class="ch-btn" id="btn-copy-events" style="padding: 5px 10px; font-size: 11.5px;">JSON 복사</button>
+          </div>
+          <div class="event-log" id="pm-event-log"></div>
+          <p style="font-size: 11.5px; color: #94A3B8; margin: 10px 0 0; line-height: 1.5;">
+            실제 출시 시 <code style="color: #67E8F9;">trackEvent()</code> 훅 내부에 GA4 gtag, Meta Conversions API, 토스 애널리틱스 전송 코드만 연결하면 문항별 이탈률과 페이월 전환율을 즉시 계측합니다.
+          </p>
+        </div>
+
+        <!-- PANE 2: UNIT ECONOMICS SIMULATOR -->
+        <div class="pm-pane" id="pm-pane-roas">
+          <div class="channel-pills">
+            <button type="button" class="ch-btn active" data-channel="web">모바일 웹 PG (수수료 3.5%)</button>
+            <button type="button" class="ch-btn" data-channel="toss">앱인토스 결제 (수수료 15%)</button>
+          </div>
+
+          <div class="sim-group">
+            <div class="sim-label"><span>메타/피드 클릭단가 (CPC)</span><span id="lbl-cpc">300원</span></div>
+            <input type="range" id="sim-cpc" min="200" max="1000" step="50" value="300" />
+          </div>
+          <div class="sim-group">
+            <div class="sim-label"><span>유입 → 6문항 완료율</span><span id="lbl-comp">65%</span></div>
+            <input type="range" id="sim-comp" min="20" max="85" step="5" value="65" />
+          </div>
+          <div class="sim-group">
+            <div class="sim-label"><span>무료 결과 → 유료 결제 전환율</span><span id="lbl-pay">8.0%</span></div>
+            <input type="range" id="sim-pay" min="1" max="20" step="0.5" value="8" />
+          </div>
+          <div class="sim-group">
+            <div class="sim-label"><span>유료 리포트 판매가</span><span id="lbl-price">7,900원</span></div>
+            <input type="range" id="sim-price" min="2900" max="14900" step="1000" value="7900" />
+          </div>
+
+          <div class="kpi-grid">
+            <div class="kpi-card">
+              <div class="k">최종 유입→결제 CVR</div>
+              <div class="v" id="kpi-cvr">3.30%</div>
+            </div>
+            <div class="kpi-card">
+              <div class="k">예상 결제당 광고비 (CPA)</div>
+              <div class="v" id="kpi-cpa">15,152원</div>
+            </div>
+            <div class="kpi-card">
+              <div class="k">예상 ROAS (매출/광고비)</div>
+              <div class="v" id="kpi-roas">32%</div>
+            </div>
+            <div class="kpi-card">
+              <div class="k">건당 순공헌이익 (API 100원 반영)</div>
+              <div class="v" id="kpi-margin">-10,523원</div>
+            </div>
+          </div>
+          <div class="verdict-bar" id="kpi-verdict"></div>
+        </div>
+
+        <!-- PANE 3: ARCHITECTURE SUMMARY -->
+        <div class="pm-pane" id="pm-pane-arch">
+          <div class="arch-note">
+            <strong>1일 컷 B2C 리포트 MVP 설계 의도</strong>
+            <ul>
+              <li><strong>0-Backend · 0-API Key 정적 검증</strong>: 서버·API 과금 없이 모바일(390px) UX, 블러 페이월, 2-Track 전환(간편결제 + 리워드 광고)을 즉시 시연·검증합니다.</li>
+              <li><strong>결정론 스코어링 × AI 서술 분리</strong>: 점수·24시간 에너지 커브는 규칙 엔진으로 100% 결정론 연산(환각·수치 오기 0%)하고, 상용화 시 심층 텍스트 해설만 서버리스 LLM API 프록시로 연결합니다.</li>
+              <li><strong>D2C 커머스 교차판매(CAC 절감) 확장</strong>: 단건 유료 리포트 수익화뿐 아니라, Section 3의 침실 환경·데일리 루틴 처방 슬롯을 자사 침구·이너뷰티 상품 상세로 연결해 고마진 리드 생성 퍼널로 확장 가능합니다.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </aside>
+  </main>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="./app.js"></script>
+</body>
+</html>
