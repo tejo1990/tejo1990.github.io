@@ -1179,6 +1179,86 @@
         </div>
       </details>
 
+      <!-- Blind 3-Regime Benchmark: Cloud Frontier (Gemini 4 Neon Extra High F1/F2) vs Local Fortress v3.0 + Frontier Hallucination Distillation -->
+      <details class="expert-code-fold premier-audit-fold">
+        <summary>⚔️ [블라인드 3-체제 대결] 최첨단 클라우드 프런티어 (<code>Gemini 4 Neon Extra High</code> F1/F2) vs 로컬 <code>Fortress v3.0</code> 실측 &amp; 프런티어 판례·조문 환각 교정 역이식 (클릭해 펼치기)</summary>
+        <div class="premier-audit-head">🧪 오염 차단 물리 격리 블라인드 실험 (<code>Case 1·2·3</code> 합성 원본 6개 파일 동일 투입 · 6대 축 정면 비교)</div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>평가 축 (<code>Case 1·2·3</code> 6종)</th>
+                <th>☁️ F1: <code>Gemini 4 Neon Extra High</code><br/>+ 즉석 Python 에이전트 (원본 바이너리)</th>
+                <th>☁️ F2: <code>Gemini 4 Neon Extra High</code><br/>순수 LLM (범용 <code>itertext()</code>, 도구 0회)</th>
+                <th>🏰 L: 로컬 <code>Fortress v3.0</code><br/>(<code>RTX 3060 12GB</code> + <code>4B/14B</code> + <code>0-pip</code>)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>① XML 구조 함정 돌파 (<code>5종</code>)</strong></td>
+                <td class="col-good"><strong>5 / 5 PASS</strong><br/><small><code>&lt;w:del&gt;</code> 고스트행·각주·노트·중첩표 완파</small></td>
+                <td class="col-bad"><strong>3 / 5 (치명 누락 2건)</strong><br/><small><code>footnotes.xml</code>·<code>notesSlide1.xml</code> <strong>100% 누락</strong> (금형비 4,200만 원 근거 실종)</small></td>
+                <td class="col-good"><strong>5 / 5 PASS</strong><br/><small><code>153.8~272.8 ms/파일</code> · <code>0 토큰</code> · 분산 <code>0.0%</code></small></td>
+              </tr>
+              <tr>
+                <td><strong>② 1:1 Delta · 개방형 법리 확장</strong></td>
+                <td class="col-good"><strong>🏆 개방형 법리 압승</strong><br/><small>내부 모순(<code>notesSlide1</code>↔<code>제5조</code>)·SW·파견법 자력 적출 <em>(단, 3건 조문·판례 오기/환각 적발)</em></small></td>
+                <td class="col-warn"><strong>가시 본문 일치</strong><br/><small>각주·슬라이드 노트 문맥 실종</small></td>
+                <td class="col-good"><strong>결정론 Delta <code>4.56~9.82 ms</code></strong><br/><small>고정 8규칙 100% <em>(비정형 서사 추론은 프런티어 우세)</em></small></td>
+              </tr>
+              <tr>
+                <td><strong>③ 8종 법령 계산 · <code>D-Day</code></strong></td>
+                <td class="col-good"><strong>8 / 8 PASS</strong><br/><small><code>6,879,452원</code> · <code>-19,213,660원</code> · <code>124,389,000원</code></small></td>
+                <td class="col-warn"><strong>7.5 / 8 (MOQ 기준 표류)</strong><br/><small>암산 <code>58,963</code> tok로 대다수 적중, 단 MOQ 매출가 <code>-26,533,000원</code> 표류</small></td>
+                <td class="col-good"><strong>8 / 8 PASS (<code>0.0%</code> 오차)</strong><br/><small><code>5.4~7.0 ms</code> L3 계약 고정 + <code>Stage 10</code> 극성 검문</small></td>
+              </tr>
+              <tr>
+                <td><strong>④ 지연시간 · 토큰 · 결재 완제품</strong></td>
+                <td class="col-warn"><strong>E2E <code>456초</code> (7분 36초)</strong><br/><small>스크립트 <code>327.0초</code> · 툴 9회 · <code>51,694</code> 출력/사고 tok · Markdown</small></td>
+                <td class="col-bad"><strong>E2E <code>455초</code> (7분 35초)</strong><br/><small><code>60,687</code> 출력/사고 tok · Markdown</small></td>
+                <td class="col-good"><strong>3건 전수 + 3-in-1 <code>&lt; 4초</code></strong><br/><small><code>.docx</code>·<code>.xlsx</code>·<code>.ics</code> <code>SHA-256</code> 봉인 · <code>4B</code> 질의 <code>10.4~20.7초</code></small></td>
+              </tr>
+              <tr>
+                <td><strong>⑤ 망분리 규제 · 저장 위생 · TCO</strong></td>
+                <td class="col-bad"><strong>DAPA · 국정원 <code>N²SF</code> 불가</strong><br/><small>외부 클라우드 업로드 필수 · 고가 토큰 과금</small></td>
+                <td class="col-bad"><strong>DAPA · 국정원 <code>N²SF</code> 불가</strong><br/><small>외부 전송 + 범용 파싱 사각지대</small></td>
+                <td class="col-good"><strong>비행기 모드 <code>0 B</code> · <code>2.74 GB 0 B</code></strong><br/><small>중고 본체 포함 PC <code>~$850</code> · 건당 <code>$0</code></small></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="premier-audit-head" style="margin-top:14px;">🛡️ 프런티어 판례·조문 환각 선제 웹 검증 교정 → 로컬 결정론 역이식 (<code>c7314c5</code> · <code>06ec64b</code> · <code>44/44 OK</code>)</div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>블라인드 프런티어 원안 (오류·환각)</th>
+                <th>선제 웹 검증 (<code>law.go.kr</code>·<code>ftc.go.kr</code>·<code>g2b.go.kr</code>) 적발</th>
+                <th>로컬 결정론 엔진 박제 정본 (<code>0-pip</code> · <code>5 ms</code> · <code>$0</code>)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="col-bad"><del><code>대법원 2017다276679</code></del><br/><small>(ESC 배제 특약 무효 주장)</small></td>
+                <td><strong>판례 환각 적발</strong> — 실제 <code>2017다276679</code>는 장기계속공사 <em>입찰담합 소멸시효</em> 판결</td>
+                <td class="col-good"><strong><code>국가계약법 제5조(부당특약)·제19조 · 시행령 제64조</code></strong><br/><small><code>대법원 2012다74076 전합</code>(원칙적 유효) / 현저한 불공정 시 <code>부산고법 2023나50434</code> 확정 → <code>Stage 19</code></small></td>
+              </tr>
+              <tr>
+                <td class="col-bad"><del><code>하도급법 시행령 제3조의2</code></del><br/><small>(1억 원·90일 연동제 예외)</small></td>
+                <td><strong>조문 번호 오기</strong> — 소액·단기 예외는 시행령 <code>제3조 제3·4항</code>에 위치</td>
+                <td class="col-good"><strong><code>하도급법 제3조 제4항 · 시행령 제3조 제3항(90일)·제4항(1억 이하)</code></strong><br/><small>의무 예외 경고 + 당사자 합의 참고 조정액 병행 출력 → <code>L3 vault_stdlib</code> &amp; 오픈코어</small></td>
+              </tr>
+              <tr>
+                <td class="col-bad"><del><code>소프트웨어 진흥법 제51조</code></del><br/><small>(SW 하자담보 1년 주장)</small></td>
+                <td><strong>조문 혼동</strong> — <code>제51조</code>는 하도급 제한이며 SW 하자담보 1년 정본은 <code>제60조</code></td>
+                <td class="col-good"><strong><code>소프트웨어 진흥법 제60조 · 용역계약일반조건 제58조</code></strong><br/><small><code>SW진흥법 제50·59조</code> · <code>파견법 제5·6조의2</code> · <code>국가계약법 시행령 제55조(14일)·제58조(5영업일)</code> → <code>Stage 19 · 21</code></small></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </details>
+
       <!-- 5-Step Interactive Team-Play Architecture Pipeline -->
       <div class="pipeline-box">
         <div class="pipeline-head">🧭 질문 하나가 들어왔을 때 우리 로컬 LLM 내부에서 벌어지는 '5단계 팀플레이' (카드를 누르면 해당 단계로 이동합니다)</div>
@@ -1287,7 +1367,7 @@
         <span class="easy-story-head">🌱 실무자 · PoC 관점 요약 (왜 세무·법무가 아닌 '중소 건설·B2B 하도급 공무'에서 로컬 AI가 꼭 필요한가?)</span>
         <ul>
           <li><strong>기존 플랫폼의 사각지대 &amp; 기밀 벽:</strong> 세무(더존)·변호사(엘박스/슈퍼로이어)와 달리 중소 건설·설비 하도급 현장에는 계약·견적·변경추적을 한 번에 검증하는 관통 플랫폼이 없으며, <strong>실행원가·단가표·하도급 계약서는 유출 시 입찰·분쟁에 치명적</strong>이라 외부 ChatGPT·NotebookLM에 올릴 수 없습니다.</li>
-          <li><strong>비행기 모드 1회 실행 결과:</strong> 아래 실제 샘플 파일 2개(<code>견적서_v1.xlsx</code> + 취소선 변경추적이 숨은 <code>계약서_v2.docx</code>)를 로컬 브라우저에 끌어다 놓으면 <strong>0.12초</strong> 암호화 색인 → <strong>6.02 ms</strong> 단가(<code>+600만 원/+14.29%</code>)·납기(<code>+15일</code>) 1:1 대조 → <strong>3.09 ms</strong> 하도급법 5대 독소조항(<code>CRITICAL 100점</code>) 적발 → <strong>0.01초</strong> 만에 결재용 워드·5시트 수식 엑셀·달력 알람(<code>.ics</code>)까지 완성합니다.</li>
+          <li><strong>비행기 모드 1회 실행 결과:</strong> 아래 실제 샘플 파일 2개(<code>견적서_v1.xlsx</code> + 취소선 변경추적이 숨은 <code>계약서_v2.docx</code>)를 로컬 브라우저에 끌어다 놓으면 <strong>0.12초</strong> 암호화 색인 → <strong>4.5 ms</strong> 단가(<code>+600만 원/+14.29%</code>)·납기(<code>+15일</code>) 1:1 대조 → <strong>3.92 ms</strong> 하도급법 5대 독소조항(<code>CRITICAL 100점</code>) 적발 → <strong>0.01초</strong> 만에 결재용 워드·5시트 수식 엑셀·달력 알람(<code>.ics</code>)까지 완성합니다.</li>
         </ul>
       </div>
 
@@ -1297,14 +1377,14 @@
 
       <!-- Downloadable Real Input & Output Artifacts -->
       <div class="case-dl-grid">
-        <a class="case-dl-card is-input" href="assets/case1/01_구버전_견적서_v1.xlsx" download="01_구버전_견적서_v1.xlsx"><span class="case-dl-tag">입력 A · 구버전 견적서</span><strong class="case-dl-name">📥 01_구버전_견적서_v1.xlsx</strong><span class="case-dl-desc">병합 헤더 · 수식(4,200만) · 엑셀 1900 날짜</span><span class="case-dl-meta">2.9 KB (2,985 B) · SHA-256 <code>75dfd804e995</code></span></a><a class="case-dl-card is-input" href="assets/case1/02_수정합의_계약서_v2.docx" download="02_수정합의_계약서_v2.docx"><span class="case-dl-tag">입력 B · 수정 합의 계약서</span><strong class="case-dl-name">📥 02_수정합의_계약서_v2.docx</strong><span class="case-dl-desc">&lt;w:del&gt; 삭제조항 · 5대 독소조항 · 각주 #1</span><span class="case-dl-meta">2.7 KB (2,758 B) · SHA-256 <code>fd9ea0a38353</code></span></a><a class="case-dl-card is-output" href="assets/case1/Sovereign_Audit_Report_Case1_3in1.docx" download="Sovereign_Audit_Report_Case1_3in1.docx"><span class="case-dl-tag">산출 1 · 3-in-1 결재 보고서</span><strong class="case-dl-name">📥 Sovereign_Audit_Report_Case1_3in1.docx</strong><span class="case-dl-desc">가로 A4 · Delta + 독소점검 + D-Day + SHA-256</span><span class="case-dl-meta">7.4 KB (7,567 B) · SHA-256 <code>2d57fca13084</code></span></a><a class="case-dl-card is-output" href="assets/case1/Sovereign_Audit_Report_Case1_5Sheet.xlsx" download="Sovereign_Audit_Report_Case1_5Sheet.xlsx"><span class="case-dl-tag">산출 2 · 5-시트 수식 감사대장</span><strong class="case-dl-name">📥 Sovereign_Audit_Report_Case1_5Sheet.xlsx</strong><span class="case-dl-desc">5개 시트 · =SUM / =MAX / =MIN 실시간 수식</span><span class="case-dl-meta">9.9 KB (10,127 B) · SHA-256 <code>3f1c97196768</code></span></a><a class="case-dl-card is-output" href="assets/case1/Case1_Statutory_Deadlines.ics" download="Case1_Statutory_Deadlines.ics"><span class="case-dl-tag">산출 3 · 법정 기한 알람 달력</span><strong class="case-dl-name">📥 Case1_Statutory_Deadlines.ics</strong><span class="case-dl-desc">RFC 5545 &lt;=75B UTF-8 · D-3/D-1 VALARM</span><span class="case-dl-meta">12.7 KB (12,961 B) · SHA-256 <code>3372a3f5cc57</code></span></a>
+        <a class="case-dl-card is-input" href="assets/case1/01_구버전_견적서_v1.xlsx" download="01_구버전_견적서_v1.xlsx"><span class="case-dl-tag">입력 A · 구버전 견적서</span><strong class="case-dl-name">📥 01_구버전_견적서_v1.xlsx</strong><span class="case-dl-desc">병합 헤더 · 수식(4,200만) · 엑셀 1900 날짜</span><span class="case-dl-meta">2.9 KB (2,985 B) · SHA-256 <code>75dfd804e995</code></span></a><a class="case-dl-card is-input" href="assets/case1/02_수정합의_계약서_v2.docx" download="02_수정합의_계약서_v2.docx"><span class="case-dl-tag">입력 B · 수정 합의 계약서</span><strong class="case-dl-name">📥 02_수정합의_계약서_v2.docx</strong><span class="case-dl-desc">&lt;w:del&gt; 삭제조항 · 5대 독소조항 · 각주 #1</span><span class="case-dl-meta">2.7 KB (2,758 B) · SHA-256 <code>fd9ea0a38353</code></span></a><a class="case-dl-card is-output" href="assets/case1/Sovereign_Audit_Report_Case1_3in1.docx" download="Sovereign_Audit_Report_Case1_3in1.docx"><span class="case-dl-tag">산출 1 · 3-in-1 결재 보고서</span><strong class="case-dl-name">📥 Sovereign_Audit_Report_Case1_3in1.docx</strong><span class="case-dl-desc">가로 A4 · Delta + 독소점검 + D-Day + SHA-256</span><span class="case-dl-meta">7.4 KB (7,567 B) · SHA-256 <code>e4c8da82e49d</code></span></a><a class="case-dl-card is-output" href="assets/case1/Sovereign_Audit_Report_Case1_5Sheet.xlsx" download="Sovereign_Audit_Report_Case1_5Sheet.xlsx"><span class="case-dl-tag">산출 2 · 5-시트 수식 감사대장</span><strong class="case-dl-name">📥 Sovereign_Audit_Report_Case1_5Sheet.xlsx</strong><span class="case-dl-desc">5개 시트 · =SUM / =MAX / =MIN 실시간 수식</span><span class="case-dl-meta">9.9 KB (10,126 B) · SHA-256 <code>a25a7a6eb65d</code></span></a><a class="case-dl-card is-output" href="assets/case1/Case1_Statutory_Deadlines.ics" download="Case1_Statutory_Deadlines.ics"><span class="case-dl-tag">산출 3 · 법정 기한 알람 달력</span><strong class="case-dl-name">📥 Case1_Statutory_Deadlines.ics</strong><span class="case-dl-desc">RFC 5545 &lt;=75B UTF-8 · D-3/D-1 VALARM</span><span class="case-dl-meta">12.7 KB (12,961 B) · SHA-256 <code>3372a3f5cc57</code></span></a>
       </div>
 
       <!-- Interactive 4-Tab Explorer -->
       <div class="case-tabs" role="tablist" aria-label="Case 1 실증 탐색 탭">
         <button type="button" class="case-tab-btn active" onclick="showCase1Tab(1)">📄 1. 원본 문서 &amp; 파서 충돌 실측</button>
-        <button type="button" class="case-tab-btn" onclick="showCase1Tab(2)">🔍 2. Stage 17 이종 1:1 Delta (6.02 ms)</button>
-        <button type="button" class="case-tab-btn" onclick="showCase1Tab(3)">🚨 3. Stage 19·21 독소조항 &amp; D-Day (3.09 / 3.16 ms)</button>
+        <button type="button" class="case-tab-btn" onclick="showCase1Tab(2)">🔍 2. Stage 17 이종 1:1 Delta (4.5 ms)</button>
+        <button type="button" class="case-tab-btn" onclick="showCase1Tab(3)">🚨 3. Stage 19·21 독소조항 &amp; D-Day (3.92 / 2.89 ms)</button>
         <button type="button" class="case-tab-btn" onclick="showCase1Tab(4)">🥊 4. 실전 도입 4-Way 비교 (클라우드·RAG·AI PC·Fortress) &amp; L3 계산기</button>
       </div>
 
@@ -1361,7 +1441,7 @@
       <!-- TAB 2: Stage 17 Heterogeneous 1:1 Delta -->
       <div id="case1-panel-2" class="case-panel">
         <p class="section-lead" style="margin:0 0 12px;">
-          엑셀(<code>공급가액: 42000000</code>, <code>납품기한: 46343</code>)과 워드(<code>확정공급단가: 4,800만원</code>, <code>2026년 12월 2일</code>)처럼 파일 포맷·열 이름·숫자 단위가 달라도 LLM 토큰 <code>0</code> 소모로 <strong><code>6.02 ms</code></strong> 만에 1원·1일 오차 없이 대조한 실제 결과입니다.
+          엑셀(<code>공급가액: 42000000</code>, <code>납품기한: 46343</code>)과 워드(<code>확정공급단가: 4,800만원</code>, <code>2026년 12월 2일</code>)처럼 파일 포맷·열 이름·숫자 단위가 달라도 LLM 토큰 <code>0</code> 소모로 <strong><code>4.5 ms</code></strong> 만에 1원·1일 오차 없이 대조한 실제 결과입니다.
         </p>
         <div class="table-wrap" style="margin-bottom:14px;">
           <table>
@@ -1399,7 +1479,7 @@
       <!-- TAB 3: Stage 19 Risk Radar & Stage 21 D-Day -->
       <div id="case1-panel-3" class="case-panel">
         <p class="section-lead" style="margin:0 0 12px;">
-          구버전 견적서(<code>v1</code>)는 <strong><code>SAFE (0점)</code></strong>인 반면, 수정계약서(<code>v2</code>)에 교묘히 삽입된 5대 하도급법·민법 독소조항을 <strong><code>3.09 ms</code></strong> 만에 <strong><code>CRITICAL (100점)</code></strong>으로 적발하고, 계약서에 적히지 않은 <strong>법정 강행 마감일(<code>+10일</code>·<code>+60일</code>)</strong>까지 <strong><code>3.16 ms</code></strong> 만에 역산했습니다. <em>(체결일 <code>2026-11-15</code> 및 삭제일 <code>11-17</code>·<code>10-01</code> 허위 경보 0건)</em>
+          구버전 견적서(<code>v1</code>)는 <strong><code>SAFE (0점)</code></strong>인 반면, 수정계약서(<code>v2</code>)에 교묘히 삽입된 5대 하도급법·민법 독소조항을 <strong><code>3.92 ms</code></strong> 만에 <strong><code>CRITICAL (100점)</code></strong>으로 적발하고, 계약서에 적히지 않은 <strong>법정 강행 마감일(<code>+10일</code>·<code>+60일</code>)</strong>까지 <strong><code>2.89 ms</code></strong> 만에 역산했습니다. <em>(체결일 <code>2026-11-15</code> 및 삭제일 <code>11-17</code>·<code>10-01</code> 허위 경보 0건)</em>
         </p>
         <div class="table-wrap" style="margin-bottom:14px;">
           <table>
@@ -1468,7 +1548,7 @@
                 <td class="col-warn"><strong>⚠️ 확률적 채팅 편차</strong><br>제3조 <code>90일·연 5%</code> 특약에서 법정 <code>60일 공제·연 15.5%</code> 강행법규 누락·매회 출력 변동</td>
                 <td class="col-bad"><strong>❌ 1:1 교차 대조·법령 룰셋 미지원</strong><br>요약형 RAG 중심으로 품목별 단가(<code>+600만원</code>)·납기(<code>+15일</code>) Delta 및 강행법규 감사 불가</td>
                 <td class="col-warn"><strong>⚠️ 확률적 암산 의존</strong><br>일반 추론력은 높으나 한국 실정법 단서조항·1원 단위 일할 지연이자 암산 오차 잔존</td>
-                <td class="col-good"><strong>✅ 결정론 엔진 + <code>L3 164종</code></strong><br>1:1 Delta <strong><code>6.02 ms</code></strong> · 5대 독소 <strong><code>3.09 ms</code></strong> (<code>CRITICAL 100</code>) · D-Day <strong><code>3.16 ms</code></strong> · 1원 오차 <strong>0.0%</strong> + <code>Stage 10</code> 자릿수 검문</td>
+                <td class="col-good"><strong>✅ 결정론 엔진 + <code>L3 164종</code></strong><br>1:1 Delta <strong><code>4.5 ms</code></strong> · 5대 독소 <strong><code>3.92 ms</code></strong> (<code>CRITICAL 100</code>) · D-Day <strong><code>2.89 ms</code></strong> · 1원 오차 <strong>0.0%</strong> + <code>Stage 10</code> 자릿수 검문</td>
               </tr>
               <tr>
                 <td><strong>결재 산출물 패키징 &amp; 상위 장비 확장</strong></td>
@@ -1540,7 +1620,7 @@
           <span class="easy-story-head">🌱 실무자 · PoC 관점 요약 (왜 방산·2/3차 제조 협력사에 64KB 잠금·0B 소거 오프라인 AI가 필수인가?)</span>
           <ul>
             <li><strong>법적 외부 AI 금지선 (방위사업청 보안수칙):</strong> 방산 도면·기술규격서·BOM 원가는 상용 클라우드 AI(ChatGPT 등) 입력 자체가 <strong>방산기술보호법·체계기업 보안수칙 위반</strong>이며, ECO 설계변경 시 규격(<code>kW</code>·<code>℃</code>)·금형비·위약벌·IP 귀속 조항이 슬라이드·엑셀 곳곳에 흩어집니다.</li>
-            <li><strong>비행기 모드 1회 실행 결과:</strong> 병합 사양표와 숨겨진 <code>[발표자 노트]</code>가 들어 있는 <code>기술규격서_Rev1.pptx</code>와 수식·5대 부당특약이 담긴 <code>ECO_통보서_Rev2.xlsx</code>를 넣으면 <strong>0.94 ms</strong> 공학규격(<code>5kW→7.5kW</code>, <code>125℃→155℃</code>)·단가(<code>+1,350만 원/+20.77%</code>)·납기(<code>+18일</code>) 1:1 대조 → <strong>0.79 ms</strong> 방산 5대 독소조항(<code>CRITICAL 100점</code>) 적발 → <code>ENC_HWID_V2</code> 암호화·<code>64KB</code> 잠금·슬랙 소거 후 원시 DB 기밀 평문 누출 <strong>0 바이트</strong>를 실증합니다.</li>
+            <li><strong>비행기 모드 1회 실행 결과:</strong> 병합 사양표와 숨겨진 <code>[발표자 노트]</code>가 들어 있는 <code>기술규격서_Rev1.pptx</code>와 수식·5대 부당특약이 담긴 <code>ECO_통보서_Rev2.xlsx</code>를 넣으면 <strong>1.01 ms</strong> 공학규격(<code>5kW→7.5kW</code>, <code>125℃→155℃</code>)·단가(<code>+1,350만 원/+20.77%</code>)·납기(<code>+18일</code>) 1:1 대조 → <strong>1.61 ms</strong> 방산 5대 독소조항(<code>CRITICAL 100점</code>) 적발 → <code>ENC_HWID_V2</code> 암호화·<code>64KB</code> 잠금·슬랙 소거 후 원시 DB 기밀 평문 누출 <strong>0 바이트</strong>를 실증합니다.</li>
           </ul>
         </div>
 
@@ -1550,14 +1630,14 @@
 
         <!-- Downloadable Case 2 Artifacts -->
         <div class="case-dl-grid">
-          <a class="case-dl-card is-input" href="assets/case2/01_방산전원모듈_기술규격서_Rev1.pptx" download="01_방산전원모듈_기술규격서_Rev1.pptx"><span class="case-dl-tag">입력 A · 방산 기술규격서 Rev.1</span><strong class="case-dl-name">📥 01_방산전원모듈_기술규격서_Rev1.pptx</strong><span class="case-dl-desc">vMerge 병합 사양표 · 숨겨진 발표자 노트</span><span class="case-dl-meta">4.5 KB (4,637 B) · SHA-256 <code>107a937bb4d5</code></span></a><a class="case-dl-card is-input" href="assets/case2/02_ECO_설계변경_원가통보서_Rev2.xlsx" download="02_ECO_설계변경_원가통보서_Rev2.xlsx"><span class="case-dl-tag">입력 B · ECO 설계변경 통보서 Rev.2</span><strong class="case-dl-name">📥 02_ECO_설계변경_원가통보서_Rev2.xlsx</strong><span class="case-dl-desc">2단 병합 · 수식(7,850만) · 방산 5대 독소</span><span class="case-dl-meta">3.4 KB (3,476 B) · SHA-256 <code>fd548e66afda</code></span></a><a class="case-dl-card is-output" href="assets/case2/Sovereign_Audit_Report_Case2_3in1.docx" download="Sovereign_Audit_Report_Case2_3in1.docx"><span class="case-dl-tag">산출 1 · 3-in-1 결재 보고서</span><strong class="case-dl-name">📥 Sovereign_Audit_Report_Case2_3in1.docx</strong><span class="case-dl-desc">가로 A4 · 공학Delta + 방산독소 + D-Day</span><span class="case-dl-meta">8.1 KB (8,260 B) · SHA-256 <code>39da32971ed4</code></span></a><a class="case-dl-card is-output" href="assets/case2/Sovereign_Audit_Report_Case2_5Sheet.xlsx" download="Sovereign_Audit_Report_Case2_5Sheet.xlsx"><span class="case-dl-tag">산출 2 · 5-시트 수식 감사대장</span><strong class="case-dl-name">📥 Sovereign_Audit_Report_Case2_5Sheet.xlsx</strong><span class="case-dl-desc">5개 시트 · =SUM / =MAX / =MIN 수식</span><span class="case-dl-meta">10.4 KB (10,614 B) · SHA-256 <code>2756664de36b</code></span></a><a class="case-dl-card is-output" href="assets/case2/Case2_Statutory_Deadlines.ics" download="Case2_Statutory_Deadlines.ics"><span class="case-dl-tag">산출 3 · 법정 기한 알람 달력</span><strong class="case-dl-name">📥 Case2_Statutory_Deadlines.ics</strong><span class="case-dl-desc">RFC 5545 &lt;=75B UTF-8 · D-3/D-1 VALARM</span><span class="case-dl-meta">7.8 KB (8,008 B) · SHA-256 <code>a28fa8335b60</code></span></a>
+          <a class="case-dl-card is-input" href="assets/case2/01_방산전원모듈_기술규격서_Rev1.pptx" download="01_방산전원모듈_기술규격서_Rev1.pptx"><span class="case-dl-tag">입력 A · 방산 기술규격서 Rev.1</span><strong class="case-dl-name">📥 01_방산전원모듈_기술규격서_Rev1.pptx</strong><span class="case-dl-desc">vMerge 병합 사양표 · 숨겨진 발표자 노트</span><span class="case-dl-meta">4.5 KB (4,637 B) · SHA-256 <code>107a937bb4d5</code></span></a><a class="case-dl-card is-input" href="assets/case2/02_ECO_설계변경_원가통보서_Rev2.xlsx" download="02_ECO_설계변경_원가통보서_Rev2.xlsx"><span class="case-dl-tag">입력 B · ECO 설계변경 통보서 Rev.2</span><strong class="case-dl-name">📥 02_ECO_설계변경_원가통보서_Rev2.xlsx</strong><span class="case-dl-desc">2단 병합 · 수식(7,850만) · 방산 5대 독소</span><span class="case-dl-meta">3.4 KB (3,476 B) · SHA-256 <code>fd548e66afda</code></span></a><a class="case-dl-card is-output" href="assets/case2/Sovereign_Audit_Report_Case2_3in1.docx" download="Sovereign_Audit_Report_Case2_3in1.docx"><span class="case-dl-tag">산출 1 · 3-in-1 결재 보고서</span><strong class="case-dl-name">📥 Sovereign_Audit_Report_Case2_3in1.docx</strong><span class="case-dl-desc">가로 A4 · 공학Delta + 방산독소 + D-Day</span><span class="case-dl-meta">8.2 KB (8,370 B) · SHA-256 <code>b585881bf986</code></span></a><a class="case-dl-card is-output" href="assets/case2/Sovereign_Audit_Report_Case2_5Sheet.xlsx" download="Sovereign_Audit_Report_Case2_5Sheet.xlsx"><span class="case-dl-tag">산출 2 · 5-시트 수식 감사대장</span><strong class="case-dl-name">📥 Sovereign_Audit_Report_Case2_5Sheet.xlsx</strong><span class="case-dl-desc">5개 시트 · =SUM / =MAX / =MIN 수식</span><span class="case-dl-meta">10.5 KB (10,728 B) · SHA-256 <code>efca59f1d7a0</code></span></a><a class="case-dl-card is-output" href="assets/case2/Case2_Statutory_Deadlines.ics" download="Case2_Statutory_Deadlines.ics"><span class="case-dl-tag">산출 3 · 법정 기한 알람 달력</span><strong class="case-dl-name">📥 Case2_Statutory_Deadlines.ics</strong><span class="case-dl-desc">RFC 5545 &lt;=75B UTF-8 · D-3/D-1 VALARM</span><span class="case-dl-meta">7.8 KB (8,008 B) · SHA-256 <code>a28fa8335b60</code></span></a>
         </div>
 
         <!-- Interactive 4-Tab Explorer for Case 2 -->
         <div class="case-tabs" role="tablist" aria-label="Case 2 실증 탐색 탭">
           <button type="button" class="case-tab-btn active" onclick="showCase2Tab(1)">📄 1. PPTX 병합표·발표자 노트 파서 충돌</button>
-          <button type="button" class="case-tab-btn" onclick="showCase2Tab(2)">🔍 2. Stage 17 공학규격·ECO Delta (0.94 ms)</button>
-          <button type="button" class="case-tab-btn" onclick="showCase2Tab(3)">🚨 3. Stage 19·21 방산 5대 독소 &amp; D-Day (0.79 / 0.7 ms)</button>
+          <button type="button" class="case-tab-btn" onclick="showCase2Tab(2)">🔍 2. Stage 17 공학규격·ECO Delta (1.01 ms)</button>
+          <button type="button" class="case-tab-btn" onclick="showCase2Tab(3)">🚨 3. Stage 19·21 방산 5대 독소 &amp; D-Day (1.61 / 0.62 ms)</button>
           <button type="button" class="case-tab-btn" onclick="showCase2Tab(4)">🔐 4. 64KB HWID·0B 포렌식 &amp; L3 제조·금형·MOQ 계산기</button>
         </div>
 
@@ -1610,7 +1690,7 @@
         <!-- CASE 2 TAB 2 -->
         <div id="case2-panel-2" class="case-panel">
           <p class="section-lead" style="margin:0 0 12px;">
-            파워포인트 기술규격서(<code>5kW</code>·<code>125℃</code>·<code>6,500만원</code>)와 엑셀 ECO 통보서(<code>핵심규격(정격출력): 7.5kW</code>·<code>155℃</code>·수식 <code>=15700000*5=78,500,000</code>)처럼 포맷·2단 헤더·단위가 달라도 LLM 토큰 <code>0</code> 소모로 <strong><code>0.94 ms</code></strong> 만에 공학 규격과 단가·납기·특약 변동을 1:1 대조한 실측 결과입니다.
+            파워포인트 기술규격서(<code>5kW</code>·<code>125℃</code>·<code>6,500만원</code>)와 엑셀 ECO 통보서(<code>핵심규격(정격출력): 7.5kW</code>·<code>155℃</code>·수식 <code>=15700000*5=78,500,000</code>)처럼 포맷·2단 헤더·단위가 달라도 LLM 토큰 <code>0</code> 소모로 <strong><code>1.01 ms</code></strong> 만에 공학 규격과 단가·납기·특약 변동을 1:1 대조한 실측 결과입니다.
           </p>
           <div class="table-wrap" style="margin-bottom:14px;">
             <table>
@@ -1648,7 +1728,7 @@
         <!-- CASE 2 TAB 3 -->
         <div id="case2-panel-3" class="case-panel">
           <p class="section-lead" style="margin:0 0 12px;">
-            기술규격서(<code>Rev.1</code>)는 <strong><code>SAFE (0점)</code></strong>인 반면, ECO 통보서(<code>Rev.2</code>) 하단에 끼워 넣은 <strong>방산·2/3차 제조 5대 부당특약</strong>(위약벌 30%·임의해지 부제소·IP 무상 단독 귀속·ECO 무상강제·30일 검수)을 <strong><code>0.79 ms</code></strong> 만에 <strong><code>CRITICAL (100/100)</code></strong>으로 적발하고, 법정 마감일(<code>+10일</code>·<code>+60일</code>·하자담보 2년)을 <strong><code>0.7 ms</code></strong> 만에 역산했습니다.
+            기술규격서(<code>Rev.1</code>)는 <strong><code>SAFE (0점)</code></strong>인 반면, ECO 통보서(<code>Rev.2</code>) 하단에 끼워 넣은 <strong>방산·2/3차 제조 5대 부당특약</strong>(위약벌 30%·임의해지 부제소·IP 무상 단독 귀속·ECO 무상강제·30일 검수)을 <strong><code>1.61 ms</code></strong> 만에 <strong><code>CRITICAL (100/100)</code></strong>으로 적발하고, 법정 마감일(<code>+10일</code>·<code>+60일</code>·하자담보 2년)을 <strong><code>0.62 ms</code></strong> 만에 역산했습니다.
           </p>
           <div class="table-wrap" style="margin-bottom:14px;">
             <table>
@@ -1660,7 +1740,7 @@
                 </tr>
               </thead>
               <tbody>
-                <tr><td><span class="case-badge-crit">CRITICAL (+28)</span><br><code>PUNITIVE_PENALTY_SEPARATE_FROM_DAMAGES</code></td><td><strong>민법 제103조 · 제398조 (위약벌 감액 제한 법리)</strong></td><td>손해배상예정과 별도 부과되는 징벌적 &#x27;위약벌&#x27; 조항 — 법원의 직권 감액(제398조)이 제한되어 치명적 배상 노출</td></tr><tr><td><span class="case-badge-crit">CRITICAL (+26)</span><br><code>UNILATERAL_TERMINATION_OR_LAWSUIT_WAIVER</code></td><td><strong>약관규제법 제9조 · 제14조 (해지권 제한 및 소제기 금지 무효)</strong></td><td>발주처 일방 임의해지 면책 또는 민·형사상 부제소(소송 포기) 불공정 독소조항</td></tr><tr><td><span class="case-badge-warn">HIGH (+22)</span><br><code>UNCOMPENSATED_FULL_IP_SEIZURE</code></td><td><strong>하도급법 제12조의3 · 용역계약일반조건 제56조</strong></td><td>배경기술·원시코드(Source Code) 및 지식재산권 일체의 발주처 무상 단독 귀속 독소조항</td></tr><tr><td><span class="case-badge-warn">HIGH (+22)</span><br><code>UNPAID_SCOPE_CREEP_CLAUSE</code></td><td><strong>하도급법 제4조 · 제12조의3 (부당특약 금지)</strong></td><td>과업지시서(SOW) 외 추가 요구사항 무상 수행 강제 부당특약</td></tr><tr><td><span class="case-badge-warn">HIGH (+20)</span><br><code>SUBCONTRACT_INSPECTION_OVER_10D</code></td><td><strong>하도급법 제9조 제2항</strong></td><td>검수 기간 30일 설정 — 법정 10일 간주검수 기한 초과 (정당한 사유 없는 지연 무효)</td></tr>
+                <tr><td><span class="case-badge-crit">CRITICAL (+28)</span><br><code>PUNITIVE_PENALTY_SEPARATE_FROM_DAMAGES</code></td><td><strong>민법 제103조 · 제398조 (위약벌 감액 제한 법리)</strong></td><td>손해배상예정과 별도 부과되는 징벌적 &#x27;위약벌&#x27; 조항 — 법원의 직권 감액(제398조)이 제한되어 치명적 배상 노출</td></tr><tr><td><span class="case-badge-crit">CRITICAL (+26)</span><br><code>UNILATERAL_TERMINATION_OR_LAWSUIT_WAIVER</code></td><td><strong>약관규제법 제9조 · 제14조 (해지권 제한 및 소제기 금지 무효)</strong></td><td>발주처 일방 임의해지 면책 또는 민·형사상 부제소(소송 포기) 불공정 독소조항</td></tr><tr><td><span class="case-badge-warn">HIGH (+22)</span><br><code>UNCOMPENSATED_FULL_IP_SEIZURE</code></td><td><strong>하도급법 제12조의3 · 용역계약일반조건 제56조 · 소프트웨어 진흥법 제59조</strong></td><td>배경기술·원시코드(Source Code) 및 지식재산권 일체의 발주처 무상 단독 귀속 독소조항 (SW 진흥법 제59조 산출물 활용 보장·공동소유 원칙 위반)</td></tr><tr><td><span class="case-badge-warn">HIGH (+22)</span><br><code>UNPAID_SCOPE_CREEP_CLAUSE</code></td><td><strong>하도급법 제4조 · 제12조의3 · 소프트웨어 진흥법 제50조(과업심의위)</strong></td><td>과업지시서(SOW) 외 추가 요구사항 무상 수행 강제 부당특약 (공공 SW 사업은 과업심의위원회 심의·대가 조정 필수)</td></tr><tr><td><span class="case-badge-warn">HIGH (+20)</span><br><code>SUBCONTRACT_INSPECTION_OVER_10D</code></td><td><strong>하도급법 제9조 제2항</strong></td><td>검수 기간 30일 설정 — 법정 10일 간주검수 기한 초과 (정당한 사유 없는 지연 무효)</td></tr>
               </tbody>
             </table>
           </div>
@@ -1700,13 +1780,13 @@
                 <tr>
                   <td><strong>① 저장 시 행 암호화 &amp; 64KB 잠금 (<code>Stage 3</code>)</strong></td>
                   <td class="col-bad">❌ 클라우드 외부 전송(방산 보안수칙 위반) 또는 로컬 평문 DB USB 복제 노출</td>
-                  <td class="col-good"><strong>✅ <code>HEADER_LOCKED_IN_PLACE</code> · <code>44.61 ms</code></strong><br>SQLite 매직 헤더 암호화 <code>True</code> · 타 PC 복호화 차단</td>
+                  <td class="col-good"><strong>✅ <code>HEADER_LOCKED_IN_PLACE</code> · <code>59.94 ms</code></strong><br>SQLite 매직 헤더 암호화 <code>True</code> · 타 PC 복호화 차단</td>
                   <td class="col-good"><strong>평문 잔류 <code>0 / 5</code> (0 바이트)</strong><br><small><code>DEF-PSU-400</code> · <code>78500000</code> · <code>155℃</code> · <code>군용 방열판</code> · <code>4,200만원</code></small></td>
                 </tr>
                 <tr>
                   <td><strong>② 문서 삭제 후 슬랙 제로필 소거 (<code>Stage 17·20</code>)</strong></td>
                   <td class="col-bad">❌ 일반 <code>DELETE</code> 후 SQLite Freelist·미할당 갭에 삭제 기밀 바이트 잔류</td>
-                  <td class="col-good"><strong>✅ 제자리 슬랙 소거 <code>8.72 ms</code></strong><br>추가 디스크 <code>0 MB</code> · 라이브 <code>2.74 GB</code> 카트리지 484,047페이지 소거 실측 완료</td>
+                  <td class="col-good"><strong>✅ 제자리 슬랙 소거 <code>7.67 ms</code></strong><br>추가 디스크 <code>0 MB</code> · 라이브 <code>2.74 GB</code> 카트리지 484,047페이지 소거 실측 완료</td>
                   <td class="col-good"><strong>소거 후 평문 <code>0 / 5</code> (0 바이트)</strong><br><small>라이브 <code>2.74 GB</code> 원시 바이트 스캔(<code>5.14s</code>)에서도 <code>0건</code> 확인</small></td>
                 </tr>
               </tbody>
@@ -1782,22 +1862,22 @@
           <span class="easy-story-head">🌱 실무자 · 공공 입찰 PM 관점 요약 (왜 '공공 RFP <code>.hwpx</code> + 내부 입찰원가 <code>.xlsx</code>'는 로컬 HWPX 중첩표 파서가 필수인가?)</span>
           <ul>
             <li><strong>국정원 AI 보안 가이드북(2025.12) &amp; N²SF 규제 + 입찰가 대외비:</strong> 공공기관 제안요청서(RFP)와 입찰사의 내부 실행원가·인력 단가표는 외부 상용 클라우드 AI 업로드가 금지되어 있으며, 한국 공공 문서 고유의 <strong>한글(<code>.hwpx</code>) "표 안의 중첩표(Nested Table)"</strong>는 일반 PDF 변환기·글로벌 RAG 도구에서 셀 구조가 무너집니다.</li>
-            <li><strong>역방향 대칭 감사(발주처 RFP <code>CRITICAL 100</code> vs 내부 협상안 <code>SAFE 0</code>):</strong> <code>01_공공AI플랫폼_제안요청서_RFP.hwpx</code>와 <code>02_내부_입찰원가산출서_v2.xlsx</code>를 대조하면 <strong>1.52 ms</strong> 만에 중첩표 투입인력 단가(<code>ROLE-FR-03 +25%</code>)·SW 원가 초과(<code>+3,840만원/+16%</code>)·지연(<code>+20일</code>)을 적발하고, <strong>0.4 ms</strong> 만에 <strong>지체상금 상한 30% + 3.3% 상주 프리랜서 위장도급</strong> 포함 6대 독소조항(<code>CRITICAL 100점</code>)을 추출합니다.</li>
+            <li><strong>역방향 대칭 감사(발주처 RFP <code>CRITICAL 100</code> vs 내부 협상안 <code>SAFE 0</code>):</strong> <code>01_공공AI플랫폼_제안요청서_RFP.hwpx</code>와 <code>02_내부_입찰원가산출서_v2.xlsx</code>를 대조하면 <strong>1.49 ms</strong> 만에 중첩표 투입인력 단가(<code>ROLE-FR-03 +25%</code>)·SW 원가 초과(<code>+3,840만원/+16%</code>)·지연(<code>+20일</code>)을 적발하고, <strong>0.76 ms</strong> 만에 <strong>지체상금 상한 30% · 3.3% 상주 프리랜서 위장도급 · SW 하자 2년(제60조 초과) · 물가변동(ESC) 배제 특약</strong> 포함 8대 독소조항(<code>CRITICAL 100점</code>)과 <strong>공공 14일 검사·5영업일 지급</strong> 마일스톤을 추출합니다.</li>
           </ul>
         </div>
 
         <blockquote class="mode-expert" style="margin-top:10px;">
-          <strong>⚙️ 엔지니어 · 공공 AX/FDE 아키텍트 관점 요약:</strong> 외부 <code>pip</code> 패키지 <code>0개</code> 순수 파이썬으로 <code>KS X 6101 OWPML</code>(<code>mimetype ZIP_STORED</code> 선두 배치 · <code>&lt;hp:cellAddr&gt;</code> · 셀 내 중첩 <code>&lt;hp:tbl&gt;</code> 재귀 리프팅 · <code>&lt;hp:fwSpace/&gt;</code>/<code>&lt;hp:lineBreak/&gt;</code>)을 2-시트 <code>SpreadsheetML</code>과 1:1 대조합니다. Case 1·2에서 미사용된 <code>Stage 19</code> 규칙 2종(<code>HIGH_LIQUIDATED_DAMAGES_CAP 30%</code> · <code>DISGUISED_FREELANCER_LABOR_RECLASSIFICATION 3.3%</code>)까지 총 6규칙(<code>CRITICAL 100</code>)을 실증하고, <code>L3 C4</code> 공공 ESC(<code>국가계약법 제64조 90일·±3%</code>) + <code>L3 C3</code> 5인 상전이·3.3% 3년 소급(<code>124,389,000원</code>)을 브라우저에서 즉시 검증합니다. <em>(감사 페이로드 지문: <code>SHA-256 4a722e7a1dee833e…</code>)</em>
+          <strong>⚙️ 엔지니어 · 공공 AX/FDE 아키텍트 관점 요약:</strong> 외부 <code>pip</code> 패키지 <code>0개</code> 순수 파이썬으로 <code>KS X 6101 OWPML</code>(<code>mimetype ZIP_STORED</code> 선두 배치 · <code>&lt;hp:cellAddr&gt;</code> · 셀 내 중첩 <code>&lt;hp:tbl&gt;</code> 재귀 리프팅 · <code>&lt;hp:fwSpace/&gt;</code>/<code>&lt;hp:lineBreak/&gt;</code>)을 2-시트 <code>SpreadsheetML</code>과 1:1 대조합니다. <code>Stage 19</code> 공공 8규칙(<code>HIGH_CAP 30%</code> · <code>LABOR_RECLASS 3.3%</code> · <code>PUBLIC_SW_EXCESSIVE_WARRANTY_OVER_1Y</code> · <code>PUBLIC_ESC_EXCLUSION_UNFAIR_CLAUSE</code>, SW진흥법 제50·59·60조·파견법 제5·6조의2·국가계약법 제5·19조)과 <code>Stage 21</code> 공공 조달 기한(<code>국가계약법 시행령 제55조 14일 검사 · 제58조 5영업일 지급</code>)을 실증하고, <code>L3 C4</code> 공공 ESC + <code>L3 C3</code> 5인 상전이·3.3% 3년 소급(<code>124,389,000원</code>)을 브라우저에서 즉시 검증합니다. <em>(감사 페이로드 지문: <code>SHA-256 22d313bb5eb80900…</code>)</em>
         </blockquote>
 
         <div class="case-dl-grid">
-          <a class="case-dl-card is-input" href="assets/case3/01_공공AI플랫폼_제안요청서_RFP.hwpx" download="01_공공AI플랫폼_제안요청서_RFP.hwpx"><span class="case-dl-tag">입력 A · 공공 RFP (.hwpx)</span><strong class="case-dl-name">📥 01_공공AI플랫폼_제안요청서_RFP.hwpx</strong><span class="case-dl-desc">KS X 6101 중첩표(&lt;hp:tbl&gt;) · 6대 독소조항(CRITICAL 100)</span><span class="case-dl-meta">3.5 KB (3,606 B) · SHA-256 <code>b56e39137c3c</code></span></a><a class="case-dl-card is-input" href="assets/case3/02_내부_입찰원가산출서_v2.xlsx" download="02_내부_입찰원가산출서_v2.xlsx"><span class="case-dl-tag">입력 B · 내부 입찰원가 (.xlsx)</span><strong class="case-dl-name">📥 02_내부_입찰원가산출서_v2.xlsx</strong><span class="case-dl-desc">2-시트 병합헤더·수식(+16% 적자) · 법무협상안(SAFE 0)</span><span class="case-dl-meta">4.1 KB (4,195 B) · SHA-256 <code>86fb4aada07b</code></span></a><a class="case-dl-card is-output" href="assets/case3/Sovereign_Audit_Report_Case3_3in1.docx" download="Sovereign_Audit_Report_Case3_3in1.docx"><span class="case-dl-tag">산출 1 · 3-in-1 결재 보고서</span><strong class="case-dl-name">📥 Sovereign_Audit_Report_Case3_3in1.docx</strong><span class="case-dl-desc">가로 A4 · 중첩표 Delta + 6대 독소점검 + D-Day + SHA-256</span><span class="case-dl-meta">8.9 KB (9,153 B) · SHA-256 <code>99ea076b4d38</code></span></a><a class="case-dl-card is-output" href="assets/case3/Sovereign_Audit_Report_Case3_5Sheet.xlsx" download="Sovereign_Audit_Report_Case3_5Sheet.xlsx"><span class="case-dl-tag">산출 2 · 5-시트 수식 감사대장</span><strong class="case-dl-name">📥 Sovereign_Audit_Report_Case3_5Sheet.xlsx</strong><span class="case-dl-desc">5개 시트 · =SUM / =MAX / =MIN 실시간 수식</span><span class="case-dl-meta">11.3 KB (11,571 B) · SHA-256 <code>5de59c09412c</code></span></a><a class="case-dl-card is-output" href="assets/case3/Case3_Statutory_Deadlines.ics" download="Case3_Statutory_Deadlines.ics"><span class="case-dl-tag">산출 3 · 법정 기한 알람 달력</span><strong class="case-dl-name">📥 Case3_Statutory_Deadlines.ics</strong><span class="case-dl-desc">RFC 5545 &lt;=75B UTF-8 · 납품/검수/지급/하자 VALARM</span><span class="case-dl-meta">10.1 KB (10,316 B) · SHA-256 <code>b42c97ee3a74</code></span></a>
+          <a class="case-dl-card is-input" href="assets/case3/01_공공AI플랫폼_제안요청서_RFP.hwpx" download="01_공공AI플랫폼_제안요청서_RFP.hwpx"><span class="case-dl-tag">입력 A · 공공 RFP (.hwpx)</span><strong class="case-dl-name">📥 01_공공AI플랫폼_제안요청서_RFP.hwpx</strong><span class="case-dl-desc">KS X 6101 중첩표(&lt;hp:tbl&gt;) · 8대 독소조항(CRITICAL 100)</span><span class="case-dl-meta">3.5 KB (3,606 B) · SHA-256 <code>b56e39137c3c</code></span></a><a class="case-dl-card is-input" href="assets/case3/02_내부_입찰원가산출서_v2.xlsx" download="02_내부_입찰원가산출서_v2.xlsx"><span class="case-dl-tag">입력 B · 내부 입찰원가 (.xlsx)</span><strong class="case-dl-name">📥 02_내부_입찰원가산출서_v2.xlsx</strong><span class="case-dl-desc">2-시트 병합헤더·수식(+16% 적자) · 법무협상안(SAFE 0)</span><span class="case-dl-meta">4.1 KB (4,195 B) · SHA-256 <code>86fb4aada07b</code></span></a><a class="case-dl-card is-output" href="assets/case3/Sovereign_Audit_Report_Case3_3in1.docx" download="Sovereign_Audit_Report_Case3_3in1.docx"><span class="case-dl-tag">산출 1 · 3-in-1 결재 보고서</span><strong class="case-dl-name">📥 Sovereign_Audit_Report_Case3_3in1.docx</strong><span class="case-dl-desc">가로 A4 · 중첩표 Delta + 8대 독소점검 + 공공 14일/5영업일 D-Day + SHA-256</span><span class="case-dl-meta">9.6 KB (9,847 B) · SHA-256 <code>e2175836665e</code></span></a><a class="case-dl-card is-output" href="assets/case3/Sovereign_Audit_Report_Case3_5Sheet.xlsx" download="Sovereign_Audit_Report_Case3_5Sheet.xlsx"><span class="case-dl-tag">산출 2 · 5-시트 수식 감사대장</span><strong class="case-dl-name">📥 Sovereign_Audit_Report_Case3_5Sheet.xlsx</strong><span class="case-dl-desc">5개 시트 · =SUM / =MAX / =MIN 실시간 수식</span><span class="case-dl-meta">12.1 KB (12,350 B) · SHA-256 <code>c4fe36ff2b5e</code></span></a><a class="case-dl-card is-output" href="assets/case3/Case3_Statutory_Deadlines.ics" download="Case3_Statutory_Deadlines.ics"><span class="case-dl-tag">산출 3 · 법정 기한 알람 달력</span><strong class="case-dl-name">📥 Case3_Statutory_Deadlines.ics</strong><span class="case-dl-desc">RFC 5545 &lt;=75B UTF-8 · 공공 14일 검사·5영업일 지급·하도급·하자 VALARM</span><span class="case-dl-meta">13.5 KB (13,835 B) · SHA-256 <code>2e97e616d3a9</code></span></a>
         </div>
 
         <div class="case-tabs" role="tablist" aria-label="Case 3 실증 탐색 탭">
           <button type="button" class="case-tab-btn active" onclick="showCase3Tab(1)">📄 1. HWPX 중첩표 파싱 &amp; 0B 포렌식</button>
-          <button type="button" class="case-tab-btn" onclick="showCase3Tab(2)">🔍 2. Stage 17 중첩표·원가 Delta (1.52 ms)</button>
-          <button type="button" class="case-tab-btn" onclick="showCase3Tab(3)">🚨 3. Stage 19·21 6대 독소 &amp; D-Day (0.4 / 0.45 ms)</button>
+          <button type="button" class="case-tab-btn" onclick="showCase3Tab(2)">🔍 2. Stage 17 중첩표·원가 Delta (1.49 ms)</button>
+          <button type="button" class="case-tab-btn" onclick="showCase3Tab(3)">🚨 3. Stage 19·21 8대 독소 &amp; 공공 14일/5영업일 (0.76 / 0.47 ms)</button>
           <button type="button" class="case-tab-btn" onclick="showCase3Tab(4)">🧮 4. 3-Case 삼각편대 &amp; L3 공공 ESC·5인 노무 계산기</button>
         </div>
 
@@ -1840,7 +1920,7 @@
           </div>
           <div style="margin-top:12px; padding:12px 14px; border-radius:10px; border:1px solid rgba(52,211,153,0.4); background:rgba(6,78,59,0.22);">
             <div style="font-size:13.5px; font-weight:800; color:#6ee7b7; margin-bottom:6px;">
-              🔒 Stage 3 · 17 · 20 실측 포렌식 0 B 증명 (<code>ENC_HWID_V2</code> 47.02 ms → <code>64KB</code> 헤더 잠금 → 슬랙 소거 7.86 ms · 3p)
+              🔒 Stage 3 · 17 · 20 실측 포렌식 0 B 증명 (<code>ENC_HWID_V2</code> 46.16 ms → <code>64KB</code> 헤더 잠금 → 슬랙 소거 8.11 ms · 3p)
             </div>
             <div class="badge-row" style="margin:6px 0 0;"><span class="badge green"><code>PUB-SW-01</code>: 정지 0B → 소거 0B</span> <span class="badge green"><code>278400000</code>: 정지 0B → 소거 0B</span> <span class="badge green"><code>ROLE-FR-03</code>: 정지 0B → 소거 0B</span> <span class="badge green"><code>한국테스트디지털진흥원</code>: 정지 0B → 소거 0B</span> <span class="badge green"><code>테스트시스템즈</code>: 정지 0B → 소거 0B</span></div>
           </div>
@@ -1849,7 +1929,7 @@
         <!-- Case 3 Panel 2 -->
         <div id="case3-panel-2" class="case-panel">
           <p style="font-size:13.5px; color:var(--muted); margin:0 0 10px;">
-            <code>01_공공AI플랫폼_제안요청서_RFP.hwpx</code>(외부 표 + 셀 내 중첩표)와 <code>02_내부_입찰원가산출서_v2.xlsx</code>(2-시트 수식 원가표)를 LLM 토큰 0 소모로 <strong>1.52 ms</strong> 만에 1:1 교차 대조한 실측 결과입니다. <strong>추가/삭제 오탐 0건</strong>으로 6대 원가·납기·인력 단가·근무형태 변화를 100% 정합 매칭했습니다.
+            <code>01_공공AI플랫폼_제안요청서_RFP.hwpx</code>(외부 표 + 셀 내 중첩표)와 <code>02_내부_입찰원가산출서_v2.xlsx</code>(2-시트 수식 원가표)를 LLM 토큰 0 소모로 <strong>1.49 ms</strong> 만에 1:1 교차 대조한 실측 결과입니다. <strong>추가/삭제 오탐 0건</strong>으로 6대 원가·납기·인력 단가·근무형태 변화를 100% 정합 매칭했습니다.
           </p>
           <div class="table-wrap">
             <table>
@@ -1873,16 +1953,16 @@
         <!-- Case 3 Panel 3 -->
         <div id="case3-panel-3" class="case-panel">
           <div class="badge-row" style="margin-bottom:10px;">
-            <span class="badge red">RFP (.hwpx): CRITICAL 100 / 100 (6규칙)</span>
+            <span class="badge red">RFP (.hwpx): CRITICAL 100 / 100 (8규칙)</span>
             <span class="badge green">내부 원가협상안 (.xlsx): SAFE 0 / 100</span>
-            <span class="badge">Stage 19 스캔: 0.4 ms · Stage 21 기한: 0.45 ms</span>
+            <span class="badge">Stage 19 스캔: 0.76 ms · Stage 21 기한: 0.47 ms</span>
           </div>
           <div class="table-wrap">
             <table>
               <thead>
                 <tr><th>심각도 / 규칙 ID</th><th>대한민국 실정법 근거</th><th>결정론 적발 사유 (LLM 토큰 0 소모)</th></tr>
               </thead>
-              <tbody><tr><td><span class="case-badge-crit">CRITICAL (+26)</span><br><code>UNILATERAL_TERMINATION_OR_LAWSUIT_WAIVER</code></td><td><strong>약관규제법 제9조 · 제14조 (해지권 제한 및 소제기 금지 무효)</strong></td><td>발주처 일방 임의해지 면책 또는 민·형사상 부제소(소송 포기) 불공정 독소조항</td></tr><tr><td><span class="case-badge-warn">HIGH (+22)</span><br><code>DISGUISED_FREELANCER_LABOR_RECLASSIFICATION</code></td><td><strong>근로기준법 제2조 · 퇴직급여법 제4조</strong></td><td>3.3% 사업소득 계약이나 출퇴근·지휘감독 명시 — 근로자성 인정 시 퇴직금·주휴수당·4대보험 3년 소급 위험</td></tr><tr><td><span class="case-badge-warn">HIGH (+22)</span><br><code>UNCOMPENSATED_FULL_IP_SEIZURE</code></td><td><strong>하도급법 제12조의3 · 용역계약일반조건 제56조</strong></td><td>배경기술·원시코드(Source Code) 및 지식재산권 일체의 발주처 무상 단독 귀속 독소조항</td></tr><tr><td><span class="case-badge-warn">HIGH (+22)</span><br><code>UNPAID_SCOPE_CREEP_CLAUSE</code></td><td><strong>하도급법 제4조 · 제12조의3 (부당특약 금지)</strong></td><td>과업지시서(SOW) 외 추가 요구사항 무상 수행 강제 부당특약</td></tr><tr><td><span class="case-badge-warn">HIGH (+20)</span><br><code>EXCESSIVE_DAILY_LIQUIDATED_DAMAGES</code></td><td><strong>민법 제398조 제2항 · 국가계약법 시행령 제74조</strong></td><td>과다 지체상금률 일 0.25% (연 환산 91.2%, 표준 0.075%~0.15%/일 대비 과중)</td></tr><tr><td><span class="case-badge-warn">HIGH (+18)</span><br><code>HIGH_LIQUIDATED_DAMAGES_CAP</code></td><td><strong>민법 제398조 제2항</strong></td><td>지체상금 총 상한선 30% 과다 약정 (실무 표준 10% 내외 권장)</td></tr></tbody>
+              <tbody><tr><td><span class="case-badge-crit">CRITICAL (+26)</span><br><code>UNILATERAL_TERMINATION_OR_LAWSUIT_WAIVER</code></td><td><strong>약관규제법 제9조 · 제14조 (해지권 제한 및 소제기 금지 무효)</strong></td><td>발주처 일방 임의해지 면책 또는 민·형사상 부제소(소송 포기) 불공정 독소조항</td></tr><tr><td><span class="case-badge-warn">HIGH (+22)</span><br><code>DISGUISED_FREELANCER_LABOR_RECLASSIFICATION</code></td><td><strong>근로기준법 제2조 · 퇴직급여법 제4조 · 파견법 제5조·제6조의2</strong></td><td>3.3% 사업소득 계약이나 출퇴근·지휘감독 명시 — 근로자성 인정 시 퇴직금·주휴수당·4대보험 3년 소급 및 불법파견 직접고용의무 위험</td></tr><tr><td><span class="case-badge-warn">HIGH (+22)</span><br><code>UNCOMPENSATED_FULL_IP_SEIZURE</code></td><td><strong>하도급법 제12조의3 · 용역계약일반조건 제56조 · 소프트웨어 진흥법 제59조</strong></td><td>배경기술·원시코드(Source Code) 및 지식재산권 일체의 발주처 무상 단독 귀속 독소조항 (SW 진흥법 제59조 산출물 활용 보장·공동소유 원칙 위반)</td></tr><tr><td><span class="case-badge-warn">HIGH (+22)</span><br><code>UNPAID_SCOPE_CREEP_CLAUSE</code></td><td><strong>하도급법 제4조 · 제12조의3 · 소프트웨어 진흥법 제50조(과업심의위)</strong></td><td>과업지시서(SOW) 외 추가 요구사항 무상 수행 강제 부당특약 (공공 SW 사업은 과업심의위원회 심의·대가 조정 필수)</td></tr><tr><td><span class="case-badge-warn">HIGH (+20)</span><br><code>EXCESSIVE_DAILY_LIQUIDATED_DAMAGES</code></td><td><strong>민법 제398조 제2항 · 국가계약법 시행령 제74조</strong></td><td>과다 지체상금률 일 0.25% (연 환산 91.2%, 표준 0.075%~0.15%/일 대비 과중)</td></tr><tr><td><span class="case-badge-warn">HIGH (+20)</span><br><code>PUBLIC_ESC_EXCLUSION_UNFAIR_CLAUSE</code></td><td><strong>국가계약법 제5조(부당특약)·제19조 · 시행령 제64조 (참조: 대법원 2012다74076 전합 · 2023나50434 확정)</strong></td><td>물가변동(ESC) 계약금액 조정 일체 배제 특약 — 원칙적 유효(2012다74076 전합)하더라도 발주처 귀책 지연·현저한 불공정 시 부당특약 무효 다툼 대상 (입찰 전 삭제 질의 필수)</td></tr><tr><td><span class="case-badge-warn">HIGH (+18)</span><br><code>HIGH_LIQUIDATED_DAMAGES_CAP</code></td><td><strong>민법 제398조 제2항</strong></td><td>지체상금 총 상한선 30% 과다 약정 (실무 표준 10% 내외 권장)</td></tr><tr><td><span class="case-badge-warn">HIGH (+18)</span><br><code>PUBLIC_SW_EXCESSIVE_WARRANTY_OVER_1Y</code></td><td><strong>소프트웨어 진흥법 제60조 · 용역계약일반조건 제58조</strong></td><td>공공 SW 하자담보 기간 2년 약정 — 법정 표준(검수·인도일로부터 1년) 초과, 신규 기능 추가는 유상 유지관리 대상</td></tr></tbody>
             </table>
           </div>
           <h3 style="margin:14px 0 8px; font-size:15px;">📅 Stage 21 공공 조달·계약·법정 마감 D-Day 타임라인 (RFC 5545 <code>.ics</code> <code>&lt;=75B</code> 검증)</h3>
@@ -1891,7 +1971,7 @@
               <thead>
                 <tr><th>마감일 · D-Day</th><th>기한 유형</th><th>법령 근거</th><th>실무 조치 요약</th></tr>
               </thead>
-              <tbody><tr><td><strong><code>2027-04-30</code></strong><br><small>D-151 (기준 2026-11-30)</small></td><td><strong>납품·인도·준공기일</strong><br><span class="case-badge-info">계약 명시·파생</span></td><td>계약 납품·준공기한</td><td>[PUB-SW-01 AI 코어·RAG 엔진 구축] 납품기한: 2027-04-30</td></tr><tr><td><strong><code>2027-05-10</code></strong><br><small>D-161 (기준 2026-11-30)</small></td><td><strong>하도급 10일 간주검수 기한</strong><br><span class="case-badge-info">계약 명시·파생</span></td><td>하도급법 제9조 (10일 간주검수)</td><td>[PUB-SW-01 AI 코어·RAG 엔진 구축 외 1건] 납품일(2027-04-30) + 10일 법정 검수기한 (무통지 경과 시 합격 간주)</td></tr><tr><td><strong><code>2027-06-29</code></strong><br><small>D-211 (기준 2026-11-30)</small></td><td><strong>하도급 60일 법정 지급상한</strong><br><span class="case-badge-info">계약 명시·파생</span></td><td>하도급법 제13조 (60일 지급상한 · 연 15.5%)</td><td>[PUB-SW-01 AI 코어·RAG 엔진 구축 외 1건] 납품일(2027-04-30) + 60일 법정 대금지급 상한 (초과 시 연 15.5% 지연이자 발생)</td></tr><tr><td><strong><code>2029-04-30</code></strong><br><small>D-882 (기준 2026-11-30)</small></td><td><strong>하자담보·무상보증 만료일</strong><br><span class="case-badge-info">계약 명시·파생</span></td><td>하자담보책임 약정 (2년)</td><td>기준일(2027-04-30) + 2년 하자담보 만료일</td></tr></tbody>
+              <tbody><tr><td><strong><code>2027-04-30</code></strong><br><small>D-151 (기준 2026-11-30)</small></td><td><strong>납품·인도·준공기일</strong><br><span class="case-badge-info">계약 명시·파생</span></td><td>계약 납품·준공기한</td><td>[PUB-SW-01 AI 코어·RAG 엔진 구축] 납품기한: 2027-04-30</td></tr><tr><td><strong><code>2027-05-10</code></strong><br><small>D-161 (기준 2026-11-30)</small></td><td><strong>하도급 10일 간주검수 기한</strong><br><span class="case-badge-info">계약 명시·파생</span></td><td>하도급법 제9조 (10일 간주검수)</td><td>[PUB-SW-01 AI 코어·RAG 엔진 구축 외 1건] 납품일(2027-04-30) + 10일 법정 검수기한 (무통지 경과 시 합격 간주)</td></tr><tr><td><strong><code>2027-05-14</code></strong><br><small>D-165 (기준 2026-11-30)</small></td><td><strong>공공 14일 법정 검사기한</strong><br><span class="case-badge-info">계약 명시·파생</span></td><td>국가계약법 시행령 제55조 (14일 검사)</td><td>[PUB-SW-01 AI 코어·RAG 엔진 구축 외 1건] 이행완료 통지(2027-04-30) + 14일 공공 법정 검사 완료기한</td></tr><tr><td><strong><code>2027-05-21</code></strong><br><small>D-172 (기준 2026-11-30)</small></td><td><strong>공공 5영업일 대가지급 기한</strong><br><span class="case-badge-info">계약 명시·파생</span></td><td>국가계약법 시행령 제58조 (청구 후 5영업일 지급·토·공휴일 제외)</td><td>[PUB-SW-01 AI 코어·RAG 엔진 구축 외 1건] 공공 검사완료(2027-05-14) 후 청구일 기준 5영업일 대가지급 기한 (토·일 제외 산출, 법정공휴일 해당 시 순연)</td></tr><tr><td><strong><code>2027-06-29</code></strong><br><small>D-211 (기준 2026-11-30)</small></td><td><strong>하도급 60일 법정 지급상한</strong><br><span class="case-badge-info">계약 명시·파생</span></td><td>하도급법 제13조 (60일 지급상한 · 연 15.5%)</td><td>[PUB-SW-01 AI 코어·RAG 엔진 구축 외 1건] 납품일(2027-04-30) + 60일 법정 대금지급 상한 (초과 시 연 15.5% 지연이자 발생)</td></tr><tr><td><strong><code>2029-04-30</code></strong><br><small>D-882 (기준 2026-11-30)</small></td><td><strong>하자담보·무상보증 만료일</strong><br><span class="case-badge-info">계약 명시·파생</span></td><td>하자담보책임 약정 (2년)</td><td>기준일(2027-04-30) + 2년 하자담보 만료일</td></tr></tbody>
             </table>
           </div>
         </div>
@@ -1909,8 +1989,8 @@
               <tbody>
                 <tr><td><strong>이종 파일 쌍</strong></td><td><code>.xlsx</code> vs <code>.docx</code></td><td><code>.pptx</code> vs <code>.xlsx</code></td><td class="col-good"><strong><code>.hwpx</code>(KS X 6101) vs <code>.xlsx</code></strong></td></tr>
                 <tr><td><strong>고유 파싱 난제</strong></td><td><code>&lt;w:del&gt;</code> 취소선 차단 · <code>[각주 #1]</code></td><td><code>vMerge</code> 병합표 · <code>[발표자노트]</code></td><td class="col-good"><strong>셀 내 중첩표(<code>&lt;hp:tbl&gt;</code>) · 2-시트 수식 교차 Delta</strong></td></tr>
-                <tr><td><strong>독소 판정 구조</strong></td><td>Rev.2 계약서 <code>CRITICAL 100</code> (5규칙)</td><td>Rev.2 ECO <code>CRITICAL 100</code> (5규칙)</td><td class="col-good"><strong>역방향: 발주처 RFP <code>CRITICAL 100</code> (6규칙) vs 내부안 <code>SAFE 0</code></strong></td></tr>
-                <tr><td><strong>신규 적발 규칙</strong></td><td>하도급 60일·15.5%·무제한 지체</td><td>위약벌 30%·부제소·30일 검수</td><td class="col-good"><strong>지체상한 30%(<code>HIGH_CAP</code>) · 3.3% 상주 위장도급(<code>LABOR_RECLASS</code>)</strong></td></tr>
+                <tr><td><strong>독소 판정 구조</strong></td><td>Rev.2 계약서 <code>CRITICAL 100</code> (5규칙)</td><td>Rev.2 ECO <code>CRITICAL 100</code> (5규칙)</td><td class="col-good"><strong>역방향: 발주처 RFP <code>CRITICAL 100</code> (8규칙) vs 내부안 <code>SAFE 0</code></strong></td></tr>
+                <tr><td><strong>신규 적발 규칙</strong></td><td>하도급 60일·15.5%·무제한 지체</td><td>위약벌 30%·부제소·30일 검수</td><td class="col-good"><strong>지체상한 30% · 3.3% 파견법 · SW 하자 2년(제60조) · ESC 배제 특약 + 공공 14일/5영업일</strong></td></tr>
                 <tr><td><strong>L3 결정론 계산기</strong></td><td>하도급 지연이자 (<code>C1</code>)</td><td>민간 연동제·금형·MOQ (<code>C4</code>)</td><td class="col-good"><strong>공공 ESC(<code>90일·±3%</code>) · 지체상금 + 5인 상전이/3.3% 3년 소급 (<code>C4+C3</code>)</strong></td></tr>
               </tbody>
             </table>
@@ -4195,6 +4275,7 @@ sst_xml = f'&lt;sst ... count="{sst_total_refs}" uniqueCount="{len(sst_list)}"&g
           <li><strong>20문제 풀 실전 시험 결과가 어땠나요?</strong> 전문용어를 1도 안 섞은 일상어 20문제(사업 함정 5 · 한국 실정법 5 · 시스템 공학 5 · 물리·경제 5)를 <code>v1.1(2,560토큰)</code>으로 RTX 3060에서 끝까지 시험했습니다. <strong>순정 맨몸 14B는 평균 49.42점(한국 법령 35점 · 사업 함정 40점)</strong>에 그쳤고 혼자 2번 검토한 루프(Track C)도 오히려 점수가 떨어졌지만, <strong>Fortress v3.0 외골격을 입힌 14B는 86.50점(19승 1패, <code>p=0.000040</code> · 한국 법령 94점 · 사업 함정 94점 · 4대 무결성 100%)</strong>으로 압승했습니다.</li>
           <li><strong>생각 끄기(<code>--no-think</code>)와 작은 4B 모델까지 비교해 보니 어떤 반전이 나왔나요?</strong> 속도를 높이기 위해 <code>--no-think</code>로 20문제를 통째로 다시 푼 결과, <strong><code>14B --no-think</code>은 46.9초(32% 단축)에 81.00점(실정법 95점)</strong>을 유지했고, 심지어 <strong>파일 크기가 1/3.6에 불과한 작은 <code>4B --no-think</code>(2.3GB)마저 외골격을 입히자 단 15.1초(4.5배 빠름) 만에 78.08점(실정법 95점 · 빨간펜 통과 100%)</strong>으로 맨몸 14B(49.42점 · 49.9초)를 가볍게 이겼습니다!</li>
           <li><strong>실전에서는 어떻게 나눠 쓰나요?</strong> 빠른 계약·법령·숫자 검수는 <strong>15초짜리 4B 외골격</strong>으로 즉시 답하고, 깊은 사업 전략·아키텍처 감사만 <strong>14B 정밀 모드(86.5점)</strong>로 넘기는 2단 변속 구조가 최적임을 실측으로 확정했습니다.</li>
+          <li><strong>최첨단 클라우드 프런티어(<code>Gemini 4 Neon Extra High</code>)와 블라인드 대결한 결과는?</strong> 동일한 Case 1·2·3 원본 6종을 격리 투입한 결과, 프런티어 에이전트(F1)는 개방형 법리 확장에서는 강했으나 <strong>456초(51,694 토큰)·3건 판례/조문 환각(<code>2017다276679</code> 등)·망분리 불가</strong> 한계를 보였고, 범용 텍스트 추출 기반 순수 LLM(F2)은 <strong>각주·슬라이드 노트를 100% 누락</strong>했습니다. 선제 웹 검증으로 교정한 3대 법령 정본은 로컬 <code>Stage 19·21·L3</code>에 영구 역이식했습니다.</li>
         </ul>
       </div>
       <div class="table-wrap">

@@ -5,8 +5,8 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Sovereign 계약·법정기한 레이더
 X-WR-TIMEZONE:Asia/Seoul
-X-SOVEREIGN-AUDIT-SHA256:4a722e7a1dee833eef8a655cd347636d09e88f1f9a94b6aa39
- aa4b827f85d5af
+X-SOVEREIGN-AUDIT-SHA256:22d313bb5eb809001c7ea7f91eb187041899dfeec23d148d89
+ c7bed23b66d3a0
 BEGIN:VEVENT
 UID:308687e3b70ac5e09e9e6230@sovereign-fortress.local
 DTSTAMP:20261130T000000Z
@@ -151,6 +151,80 @@ BEGIN:VALARM
 TRIGGER:-P1D
 ACTION:DISPLAY
 DESCRIPTION:[D-1 마감임박] [하도급 10일 간주검수 기한] [한
+ 글(.hwpx) 문서] [제안요청서] 공공 AI 통합지식플랫폼 구
+ 축사업 RFP (한국테스트디지털진흥원)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4933a9155f5e9143c1bdce76@sovereign-fortress.local
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20270514
+DTEND;VALUE=DATE:20270515
+SUMMARY:[공공 14일 법정 검사기한] [한글(.hwpx) 문서] [제안
+ 요청서] 공공 AI 통합지식플랫폼 구축사업 RFP (한국테스
+ 트디지털진흥원)
+CATEGORIES:PUBLIC_INSPECTION_14D,SCHEDULED
+DESCRIPTION:문서명: [한글(.hwpx) 문서] [제안요청서] 공공 AI 
+ 통합지식플랫폼 구축사업 RFP (한국테스트디지털진흥원)
+  (CUSTOM-01_공공AI플랫폼_제안요청서_RFP)\n기한유형: 공공 1
+ 4일 법정 검사기한\n법정/계약근거: 국가계약법 시행령 
+ 제55조 (14일 검사)\n기준일(2026-11-30) 대비: D-165\n상세내역
+ : [PUB-SW-01 AI 코어·RAG 엔진 구축 외 1건] 이행완료 통지(20
+ 27-04-30) + 14일 공공 법정 검사 완료기한\n원문발췌: - [표#
+ 1 행 #1] 분류: SW구축 | 품목코드: PUB-SW-01 | 품목명: AI 코
+ 어·RAG 엔진 구축 | 과업요건: 온프레미스 RAG·HWPX 파서(
+ 상주 6명) | 공급가액: 240\,000\,000원 | 납품기한: 2027-04-30
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P3D
+ACTION:DISPLAY
+DESCRIPTION:[D-3 사전알림] [공공 14일 법정 검사기한] [한글(.
+ hwpx) 문서] [제안요청서] 공공 AI 통합지식플랫폼 구축사
+ 업 RFP (한국테스트디지털진흥원)
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:[D-1 마감임박] [공공 14일 법정 검사기한] [한글(.
+ hwpx) 문서] [제안요청서] 공공 AI 통합지식플랫폼 구축사
+ 업 RFP (한국테스트디지털진흥원)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:050a7e6a08468ab9e19ba253@sovereign-fortress.local
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20270521
+DTEND;VALUE=DATE:20270522
+SUMMARY:[공공 5영업일 대가지급 기한] [한글(.hwpx) 문서] [제
+ 안요청서] 공공 AI 통합지식플랫폼 구축사업 RFP (한국테
+ 스트디지털진흥원)
+CATEGORIES:PUBLIC_PAYMENT_5BD,SCHEDULED
+DESCRIPTION:문서명: [한글(.hwpx) 문서] [제안요청서] 공공 AI 
+ 통합지식플랫폼 구축사업 RFP (한국테스트디지털진흥원)
+  (CUSTOM-01_공공AI플랫폼_제안요청서_RFP)\n기한유형: 공공 5
+ 영업일 대가지급 기한\n법정/계약근거: 국가계약법 시행
+ 령 제58조 (청구 후 5영업일 지급·토·공휴일 제외)\n기준
+ 일(2026-11-30) 대비: D-172\n상세내역: [PUB-SW-01 AI 코어·RAG 엔
+ 진 구축 외 1건] 공공 검사완료(2027-05-14) 후 청구일 기준 
+ 5영업일 대가지급 기한 (토·일 제외 산출\, 법정공휴일 
+ 해당 시 순연)\n원문발췌: - [표#1 행 #1] 분류: SW구축 | 품
+ 목코드: PUB-SW-01 | 품목명: AI 코어·RAG 엔진 구축 | 과업요
+ 건: 온프레미스 RAG·HWPX 파서(상주 6명) | 공급가액: 240\,00
+ 0\,000원 | 납품기한: 2027-04-30
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P3D
+ACTION:DISPLAY
+DESCRIPTION:[D-3 사전알림] [공공 5영업일 대가지급 기한] [한
+ 글(.hwpx) 문서] [제안요청서] 공공 AI 통합지식플랫폼 구
+ 축사업 RFP (한국테스트디지털진흥원)
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:[D-1 마감임박] [공공 5영업일 대가지급 기한] [한
  글(.hwpx) 문서] [제안요청서] 공공 AI 통합지식플랫폼 구
  축사업 RFP (한국테스트디지털진흥원)
 END:VALARM

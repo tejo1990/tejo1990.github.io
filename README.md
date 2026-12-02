@@ -81,6 +81,16 @@ flowchart TB
 | **⑦ 3년 총소유비용(`TCO`) 및 실시간 출력 속도** | **시가 기준 `~$7,088`** *(출시가 기준 `~$4,137`)* · `31B Dense` **`11.1 tok/s`** (`273 GB/s` 병목) | **중고 본체 포함 전체 PC 약 `$850`** *(GPU 단품 기준 `$448`, 시가 대비 `1/8.3`)* · **`31~73.5 tok/s` · `TTFT 0.037초`** | `DGX Spark`는 `256-bit LPDDR5x(273 GB/s)` 대역폭 한계로 `Dense` 생성이 느리며, `<think>` 추론 시 본문 체감 지연(TTFA)이 수십 초 발생함 |
 | **⑧ [정직한 역비교] 미수록 범용 코딩·대학원 추론** | **🏆 대형 체급 우위** (`31B+` 범용 추론 우세) | `12GB VRAM` 내 `SLOT_2 ≤ 9.8GB` 체급 한계 | **`SLOT_2` 물리 경계 & 직교성(`L1 ⊥ L2·L3`)**: `12GB VRAM + 16GB RAM`에서는 `≤9.8GB` 모델(`Qwen3-14B 8.4GB` / `Qwen3-4B 2.33GB`)만 `100% VRAM`에 적재하며, 상위 장비(`24GB+ VRAM / 32GB+ UMA`) 배포 시 `L2·L3` 수정 `0줄`로 `SLOT_2`만 `32B+`로 직교 교체함 |
 
+#### ⚔️ 블라인드 3-체제 대결: 클라우드 프런티어(`Gemini 4 Neon Extra High` F1/F2) vs 로컬 `Fortress v3.0` (`Case 1·2·3` 원본 6종)
+
+| 비교 체제 (격리 블라인드 실측) | XML 함정 (`5종`) | 8종 법령 계산 · 개방형 법리 | 지연시간 · 출력 토큰 · 산출물 | 망분리 규제 · TCO |
+| :--- | :---: | :--- | :--- | :--- |
+| **F1: `Gemini 4 Neon Extra High` + 즉석 Python** | **5 / 5** | **8 / 8 PASS · 개방형 법리 우세** *(단, 3건 조문·판례 오기/환각 적발)* | E2E **`456s`** *(스크립트 `327.0s`)* · `51,694` tok · Markdown | 외부 업로드 필수 (`DAPA`·`N²SF` 불가) |
+| **F2: `Gemini 4 Neon Extra High` 순수 LLM (범용 텍스트)** | **3 / 5** *(각주·노트 누락)* | **7.5 / 8** *(MOQ 매출가 `-26.53M` 표류, `58,963` 암산 토큰)* | E2E **`455s`** · `60,687` tok · Markdown | 외부 업로드 필수 + 파싱 사각지대 |
+| **L: 로컬 `Fortress v3.0` (`RTX 3060` + `4B/14B` + `0-pip`)** | **5 / 5** (`154~273 ms`) | **8 / 8 PASS (`0.0%` 오차, `5.4~7.0 ms`)** + 웹 검증 정본 역이식 | **3건 전수 + 3-in-1 `.docx`/`.xlsx`/`.ics` `< 4s`** · `4B` 질의 `10.4~20.7s` | **비행기 모드 `0 B` · `2.74 GB 0 B` · PC `~$850` / `$0`** |
+
+> **선제 웹 검증 환각 교정 역이식 (`c7314c5` · `06ec64b`)**: 블라인드 F1이 확장 제시한 법리를 `law.go.kr`·`ftc.go.kr`·`g2b.go.kr`로 대조한 결과 적발된 3건의 프런티어 오기·환각—① ~~`대법원 2017다276679`~~(실제는 입찰담합 소멸시효 판결) → **`국가계약법 제5조·제19조 · 대법원 2012다74076 전합 · 부산고법 2023나50434 확정`**, ② ~~`하도급법 시행령 제3조의2`~~ → **`하도급법 제3조 제4항 · 시행령 제3조 제3·4항(90일 이내·1억 원 이하 예외)`**, ③ ~~`SW진흥법 제51조(하자 1년)`~~ → **`소프트웨어 진흥법 제60조 · 용역계약일반조건 제58조`**—및 `국가계약법 시행령 제55조(14일)·제58조(5영업일)`을 로컬 `Stage 19·21·L3` 및 MIT 오픈코어에 정본으로 박제했습니다.
+
 | 단계 | 포스트 (1:1 대응) | 마주친 현실 병목 (발전 이유) | 핵심 엔지니어링 해법 및 정량 성과 |
 | :---: | :--- | :--- | :--- |
 | **Stage 1** | **[1부: 질문 탈앵커링 & 순수 파이썬 AST 검증 골격](posts/01-stage1-deterministic-python-verification-backbone.md)** | 아부 편향·암산 환각·패키지 의존성 부패 | `De-anchoring` + `Pure Python AST` 게이트 · `0 pip` 검증 기반 |
@@ -110,7 +120,7 @@ flowchart TB
 #### 🔬 실전 업종 케이스 스터디 (`Live Verified Artifacts`)
 * **[Case 1: 중소 건설·B2B 하도급 견적서(`.xlsx`) vs 수정계약서(`.docx`) 비행기 모드 오프라인 감사](posts/case1-construction-subcontract-offline-audit.md)** — 실제 입력 2종 + 3-in-1 결재 워드(`.docx`) + 5-시트 수식 엑셀(`.xlsx`) + RFC 5545 달력(`.ics`) 원본 파일 [`assets/case1/`](assets/case1/) 수록 및 4-Way 실전 대안 비교·`L3` 하도급 지연이자 계산기
 * **[Case 2: 방산·2/3차 제조 NDA 기술규격서(`.pptx`) vs 설계변경통보서(`ECO .xlsx`) 오프라인 감사 & 0B 포렌식 실증](posts/case2-defense-manufacturing-nda-eco-offline-audit.md)** — `vMerge` 병합표·`notesSlide1.xml` 발표자 노트 해독, 공학규격(`kW`·`℃`) Delta, 방산 5대 독소조항(`CRITICAL 100점`), `64KB` 헤더 잠금·슬랙 소거 후 평문 `0 B` 실증 및 [`assets/case2/`](assets/case2/) 5종 + `L3` 제조 납품대금 연동제·금형 유치권·MOQ 계산기
-* **[Case 3: 공공 조달·SW/SI 입찰 RFP(`.hwpx` 중첩표) vs 내부 입찰원가(`.xlsx`) 오프라인 감사 실증](posts/case3-public-procurement-hwpx-rfp-offline-audit.md)** — `KS X 6101` 셀 내 중첩표(`<hp:tbl>`) ↔ 2-시트 수식 교차 Delta, 역방향 6대 공공 독소조항(지체상한 `30%`·`3.3%` 상주 위장도급, `CRITICAL 100점`), [`assets/case3/`](assets/case3/) 5종 + `L3` 공공 ESC(`90일·±3%`)·5인 상전이/3.3% 3년 소급 계산기
+* **[Case 3: 공공 조달·SW/SI 입찰 RFP(`.hwpx` 중첩표) vs 내부 입찰원가(`.xlsx`) 오프라인 감사 실증](posts/case3-public-procurement-hwpx-rfp-offline-audit.md)** — `KS X 6101` 셀 내 중첩표(`<hp:tbl>`) ↔ 2-시트 수식 교차 Delta, 역방향 8대 공공 독소조항(지체상한 `30%`·`3.3%` 파견법·SW 하자 `2년`·ESC 배제, `CRITICAL 100점`) + 공공 14일 검사·5영업일 지급, [`assets/case3/`](assets/case3/) 5종 + `L3` 공공 ESC(`90일·±3%`)·5인 상전이/3.3% 3년 소급 계산기
 
 #### 📎 별첨 연구 노트 (외전 3편)
 * **[별첨 A: 단일 프롬프트의 한계를 넘는 '3-Way 서브에이전트 토너먼트' — 250문항 안전·편향 벤치마크 실증](posts/appendix-a-subagent-tournament-250-benchmark.md)**
