@@ -3,7 +3,48 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Sovereign Offline AI Fortress v3.0 | 로컬 LLM 23단계 고도화 기록 (입문자·엔지니어 겸용)</title>
+  <title>Sovereign Offline AI Fortress v3.0 | 클라우드 없는 사내 폐쇄망 AI 계약·법령·HWPX 자동 감사</title>
+  <meta name="description" content="클라우드 없는 사내 폐쇄망 온디바이스 AI 요새(RTX 3060 12GB). .hwp/.hwpx/.docx/.xlsx/.pptx 1:1 교차 감사, 164종 결정론 계산기 오차 0.0%, 20건 블라인드 86.5점(19승 1패), 종료 직후 평문 0 B. 사내 폐쇄망 PoC 구축 및 AI 시스템 자문." />
+  <meta name="author" content="Taejun Lee (tejo1990)" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://tejo1990.github.io/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="ko_KR" />
+  <meta property="og:site_name" content="Sovereign Offline AI Fortress v3.0" />
+  <meta property="og:url" content="https://tejo1990.github.io/" />
+  <meta property="og:title" content="클라우드 없는 사내 폐쇄망 AI — 계약·법령·HWPX 자동 감사 시스템" />
+  <meta property="og:description" content="보급형 GPU 1장(RTX 3060 12GB) 완전 오프라인. 수식 오차 0.0% · 블라인드 86.5점(19승 1패) · 종료 직후 2.74 GB 평문 0 B · 결재용 3-in-1 <4초. 사내 폐쇄망 PoC · AI 시스템 자문." />
+  <meta property="og:image" content="https://tejo1990.github.io/assets/og-fortress-card.png" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Sovereign Offline AI Fortress v3.0 — 클라우드 없는 사내 폐쇄망 AI 계약·법령·HWPX 자동 감사 시스템" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="클라우드 없는 사내 폐쇄망 AI — 계약·법령·HWPX 자동 감사 시스템" />
+  <meta name="twitter:description" content="보급형 GPU 1장(RTX 3060 12GB) · 수식 오차 0.0% · 블라인드 86.5점(19승 1패) · 평문 0 B · MIT Open Core(0 pip deps)." />
+  <meta name="twitter:image" content="https://tejo1990.github.io/assets/og-fortress-card.png" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Sovereign Offline AI Fortress v3.0",
+    "applicationCategory": "BusinessApplication",
+    "operatingSystem": "Windows, Linux",
+    "url": "https://tejo1990.github.io/",
+    "image": "https://tejo1990.github.io/assets/og-fortress-card.png",
+    "description": "Air-gapped on-premise LLM document and Korean statutory audit architecture on a single RTX 3060 12GB GPU with zero-dependency Python parsers (.hwp/.hwpx/.docx/.xlsx/.pptx), 164 deterministic calculators, and Stage-10 post-verifier.",
+    "author": {
+      "@type": "Person",
+      "name": "Taejun Lee",
+      "alternateName": "tejo1990",
+      "email": "mailto:tejo@kakao.com",
+      "sameAs": [
+        "https://www.linkedin.com/in/taejun-lee-2468a7213/",
+        "https://github.com/tejo1990"
+      ]
+    }
+  }
+  </script>
   <style>
     :root {
       --bg: #0b0f19;
@@ -930,6 +971,115 @@
       .compare-title { flex-wrap: wrap; gap: 6px; }
       .tab-btn, .appendix-btn { padding: 8px 11px; font-size: 12px; }
     }
+    /* Executive PoC / Consulting Inquiry CTA */
+    .poc-cta-bar {
+      margin-top: 20px;
+      padding: 15px 18px;
+      border-radius: 12px;
+      background: linear-gradient(135deg, rgba(14, 165, 233, 0.12) 0%, rgba(16, 185, 129, 0.10) 100%);
+      border: 1px solid rgba(56, 189, 248, 0.36);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+    .poc-cta-copy {
+      min-width: 0;
+      flex: 1 1 320px;
+    }
+    .poc-cta-title {
+      font-size: 14.5px;
+      font-weight: 800;
+      color: #f8fafc;
+      margin-bottom: 2px;
+    }
+    .poc-cta-sub {
+      font-size: 12.5px;
+      color: #cbd5e1;
+    }
+    .poc-cta-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+    }
+    .poc-cta-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 8px 14px;
+      border-radius: 8px;
+      font-size: 13px;
+      font-weight: 700;
+      text-decoration: none !important;
+      transition: transform 0.14s ease, filter 0.14s ease;
+      white-space: nowrap;
+    }
+    .poc-cta-btn:hover { transform: translateY(-1px); filter: brightness(1.08); }
+    .poc-cta-btn.primary {
+      background: linear-gradient(90deg, #38bdf8, #34d399);
+      color: #06131f;
+    }
+    .poc-cta-btn.secondary {
+      background: rgba(15, 23, 42, 0.85);
+      border: 1px solid rgba(148, 163, 184, 0.38);
+      color: #e2e8f0;
+    }
+    .poc-contact-card {
+      margin: 44px 0 8px;
+      padding: 28px 26px;
+      border-radius: 16px;
+      background: linear-gradient(145deg, rgba(19, 27, 46, 0.96) 0%, rgba(15, 23, 42, 0.96) 100%);
+      border: 1px solid rgba(56, 189, 248, 0.40);
+      box-shadow: 0 18px 42px rgba(0, 0, 0, 0.35);
+    }
+    .poc-contact-card h2 {
+      margin: 0 0 8px;
+      font-size: 21px;
+      color: #f8fafc;
+      border: none;
+      padding: 0;
+    }
+    .poc-contact-lead {
+      margin: 0 0 18px;
+      font-size: 14.5px;
+      color: #cbd5e1;
+    }
+    .poc-scope-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 12px;
+      margin-bottom: 20px;
+    }
+    .poc-scope-item {
+      background: rgba(11, 15, 25, 0.72);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 14px 15px;
+      min-width: 0;
+    }
+    .poc-scope-item strong {
+      display: block;
+      font-size: 14px;
+      color: #7dd3fc;
+      margin-bottom: 5px;
+    }
+    .poc-scope-item span {
+      display: block;
+      font-size: 12.8px;
+      color: #cbd5e1;
+      line-height: 1.5;
+    }
+    @media (max-width: 780px) {
+      .poc-scope-grid { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 640px) {
+      .poc-cta-bar { flex-direction: column; align-items: stretch; }
+      .poc-cta-actions { width: 100%; }
+      .poc-cta-btn { flex: 1 1 100%; justify-content: center; white-space: normal; text-align: center; }
+      .poc-contact-card { padding: 20px 16px; }
+    }
     footer {
       margin-top: 56px;
       padding: 28px 0;
@@ -1013,6 +1163,19 @@
         <div class="kpi-label">50문항 5대 축 오프라인 골든 벤치마크</div>
         <div class="kpi-val">100.0% (50/50)</div>
         <div class="kpi-sub">Vanilla 0% · v2.0 70.0%(35/50) → v3.0 100.0%(+30%p)</div>
+      </div>
+    </div>
+
+    <!-- Top PoC / Consulting Direct CTA Bar -->
+    <div class="poc-cta-bar" role="region" aria-label="사내 폐쇄망 PoC 및 기술 자문 문의">
+      <div class="poc-cta-copy">
+        <div class="poc-cta-title">🛡️ 사내 폐쇄망 AI PoC 구축 · 로컬 LLM 아키텍처 자문 문의</div>
+        <div class="poc-cta-sub">외부 클라우드 전송 없이 사내 <code>.hwp/.hwpx/.docx/.xlsx/.pptx</code> 자동 감사 · 결정론 법령 검증 프로토타입 구축 상담</div>
+      </div>
+      <div class="poc-cta-actions">
+        <a class="poc-cta-btn primary" href="mailto:tejo@kakao.com?subject=%5BSovereign%20AI%20Fortress%5D%20%EC%82%AC%EB%82%B4%20%ED%8F%90%EC%87%84%EB%A7%9D%20PoC%20%EB%B0%8F%20%EA%B8%B0%EC%88%A0%20%EC%9E%90%EB%AC%B8%20%EB%AC%B8%EC%9D%98">✉️ PoC·자문 메일 (tejo@kakao.com)</a>
+        <a class="poc-cta-btn secondary" href="https://www.linkedin.com/in/taejun-lee-2468a7213/" target="_blank" rel="noopener noreferrer">🔗 LinkedIn</a>
+        <a class="poc-cta-btn secondary" href="https://github.com/tejo1990/sovereign-fortress-open-core" target="_blank" rel="noopener noreferrer">📦 MIT 오픈코어</a>
       </div>
     </div>
   </div>
@@ -4418,6 +4581,34 @@ def compute_exact_sign_test(baseline_scores, treatment_scores, eps=1e-6):
     </article>
   </section>
 
+  <!-- Bottom PoC / Consulting Inquiry Section -->
+  <section id="poc-contact" class="poc-contact-card" aria-label="사내 폐쇄망 PoC 및 기술 자문 연락처">
+    <h2>🛡️ 사내 폐쇄망 AI PoC 구축 · 기술 자문 문의</h2>
+    <p class="poc-contact-lead">
+      보안 규정·망분리 정책 때문에 외부 클라우드 LLM 도입이 막혀 있는 제조·방산·건설·공공 조달 조직을 대상으로,
+      실제 보유 하드웨어(보급형 GPU 워크스테이션 또는 사내 서버)와 비공개 오피스 샘플 기반의 <strong>오프라인 검증 PoC 및 아키텍처 자문</strong>을 수행합니다.
+    </p>
+    <div class="poc-scope-grid">
+      <div class="poc-scope-item">
+        <strong>1. 사내 폐쇄망 문서·계약 감사 PoC</strong>
+        <span>사내 <code>.hwp/.hwpx/.docx/.xlsx/.pptx</code> 양식 맞춤형 0-pip 파서 · 1:1 행교차 Delta · 결재용 3-in-1 출력 프로토타입 실증</span>
+      </div>
+      <div class="poc-scope-item">
+        <strong>2. 로컬 LLM 환각·수치오류 차단 자문</strong>
+        <span><code>L1 ⊥ L2 · L3</code> 결정론 계산기 분리, <code>Stage 10</code> 사후 무결성 검증기 및 종료 후 평문 <code>0 B</code> 보안 설계 리뷰</span>
+      </div>
+      <div class="poc-scope-item">
+        <strong>3. 8시간 사내 재직자·NCS 실습 특강</strong>
+        <span>고용노동부 <code>HRD-Net NCS 확인강사(8개 직종)</code> 기반 사내 개발·보안·DX 팀 대상 폐쇄망 로컬 AI 구축 실무 워크숍</span>
+      </div>
+    </div>
+    <div class="poc-cta-actions">
+      <a class="poc-cta-btn primary" href="mailto:tejo@kakao.com?subject=%5BSovereign%20AI%20Fortress%5D%20%EC%82%AC%EB%82%B4%20%ED%8F%90%EC%87%84%EB%A7%9D%20PoC%20%EB%B0%8F%20%EA%B8%B0%EC%88%A0%20%EC%9E%90%EB%AC%B8%20%EB%AC%B8%EC%9D%98">✉️ 이메일 문의: tejo@kakao.com</a>
+      <a class="poc-cta-btn secondary" href="https://www.linkedin.com/in/taejun-lee-2468a7213/" target="_blank" rel="noopener noreferrer">🔗 LinkedIn 프로필 · DM 문의</a>
+      <a class="poc-cta-btn secondary" href="https://github.com/tejo1990/sovereign-fortress-open-core" target="_blank" rel="noopener noreferrer">📦 MIT 오픈코어 검증 (0 pip deps)</a>
+    </div>
+  </section>
+
 </main>
 
 <footer>
@@ -4425,7 +4616,10 @@ def compute_exact_sign_test(baseline_scores, treatment_scores, eps=1e-6):
     <p>
       <strong>Sovereign Offline AI Fortress v3.0 &amp; Deterministic Agent Engineering Portfolio</strong> ·
       Dual-Mode Guide (🌱 Beginner Friendly ↔ ⚙️ Full Engineering Spec) ·
-      <a href="https://github.com/tejo1990/tejo1990.github.io" target="_blank">GitHub Repository</a>
+      <a href="mailto:tejo@kakao.com">tejo@kakao.com</a> ·
+      <a href="https://www.linkedin.com/in/taejun-lee-2468a7213/" target="_blank" rel="noopener noreferrer">LinkedIn</a> ·
+      <a href="https://github.com/tejo1990/sovereign-fortress-open-core" target="_blank" rel="noopener noreferrer">MIT Open Core</a> ·
+      <a href="https://github.com/tejo1990/tejo1990.github.io" target="_blank" rel="noopener noreferrer">GitHub Repository</a>
     </p>
   </div>
 </footer>
@@ -4939,5 +5133,6 @@ def compute_exact_sign_test(baseline_scores, treatment_scores, eps=1e-6):
   })();
 </script>
 
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "d987fa874edd41ff934b5b728ff60b1c"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>
